@@ -2270,6 +2270,49 @@
                path="saas/aws_protection_limitations.html"/>
    <appContext helpID="aws_rds_protection_removal"
                path="aws/aws_rds_protection_removal.html"/>
+   <appContext helpID="aws_manage_cld_acc" path="saas/aws_manage_cld_acc.html"/>
+   <appContext helpID="viewing_the_aws_accounts_page"
+               path="saas/viewing_the_aws_accounts_page.html"/>
+   <appContext helpID="aws_account_status" path="saas/aws_account_status.html"/>
+   <appContext helpID="aws_updating_indv_acc_perms_template"
+               path="saas/aws_updating_indv_acc_perms_template.html"/>
+   <appContext helpID="aws_updating_perms_org_acc"
+               path="saas/aws_updating_perms_org_acc.html"/>
+   <appContext helpID="updating_aws_acnt_perms_manual"
+               path="saas/updating_aws_acnt_perms_manual.html"/>
+   <appContext helpID="upgrading_an_aws_account"
+               path="saas/upgrading_an_aws_account.html"/>
+   <appContext helpID="edit_aws_account" path="saas/edit_aws_account.html"/>
+   <appContext helpID="aws_migrating_existing_acc_org"
+               path="saas/aws_migrating_existing_acc_org.html"/>
+   <appContext helpID="aws_cloud_account_deletion"
+               path="saas/aws_cloud_account_deletion.html"/>
+   <appContext helpID="deleting_aws_cloud_account"
+               path="saas/deleting_aws_cloud_account.html"/>
+   <appContext helpID="aws_deleting_cloud_account_resources"
+               path="saas/aws_deleting_cloud_account_resources.html"/>
+   <appContext helpID="aws_disabling_cloud_discovery"
+               path="saas/aws_disabling_cloud_discovery.html"/>
+   <appContext helpID="aws_rds_deleting_cloud_account"
+               path="saas/aws_rds_deleting_cloud_account.html"/>
+   <appContext helpID="cloud_workload_dashboard_aws"
+               path="saas/cloud_workload_dashboard_aws.html"/>
+   <appContext helpID="aws_manage_role_chaining_acc"
+               path="saas/aws_manage_role_chaining_acc.html"/>
+   <appContext helpID="aws_revoking_access_role_chaining_acc"
+               path="saas/aws_revoking_access_role_chaining_acc.html"/>
+   <appContext helpID="aws_restoring_access_role_chaining"
+               path="saas/aws_restoring_access_role_chaining.html"/>
+   <appContext helpID="aws_removing_role_chaining_account"
+               path="saas/aws_removing_role_chaining_account.html"/>
+   <appContext helpID="enable_data_scanning_aws_acc"
+               path="saas/enable_data_scanning_aws_acc.html"/>
+   <appContext helpID="aws_disabling_data_scanning"
+               path="saas/aws_disabling_data_scanning.html"/>
+   <appContext helpID="aws_permission_validation"
+               path="saas/aws_permission_validation.html"/>
+   <appContext helpID="aws_validating_permissions"
+               path="saas/aws_validating_permissions.html"/>
    <appContext helpID="aws_ec2_ebs_volume" path="saas/aws_ec2_ebs_volume.html"/>
    <appContext helpID="aws_ec2_ebs_snapshot_management"
                path="saas/aws_ec2_ebs_snapshot_management.html"/>
@@ -2380,49 +2423,6 @@
                path="aws/aws_s3_tables_viewing_details_page.html"/>
    <appContext helpID="aws_s3_tables_snapshot_info_list"
                path="aws/aws_s3_tables_snapshot_info_list.html"/>
-   <appContext helpID="aws_manage_cld_acc" path="saas/aws_manage_cld_acc.html"/>
-   <appContext helpID="viewing_the_aws_accounts_page"
-               path="saas/viewing_the_aws_accounts_page.html"/>
-   <appContext helpID="aws_account_status" path="saas/aws_account_status.html"/>
-   <appContext helpID="aws_updating_indv_acc_perms_template"
-               path="saas/aws_updating_indv_acc_perms_template.html"/>
-   <appContext helpID="aws_updating_perms_org_acc"
-               path="saas/aws_updating_perms_org_acc.html"/>
-   <appContext helpID="updating_aws_acnt_perms_manual"
-               path="saas/updating_aws_acnt_perms_manual.html"/>
-   <appContext helpID="upgrading_an_aws_account"
-               path="saas/upgrading_an_aws_account.html"/>
-   <appContext helpID="edit_aws_account" path="saas/edit_aws_account.html"/>
-   <appContext helpID="aws_migrating_existing_acc_org"
-               path="saas/aws_migrating_existing_acc_org.html"/>
-   <appContext helpID="aws_cloud_account_deletion"
-               path="saas/aws_cloud_account_deletion.html"/>
-   <appContext helpID="deleting_aws_cloud_account"
-               path="saas/deleting_aws_cloud_account.html"/>
-   <appContext helpID="aws_deleting_cloud_account_resources"
-               path="saas/aws_deleting_cloud_account_resources.html"/>
-   <appContext helpID="aws_disabling_cloud_discovery"
-               path="saas/aws_disabling_cloud_discovery.html"/>
-   <appContext helpID="aws_rds_deleting_cloud_account"
-               path="saas/aws_rds_deleting_cloud_account.html"/>
-   <appContext helpID="cloud_workload_dashboard_aws"
-               path="saas/cloud_workload_dashboard_aws.html"/>
-   <appContext helpID="aws_manage_role_chaining_acc"
-               path="saas/aws_manage_role_chaining_acc.html"/>
-   <appContext helpID="aws_revoking_access_role_chaining_acc"
-               path="saas/aws_revoking_access_role_chaining_acc.html"/>
-   <appContext helpID="aws_restoring_access_role_chaining"
-               path="saas/aws_restoring_access_role_chaining.html"/>
-   <appContext helpID="aws_removing_role_chaining_account"
-               path="saas/aws_removing_role_chaining_account.html"/>
-   <appContext helpID="enable_data_scanning_aws_acc"
-               path="saas/enable_data_scanning_aws_acc.html"/>
-   <appContext helpID="aws_disabling_data_scanning"
-               path="saas/aws_disabling_data_scanning.html"/>
-   <appContext helpID="aws_permission_validation"
-               path="saas/aws_permission_validation.html"/>
-   <appContext helpID="aws_validating_permissions"
-               path="saas/aws_validating_permissions.html"/>
    <appContext helpID="aws_workload_recovery" path="saas/aws_workload_recovery.html"/>
    <appContext helpID="aws_recovery_privilege_elevation"
                path="saas/aws_recovery_privilege_elevation.html"/>
