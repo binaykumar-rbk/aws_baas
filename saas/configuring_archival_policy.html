@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,20 +325,20 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">When you create or edit a custom SLA Domain, configure the archival policy for the
         SLA Domain to define which snapshots to archive, the archive schedule, and the archival
         location.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1334622e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Do the following:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d1334756e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Do the following:<ul class="- topic/ul ul">
                 <li class="- topic/li li">Configure an archival location for each Rubrik cluster to which the SLA Domain
                     is assigned for data center workloads, as described in <a class="- topic/xref xref" href="../archival/arch_dc_creating_an_archival_location.html" title="Create a data center archival location and associate it with a Rubrik cluster for archiving data.">Creating a data center archival location</a>.</li>
                 <li class="- topic/li li">Review the supported archiving policy configurations, as described in <a class="- topic/xref xref" href="supported_features_for_workloads.html" title="Supported features for specific RSC workloads when creating or modifying an SLA Domain.">Supported features for RSC workloads</a>.</li>
                 <li class="- topic/li li">Select the workload types that support archival.</li>
             </ul></section>
-        <section class="- topic/section task/context section context" id="d1334622e100"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d1334756e100"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <div class="- topic/note note attention note_attention"><span class="note__title">Attention:</span> <div class="note__body">Configuring an archival policy applies to SLA Domains created
                 using the self-managed deployment model. For the SLA Domains created using <span class="- topic/ph ph">RSC</span>-managed deployment model, the archival location is automatically
                 set to Rubrik Cloud Vault (RCV).</div></div>
             <p class="- topic/p p"><img class="- topic/image image" src="../reuse/conrefs/../../saas/images/hourglass.svg" width="20" alt=""/><cite class="- topic/cite cite">This topic describes a feature or features that Rubrik is gradually
                 rolling out to customers.</cite></p>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d1334622e121"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1334756e121"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -509,7 +509,7 @@
                 <span class="- topic/ph task/cmd ph cmd">Review the summary information and click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Create</span> or
                         <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Save</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1334622e543"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> adds or modifies the archival policy for the SLA Domain and
+        <section class="- topic/section task/result section result" id="d1334756e543"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> adds or modifies the archival policy for the SLA Domain and
             applies it to subsequent snapshots of the selected protected objects on the Rubrik
             clusters assigned to the SLA Domain.<p class="- topic/p p">When you select <code class="+ topic/ph pr-d/codeph ph codeph">Apply to existing
                     snapshots</code>, <span class="- topic/ph ph">RSC</span> also applies the archival policy to

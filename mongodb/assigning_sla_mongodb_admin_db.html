@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -330,7 +330,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Assign an SLA Domain to the Admin DB object of a MongoDB source to protect the role
         and user configuration of the source.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1338338e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d1338472e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <p class="- topic/p p">Confirm the following:</p>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">The MongoDB source runs on Rubrik CDM versions 9.6.1 and later.</li>
@@ -338,14 +338,14 @@
                     information, see <a class="- topic/xref xref" href="mdb_rbac_backup_restore_requirements.html" title="Information about the version, privilege, and environment requirements for protecting and recovering the Admin DB object of a MongoDB source.">Requirements for MongoDB RBAC backup and recovery</a>.</li>
             </ul>
         </section>
-        <section class="- topic/section task/context section context" id="d1338338e98"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d1338472e98"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <p class="- topic/p p">The Admin DB object inherits the SLA Domain of its source.
                 You
                 must assign an SLA Domain to the Admin
                 DB object to use a different backup frequency and retention period for the RBAC
                 configuration than for the databases of the source.</p>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d1338338e107"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1338472e107"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Data
@@ -374,7 +374,7 @@
                 <span class="- topic/ph task/cmd ph cmd">Review the details of the selected SLA Domain and click
                         <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Assign</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1338338e202"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> begins protecting the RBAC configuration of the MongoDB source
+        <section class="- topic/section task/result section result" id="d1338472e202"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> begins protecting the RBAC configuration of the MongoDB source
             according to the assigned SLA Domain. Each snapshot of the Admin DB object captures all
             custom roles and users of the source.</section>
     </div>

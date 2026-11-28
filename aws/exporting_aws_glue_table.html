@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -326,7 +326,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Export a recovered AWS Glue Iceberg Table to a new or existing Iceberg table in the
         same or a different AWS account, region, or catalog type.</p>
-        <section class="- topic/ol task/steps ol steps" id="d1782414e76"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1782548e76"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Data
@@ -368,9 +368,9 @@
                 <span class="- topic/ph task/cmd ph cmd">In <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Database</span>, select the target database to export.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Select the export destination based on your recovery table selection.</span>
-                <ul class="nav nav-tabs" role="tablist" aria-labelledby="tablist-d1782413e167"><li class="nav-item"><span class="nav-link active" data-bs-toggle="tab" role="tab" aria-selected="true" id="tab-d1782413e178" href="#d1782413e178-1" aria-controls="d1782413e178-1">Existing table</span></li><li class="nav-item"><span class="nav-link" data-bs-toggle="tab" role="tab" aria-selected="false" id="tab-d1782413e193" href="#d1782413e193-2" aria-controls="d1782413e193-2">New table</span></li></ul><div class="tab-content"><div role="tabpanel" class="tab-pane fade show active" id="d1782413e178-1" aria-labelledby="tab-d1782413e178"><div class="tab-pane-wrapper"><td style="vertical-align:top;" class="- topic/stentry task/chdesc stentry chdesc">In <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Table</span>, select or enter the name of an
+                <ul class="nav nav-tabs" role="tablist" aria-labelledby="tablist-d1782547e167"><li class="nav-item"><span class="nav-link active" data-bs-toggle="tab" role="tab" aria-selected="true" id="tab-d1782547e178" href="#d1782547e178-1" aria-controls="d1782547e178-1">Existing table</span></li><li class="nav-item"><span class="nav-link" data-bs-toggle="tab" role="tab" aria-selected="false" id="tab-d1782547e193" href="#d1782547e193-2" aria-controls="d1782547e193-2">New table</span></li></ul><div class="tab-content"><div role="tabpanel" class="tab-pane fade show active" id="d1782547e178-1" aria-labelledby="tab-d1782547e178"><div class="tab-pane-wrapper"><td style="vertical-align:top;" class="- topic/stentry task/chdesc stentry chdesc">In <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Table</span>, select or enter the name of an
                             existing Iceberg table in the target database. <span class="- topic/ph ph">RSC</span> uses
-                            the existing table location for the recovered data.</td></div></div><div role="tabpanel" class="tab-pane fade" id="d1782413e193-2" aria-labelledby="tab-d1782413e193"><div class="tab-pane-wrapper"><td style="vertical-align:top;" class="- topic/stentry task/chdesc stentry chdesc">In <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Table</span>, enter a name for the new Iceberg
+                            the existing table location for the recovered data.</td></div></div><div role="tabpanel" class="tab-pane fade" id="d1782547e193-2" aria-labelledby="tab-d1782547e193"><div class="tab-pane-wrapper"><td style="vertical-align:top;" class="- topic/stentry task/chdesc stentry chdesc">In <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Table</span>, enter a name for the new Iceberg
                             table. You must also specify the target Amazon S3 bucket to store the
                             table data files. Optionally, you can customize the folder path within
                             the bucket. By default, <span class="- topic/ph ph">RSC</span> uses
@@ -379,7 +379,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Recover</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1782414e252"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> recovers the Iceberg table data to the specified destination,
+        <section class="- topic/section task/result section result" id="d1782548e252"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> recovers the Iceberg table data to the specified destination,
             updates the catalog to point to the recovered metadata, and ensures that your compute
             engine can query the table after recovery.</section>
     </div>

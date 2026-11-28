@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,7 +324,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Assign an SLA Domain to a PostgreSQL HA cluster group, and select the backup source
         for the HA cluster group.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2237009e70"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure the following:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d2237143e70"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure the following:<ul class="- topic/ul ul">
                 <li class="- topic/li li">Use an <span class="- topic/ph ph">RSC</span> user account that has been assigned a role with the
                     permission to manage protection for PostgreSQL clusters.</li>
                 <li class="- topic/li li">Add the HA cluster group to <span class="- topic/ph ph">RSC</span>, as described in <a class="- topic/xref xref" href="adding_postgresql_ha_cluster_group.html" title="Add a primary PostgreSQL cluster and its standby clusters to RSC as a single HA cluster group.">Adding an HA cluster group</a>.</li>
@@ -332,7 +332,7 @@
                         for HA cluster groups</a> for backup source options and cluster
                     priority.</li>
             </ul></section>
-        <section class="- topic/ol task/steps ol steps" id="d2237009e99"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2237143e99"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -383,7 +383,7 @@
                 <span class="- topic/ph task/cmd ph cmd">Review the SLA Domain, frequency and retention, and backup source details, and
                     click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Finish</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2237009e258"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> assigns the SLA Domain to the HA cluster group and takes backups
+        <section class="- topic/section task/result section result" id="d2237143e258"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> assigns the SLA Domain to the HA cluster group and takes backups
             from the selected backup source. When a failover occurs, <span class="- topic/ph ph">RSC</span> continues
             backups from the new source cluster.</section>
     </div>

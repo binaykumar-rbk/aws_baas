@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,15 +325,15 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">To securely transfer data between the Rubrik cluster and the Oracle host, enable the
         secure thrift data transfer mechanism for Oracle databases using Rubrik GraphQL
         APIs.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1926741e75"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>You must have the <code class="+ topic/ph pr-d/codeph ph codeph">Manage protection</code> permission for the database or
+        <section class="- topic/section task/prereq section prereq" id="d1926875e75"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>You must have the <code class="+ topic/ph pr-d/codeph ph codeph">Manage protection</code> permission for the database or
             Data Guard group that you want to configure.</section>
-        <section class="- topic/section task/context section context" id="d1926741e84"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>You can enable secure thrift for databases using the
+        <section class="- topic/section task/context section context" id="d1926875e84"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>You can enable secure thrift for databases using the
                 <code class="+ topic/ph pr-d/codeph ph codeph">bulkUpdateOracleDatabases</code> and for Data Guard groups using the
                 <code class="+ topic/ph pr-d/codeph ph codeph">updateOracleDataGuardGroup</code> mutations.<p class="- topic/p p">For more information about
                 Rubrik GraphQL, see the <a class="- topic/xref xref" href="https://developer.rubrik.com/Rubrik-Security-Cloud-API/Data-Protection/Data-Center/Oracle/" target="_blank" rel="external noopener">Rubrik Developer Center</a>.</p><div class="- topic/note note warning note_warning"><span class="note__title">Warning:</span> <div class="note__body">Use caution when you run GraphQL API queries in the API Playground.
                 Mutations affect data that the Rubrik cluster manages in real time and can result in
                 data loss.</div></div></section>
-        <section class="- topic/ol task/steps ol steps" id="d1926741e107"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1926875e107"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Create a service account in <span class="- topic/ph ph">RSC</span> with a role that has the
                         <code class="+ topic/ph pr-d/codeph ph codeph">Manage protection</code> permission.</span>
                 <div class="- topic/itemgroup task/info itemgroup info">For more information, see <a class="- topic/xref xref" href="../saas/adding_a_service_account.html" title="Add a service account in RSC to generate client credentials and enable client-side applications to authenticate to RSC.">Adding a service account</a>.</div>
@@ -544,7 +544,7 @@ $input: UpdateOracleDataGuardGroupInput!) {
                     <div class="- topic/note note note note_note"><span class="note__title">Note:</span> <div class="note__body">Databases that run on Windows hosts always use secure thrift.</div></div>
                 </div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1926741e519"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The database or Data Guard group uses the data transfer mechanism that matches the
+        <section class="- topic/section task/result section result" id="d1926875e519"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The database or Data Guard group uses the data transfer mechanism that matches the
             value you set in your API request.</section>
     </div>
     

@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,15 +324,15 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Install the CDP filter on the vCenter Server to protect virtual machine
         workloads with continuous data protection.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1255667e73"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure the vCenter Server is running version 6.7 or later.</section>
-        <section class="- topic/section task/context section context" id="d1255667e79"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div><p class="- topic/p p">Only user accounts with data management privileges for the Continuous Data Protection (CDP) IO
+        <section class="- topic/section task/prereq section prereq" id="d1255801e73"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure the vCenter Server is running version 6.7 or later.</section>
+        <section class="- topic/section task/context section context" id="d1255801e79"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div><p class="- topic/p p">Only user accounts with data management privileges for the Continuous Data Protection (CDP) IO
                 filter or with administrator or owner roles can perform this task.</p><p class="- topic/p p">When vSphere Lifecycle Manager (vLCM) does not manage the vSphere cluster, <span class="- topic/ph ph">RSC</span>
                 only issues a request to the vCenter Server to install the CDP filter.</p><p class="- topic/p p">If
                 vLCM manages the vSphere cluster, <span class="- topic/ph ph">RSC</span> also issues a
                 remediation request to the vSphere cluster, in addition to the request to the
                 vCenter Server to install the CDP filter. The remediation request is necessary
                 for the CDP filter to operate.</p></section>
-        <section class="- topic/ol task/steps ol steps" id="d1255667e96"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1255801e96"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and
@@ -370,13 +370,13 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Install</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1255667e220"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> displays a status message for the installation. The installation
+        <section class="- topic/section task/result section result" id="d1255801e220"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> displays a status message for the installation. The installation
             can take up to 30 minutes. After the filter installation is complete, the CDP filter
             status changes to <samp class="+ topic/ph sw-d/msgph ph msgph">Installed</samp>. <p class="- topic/p p">If vLCM manages the vSphere cluster, the
                 corresponding Install IO Filter task on the vCenter Server shows as
                 <samp class="+ topic/ph sw-d/msgph ph msgph">Failed</samp>, and the subsequent Remediate Cluster task shows as
                 <samp class="+ topic/ph sw-d/msgph ph msgph">Successful</samp>.</p></section>
-        <section class="- topic/section task/postreq section postreq" id="d1255667e239"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>If the installation fails on VMware Cloud Foundation 9.0, see <a class="- topic/xref xref" href="troubleshooting_cdp_filter_installation.html" title="Troubleshooting information to resolve the IO filter installation error that can occur when you install the CDP filter on VMware Cloud Foundation 9.0.">Troubleshooting CDP filter installation</a>.</section>
+        <section class="- topic/section task/postreq section postreq" id="d1255801e239"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>If the installation fails on VMware Cloud Foundation 9.0, see <a class="- topic/xref xref" href="troubleshooting_cdp_filter_installation.html" title="Troubleshooting information to resolve the IO filter installation error that can occur when you install the CDP filter on VMware Cloud Foundation 9.0.">Troubleshooting CDP filter installation</a>.</section>
     </div>
     
 </article></main></div>

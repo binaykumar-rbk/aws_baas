@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -331,81 +331,85 @@
             
             <p class="- topic/p p">Each host must meet the following requirements before you associate the host with an
                     <span class="- topic/ph ph">RSC</span>-managed AWS account:</p>
-            <ul class="- topic/ul ul">
-                <li class="- topic/li li">The host is an SSM-managed node.<p class="- topic/p p">The host must appear as <samp class="+ topic/ph sw-d/msgph ph msgph">Online</samp>
-                        under <span class="+ topic/ph ui-d/menucascade ph menucascade"><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Systems Manager</span><abbr title="and then"> &gt; </abbr><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Fleet Manager</span></span> in the host's region.</p><p class="- topic/p p">An SSM-managed node requires the
-                        following:</p><ul class="- topic/ul ul">
-                        <li class="- topic/li li">The SSM Agent is installed and running. Many AWS-provided AMIs include
-                            the SSM Agent by default, but some do not.</li>
-                        <li class="- topic/li li">The instance has an IAM instance profile that supports Systems Manager,
-                            such as the AWS managed policy
-                                <code class="+ topic/ph pr-d/codeph ph codeph">AmazonSSMManagedInstanceCore</code>. Alternatively,
-                            Default Host Management Configuration must be enabled for the account
-                            and region.</li>
-                        <li class="- topic/li li">The host has a network path to the Systems Manager endpoints
-                                (<code class="+ topic/ph pr-d/codeph ph codeph">ssm</code>, <code class="+ topic/ph pr-d/codeph ph codeph">ssmmessages</code>, and
-                                <code class="+ topic/ph pr-d/codeph ph codeph">ec2messages</code>) for its region. This path can be
-                            through a NAT gateway, an internet gateway, or interface VPC endpoints
-                            for those services.</li>
-                    </ul></li>
-                
-                <li class="- topic/li li">The host can reach Amazon S3 over HTTPS.<p class="- topic/p p">The host downloads the Rubrik Backup
-                        Service (RBS) package and a per-host configuration bundle from Amazon S3
-                        using short-lived signed links. If the VPC uses an S3 gateway endpoint with
-                        an endpoint policy, the policy must allow these downloads.</p></li>
-                <li class="- topic/li li">The host has EC2 tags.<p class="- topic/p p">You must identify EC2 instances that host IaaS
-                        workloads with unique tags, known as <dfn class="- topic/term term">protection tags</dfn>, to
-                        identify them as protection targets. <span class="- topic/ph ph">RSC</span> uses these tags to
-                        determine which resources to discover and protect. For more information
-                        about using tags in AWS, view the <a class="- topic/xref xref" href="https://docs.aws.amazon.com/whitepapers/latest/tagging-best-practices/what-are-tags.html" target="_blank" rel="external noopener">Best Practices for Tagging AWS
-                            Resources</a> whitepaper.</p></li>
-                
-                <li class="- topic/li li">The host has the <code class="+ topic/ph pr-d/codeph ph codeph">rk_workload</code> tag.<p class="- topic/p p">Rubrik can send Systems
-                        Manager commands only to instances tagged with the
-                            <code class="+ topic/ph pr-d/codeph ph codeph">rk_workload</code> key and <code class="+ topic/ph pr-d/codeph ph codeph">MSSQL</code> or
-                            <code class="+ topic/ph pr-d/codeph ph codeph">ORACLE</code> values. The value is case-sensitive. This tag is
-                        required in addition to the protection tag. Hosts with the protection tag
-                        but not this tag fail onboarding.</p></li>
-                
-                <li class="- topic/li li">The host uses the x86_64 (64-bit Intel/AMD) architecture.<p class="- topic/p p"><span class="- topic/ph ph">RSC</span>
-                        does not support ARM-based instances, such as Graviton.</p></li>
-            </ul>
+            <div class="table-container"><table class="- topic/table table frame-all" data-cols="2"><caption><span class="- topic/desc desc tabledesc">The following table lists the requirements that each host must meet before you associate the host with an <span class="- topic/ph ph">RSC</span>-managed AWS account.</span></caption><colgroup><col style="width:33.33333333333333%"/><col style="width:66.66666666666666%"/></colgroup><thead class="- topic/thead thead">
+                        <tr class="- topic/row">
+                            <th class="- topic/entry entry colsep-1 rowsep-1" id="cces_iaas_workloads_prerequisites__entry__1">Requirement</th>
+                            <th class="- topic/entry entry colsep-0 rowsep-1" id="cces_iaas_workloads_prerequisites__entry__2">Details</th>
+                        </tr>
+                    </thead><tbody class="- topic/tbody tbody">
+                        <tr class="- topic/row">
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__1">The host is an SSM-managed node.</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__2"><p class="- topic/p p">The host must appear as <samp class="+ topic/ph sw-d/msgph ph msgph">Online</samp> under <span class="+ topic/ph ui-d/menucascade ph menucascade"><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Systems Manager</span><abbr title="and then"> &gt; </abbr><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Fleet Manager</span></span> in the host's region.</p><p class="- topic/p p">An SSM-managed node requires the three items that follow.</p></td>
+                        </tr>
+                        <tr class="- topic/row">
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__1">The SSM Agent is installed and running.</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__2">Many AWS-provided AMIs include the SSM Agent by default, but some do not.</td>
+                        </tr>
+                        <tr class="- topic/row">
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__1">The instance has an IAM instance profile that supports Systems Manager.</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__2">An example is the AWS managed policy <code class="+ topic/ph pr-d/codeph ph codeph">AmazonSSMManagedInstanceCore</code>. Alternatively, Default Host Management Configuration must be enabled for the account and region.</td>
+                        </tr>
+                        <tr class="- topic/row">
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__1">The host has a network path to the Systems Manager endpoints (<code class="+ topic/ph pr-d/codeph ph codeph">ssm</code>, <code class="+ topic/ph pr-d/codeph ph codeph">ssmmessages</code>, and <code class="+ topic/ph pr-d/codeph ph codeph">ec2messages</code>) for its region.</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__2">This path can be through a NAT gateway, an internet gateway, or interface VPC endpoints for those services.</td>
+                        </tr>
+                        
+                        <tr class="- topic/row">
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__1">The host can reach Amazon S3 over HTTPS.</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__2">The host downloads the Rubrik Backup Service (RBS) package and a per-host configuration bundle from Amazon S3 using short-lived signed links. If the VPC uses an S3 gateway endpoint with an endpoint policy, the policy must allow these downloads.</td>
+                        </tr>
+                        <tr class="- topic/row">
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__1">The host has EC2 tags.</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__2">You must identify EC2 instances that host IaaS workloads with
+                                unique tags, known as <dfn class="- topic/term term">protection tags</dfn>, to identify them
+                                as protection targets. <span class="- topic/ph ph">RSC</span> uses these tags to
+                                determine which resources to discover and protect. For more
+                                information about using tags in AWS, see the <a class="- topic/xref xref" href="https://docs.aws.amazon.com/whitepapers/latest/tagging-best-practices/what-are-tags.html" target="_blank" rel="external noopener">Best Practices for Tagging AWS
+                                    Resources</a> whitepaper.</td>
+                        </tr>
+                        
+                        <tr class="- topic/row">
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__1">The host has the <code class="+ topic/ph pr-d/codeph ph codeph">rk_workload</code> tag.</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__2">Rubrik can send Systems Manager commands only to instances tagged with the <code class="+ topic/ph pr-d/codeph ph codeph">rk_workload</code> key and <code class="+ topic/ph pr-d/codeph ph codeph">MSSQL</code> or <code class="+ topic/ph pr-d/codeph ph codeph">ORACLE</code> values. The value is case-sensitive. This tag is required in addition to the protection tag. Hosts with the protection tag but not this tag fail onboarding.</td>
+                        </tr>
+                        
+                        <tr class="- topic/row">
+                            <td class="- topic/entry entry colsep-1 rowsep-0" headers="cces_iaas_workloads_prerequisites__entry__1">The host uses the x86_64 (64-bit Intel/AMD) architecture.</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-0" headers="cces_iaas_workloads_prerequisites__entry__2"><span class="- topic/ph ph">RSC</span> does not support ARM-based instances, such as Graviton.</td>
+                        </tr>
+                    </tbody></table></div>
         </section>
         
         <section class="- topic/section section"><h2 class="- topic/title title sectiontitle">Network prerequisites</h2>
             
             <p class="- topic/p p">Each protected host must meet the following network requirements:</p>
-            <dl class="- topic/dl dl">
-                
-                    <dt class="- topic/dt dt dlterm">Outbound traffic</dt>
-                    <dd class="- topic/dd dd">The host's security groups must allow outbound TCP traffic on ports
-                        8011–8060 to the VPC CIDR. The default outbound rule (all traffic) meets
-                        this requirement.</dd>
-                
-                
-                    <dt class="- topic/dt dt dlterm">Network ACLs</dt>
-                    <dd class="- topic/dd dd">Network ACLs must allow TCP ports 8011–8060 from the host's subnet to the
-                        endpoint's subnets, and must also allow the return traffic.</dd>
-                
-                
-                    <dt class="- topic/dt dt dlterm">DNS</dt>
-                    <dd class="- topic/dd dd">Hosts connect to the Rubrik endpoint using their AWS-assigned DNS names
-                            (<code class="+ topic/ph pr-d/codeph ph codeph">*.vpce.amazonaws.com</code>). <span class="- topic/ph ph">RSC</span> configures
-                        these names on the host. The host must be able to resolve them. The default
-                        Amazon-provided DNS resolver resolves these names. If your VPC uses custom
-                        DNS servers, they must forward these queries.</dd>
-                
-                
-                    <dt class="- topic/dt dt dlterm">IPv4</dt>
-                    <dd class="- topic/dd dd">Hosts must reach the endpoint over IPv4.</dd>
-                
-                
-                    <dt class="- topic/dt dt dlterm">Free IP addresses</dt>
-                    <dd class="- topic/dd dd">Each Availability Zone that contains protected hosts must have a subnet with
-                        at least one free IP address before the first host in the VPC is
-                        protected.</dd>
-                
-            </dl>
+            <div class="table-container"><table class="- topic/table table frame-all" data-cols="2"><caption><span class="- topic/desc desc tabledesc">The following table lists the network requirements that each protected host must meet.</span></caption><colgroup><col style="width:33.33333333333333%"/><col style="width:66.66666666666666%"/></colgroup><thead class="- topic/thead thead">
+                        <tr class="- topic/row">
+                            <th class="- topic/entry entry colsep-1 rowsep-1" id="cces_iaas_workloads_prerequisites__entry__19">Requirement</th>
+                            <th class="- topic/entry entry colsep-0 rowsep-1" id="cces_iaas_workloads_prerequisites__entry__20">Details</th>
+                        </tr>
+                    </thead><tbody class="- topic/tbody tbody">
+                        <tr class="- topic/row">
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__19">Outbound traffic</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__20">The host's security groups must allow outbound TCP traffic on ports 8011–8060 to the VPC CIDR. The default outbound rule (all traffic) meets this requirement.</td>
+                        </tr>
+                        <tr class="- topic/row">
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__19">Network ACLs</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__20">Network ACLs must allow TCP ports 8011–8060 from the host's subnet to the endpoint's subnets, and must also allow the return traffic.</td>
+                        </tr>
+                        <tr class="- topic/row">
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__19">DNS</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__20">Hosts connect to the Rubrik endpoint using their AWS-assigned DNS names (<code class="+ topic/ph pr-d/codeph ph codeph">*.vpce.amazonaws.com</code>). <span class="- topic/ph ph">RSC</span> configures these names on the host. The host must be able to resolve them. The default Amazon-provided DNS resolver resolves these names. If your VPC uses custom DNS servers, they must forward these queries.</td>
+                        </tr>
+                        <tr class="- topic/row">
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__19">IPv4</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="cces_iaas_workloads_prerequisites__entry__20">Hosts must reach the endpoint over IPv4.</td>
+                        </tr>
+                        <tr class="- topic/row">
+                            <td class="- topic/entry entry colsep-1 rowsep-0" headers="cces_iaas_workloads_prerequisites__entry__19">Free IP addresses</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-0" headers="cces_iaas_workloads_prerequisites__entry__20">Each Availability Zone that contains protected hosts must have a subnet with at least one free IP address before the first host in the VPC is protected.</td>
+                        </tr>
+                    </tbody></table></div>
         </section>
         <section class="- topic/section section"><h2 class="- topic/title title sectiontitle">Account prerequisites</h2>
             

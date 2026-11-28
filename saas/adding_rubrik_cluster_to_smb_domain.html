@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,19 +324,19 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">To enforce user authentication through Active Directory, add a Rubrik cluster that
         hosts SMB shares to an SMB domain.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1442001e74"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>You must have the following information:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d1442135e74"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>You must have the following information:<ul class="- topic/ul ul">
                 <li class="- topic/li li">Fully qualified domain name of the Active Directory (AD) server</li>
                 <li class="- topic/li li">Username and password of a user with domain access privileges</li>
                 <li class="- topic/li li">List of fully qualified hostnames of domain controllers</li>
                 <li class="- topic/li li">AD service account name of the Rubrik cluster</li>
                 <li class="- topic/li li">AD organization unit</li>
             </ul></section>
-        <section class="- topic/section task/context section context" id="d1442001e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>A Rubrik cluster securely protects data on Server Message Block (SMB) shares by
+        <section class="- topic/section task/context section context" id="d1442135e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>A Rubrik cluster securely protects data on Server Message Block (SMB) shares by
             requiring that SMB clients authenticate through Active Directory (AD) before gaining
             access to SMB shares. To begin enforcing the requirement of AD authentication for access
             to SMB shares, a Rubrik cluster must be included in the AD domain using a computer
             account.</section>
-        <section class="- topic/ol task/steps ol steps" id="d1442001e103"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1442135e103"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -365,7 +365,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">To complete the configuration, click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Add</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1442001e193"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The selected Rubrik cluster is added to the SMB domain and enforces the requirement
+        <section class="- topic/section task/result section result" id="d1442135e193"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The selected Rubrik cluster is added to the SMB domain and enforces the requirement
             of AD authentication for access to SMB shares.</section>
     </div>
     

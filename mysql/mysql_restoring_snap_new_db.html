@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -323,7 +323,7 @@
     <h1 class="- topic/title title topictitle1" id="ariaid-title1">Restoring MySQL snapshots to a new database</h1>
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Restore the MySQL snapshots to a new MySQL database.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1418702e71"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure the following:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d1418836e71"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure the following:<ul class="- topic/ul ul">
                 <li class="- topic/li li">The target MySQL server is using the same page size that was used on the server
                     on which the backup was made.</li>
                 <li class="- topic/li li">You have enabled the <code class="+ topic/ph pr-d/codeph ph codeph">innodb_file_per_table</code> option on the target
@@ -341,9 +341,9 @@
                 <li class="- topic/li li">Install the nfs-utils package on MySQL hosts where you want to restore the
                     snapshots.</li>
             </ul></section>
-        <section class="- topic/section task/context section context" id="d1418702e129"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Database recovery only recovers partial data and may result in inconsistencies. For
+        <section class="- topic/section task/context section context" id="d1418836e129"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Database recovery only recovers partial data and may result in inconsistencies. For
             consistent data recovery, recover the instance.</section>
-        <section class="- topic/ol task/steps ol steps" id="d1418702e135"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1418836e135"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Run the following command to copy data from the mounted path to the target data
                     directory:</span>
                 <div class="- topic/itemgroup task/info itemgroup info">
@@ -354,7 +354,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Once recovery is complete, query the database.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1418702e163"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have successfully restored MySQL snapshots to a new MySQL database.</section>
+        <section class="- topic/section task/result section result" id="d1418836e163"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have successfully restored MySQL snapshots to a new MySQL database.</section>
     </div>
     
 </article></main></div>

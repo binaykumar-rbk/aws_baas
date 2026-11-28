@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -326,11 +326,11 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Create an instance profile for an Exocompute EKS worker node role using AWS
         Management Console.</p>
-        <section class="- topic/section task/context section context" id="d2129086e82"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>When you add an AWS account manually, <span class="- topic/ph ph">RSC</span> requires you to provide
+        <section class="- topic/section task/context section context" id="d2129220e82"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>When you add an AWS account manually, <span class="- topic/ph ph">RSC</span> requires you to provide
             the instance profile Amazon Resource Name (ARN) for the Exocompute EKS worker node role.
             When you create an IAM role for the EC2 service from the AWS Management Console, AWS
             creates an instance profile automatically and associates it with the role.</section>
-        <section class="- topic/ol task/steps ol steps" id="d2129086e91"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2129220e91"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to AWS Management Console and access the IAM console.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/menucascade ph menucascade"><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Roles</span><abbr title="and then"> &gt; </abbr><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Create Role</span></span>.</span>
@@ -357,11 +357,11 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Create Role</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2129086e184"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have created the role. Additionally, AWS creates an instance profile with the
+        <section class="- topic/section task/result section result" id="d2129220e184"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have created the role. Additionally, AWS creates an instance profile with the
             role name and associates it with the role.<div class="- topic/note note note note_note"><span class="note__title">Note:</span> <div class="note__body">You must create two separate IAM roles
                 for Exocompute EKS Master Node Role and Exocompute EKS Worker Node Role. For more
                 information on this AWS restriction and creating the node-specific roles, see <a class="- topic/xref xref" href="https://docs.aws.amazon.com/eks/latest/userguide/create-node-role.html" target="_blank" rel="external noopener">Amazon EKS node IAM role</a>.</div></div></section>
-        <section class="- topic/section task/postreq section postreq" id="d2129086e199"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>Copy the instance profile ARN and enter it in the Instance Profile ARN field while
+        <section class="- topic/section task/postreq section postreq" id="d2129220e199"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>Copy the instance profile ARN and enter it in the Instance Profile ARN field while
             adding an AWS account manually.</section>
     </div>
     

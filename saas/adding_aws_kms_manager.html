@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,10 +324,10 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Add a secret-based AWS key manager for <span class="- topic/ph ph">RSC</span> to access your AWS KMS key
         using IAM credentials for data center archival locations.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1812229e80"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Create a new IAM role and corresponding IAM user in your AWS account with the
+        <section class="- topic/section task/prereq section prereq" id="d1812363e80"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Create a new IAM role and corresponding IAM user in your AWS account with the
             required permissions to access the keys you want to use in Rubrik for data
             encryption.</section>
-        <section class="- topic/ol task/steps ol steps" id="d1812229e86"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1812363e86"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -395,7 +395,7 @@
                 <div class="- topic/itemgroup task/stepresult itemgroup stepresult">A message appears indicating that the AWS KMS has been
                     added.</div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1812229e281"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> verifies the connectivity to the AWS KMS with the provided
+        <section class="- topic/section task/result section result" id="d1812363e281"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> verifies the connectivity to the AWS KMS with the provided
             credentials, and if the verification is successful, it adds the AWS KMS key
                 manager.<p class="- topic/p p">The new AWS KMS appears on the <span class="+ topic/ph ui-d/menucascade ph menucascade"><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Key Managers</span></span> tab. You can expand the key manager to view the storage locations,
                 key ID, and version information of the encryption keys accessible using the AWS KMS

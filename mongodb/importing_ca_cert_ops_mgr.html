@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -333,7 +333,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Import a CA certificate for Ops Manager to support physical backup and recovery of
         MongoDB sources using Ops Manager.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1915598e71"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d1915732e71"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">Ensure that no CA certificate has already expired to prevent communication
                     failure.</li>
@@ -341,12 +341,12 @@
                     certificate matches the hostname or the IP address of the Ops Manager host.</li>
             </ul>
         </section>
-        <section class="- topic/section task/context section context" id="d1915598e86"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Rubrik recommends adding only the certificate that issued the host certificate to
+        <section class="- topic/section task/context section context" id="d1915732e86"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Rubrik recommends adding only the certificate that issued the host certificate to
             the Rubrik cluster. For example, if the Ops Manager host is configured with a chain of
             CA certificates, where a root CA issues an intermediate CA 1, intermediate CA 1 issues
             an intermediate CA 2, and intermediate CA 2 issues the host certificate, add only the
             intermediate CA 2 certificate to the Rubrik cluster.</section>
-        <section class="- topic/ol task/steps ol steps" id="d1915598e92"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1915732e92"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -391,9 +391,9 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Import</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1915598e243"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> imports the CA certificate as specified and adds it to the
+        <section class="- topic/section task/result section result" id="d1915732e243"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> imports the CA certificate as specified and adds it to the
             selected Rubrik clusters.</section>
-        <section class="- topic/section task/postreq section postreq" id="d1915598e251"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>Add a MongoDB host, as described in <a class="- topic/xref xref" href="adding_mdb_host_pbr_ops_mgr.html" title="Add a MongoDB host for physical backup and recovery of MongoDB sources using Ops Manager by specifying the required configuration details to establish a connection to the port and enable data storage and retrieval on the MongoDB server.">Adding a MongoDB host for physical backup and recovery using Ops Manager</a>.</section>
+        <section class="- topic/section task/postreq section postreq" id="d1915732e251"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>Add a MongoDB host, as described in <a class="- topic/xref xref" href="adding_mdb_host_pbr_ops_mgr.html" title="Add a MongoDB host for physical backup and recovery of MongoDB sources using Ops Manager by specifying the required configuration details to establish a connection to the port and enable data storage and retrieval on the MongoDB server.">Adding a MongoDB host for physical backup and recovery using Ops Manager</a>.</section>
     </div>
     
 </article></main></div>

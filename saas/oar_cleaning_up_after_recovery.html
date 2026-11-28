@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,11 +324,11 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Clean up a recovery to delete the virtual machines that <span class="- topic/ph ph">Orchestrated Recovery</span>
         provisioned in the target environment during a test failover or <span class="- topic/ph ph">cyber recovery</span>.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1944260e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d1944394e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <p class="- topic/p p">You must have the Recover permission on the workloads included in the
                 recovery.</p>
         </section>
-        <section class="- topic/section task/context section context" id="d1944260e86"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d1944394e86"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <p class="- topic/p p">When you run a test failover or a <span class="- topic/ph ph">cyber recovery</span>, <span class="- topic/ph ph">Orchestrated Recovery</span> provisions virtual machines in the target
                 environment. These virtual machines persist after the recovery completes so that
                 you can validate recovery outcomes. Cleanup removes those virtual machines and
@@ -350,7 +350,7 @@
                 This action cannot be undone. If you want to retain the recovered virtual
                 machines, lock the recovery before triggering cleanup.</div></div>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d1944260e138"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1944394e138"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">In <span class="- topic/ph ph">RSC</span>, go to <span class="- topic/ph ph">Orchestrated Recovery</span> and select
                     Recoveries.</span>
             </li><li class="- topic/li task/step li step">
@@ -368,7 +368,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Confirm the cleanup operation.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1944260e196"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>
+        <section class="- topic/section task/result section result" id="d1944394e196"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>
             <p class="- topic/p p"><span class="- topic/ph ph">Orchestrated Recovery</span> schedules a cleanup job and begins deleting the virtual
                 machines provisioned during the recovery. You can monitor progress in the
                 recovery details page. When cleanup completes successfully, the recovery result

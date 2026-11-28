@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -326,7 +326,7 @@
         center archival location, an alert banner appears on the Data Center Archival Locations
         page. These policies can cause recovery failures or data loss. Delete the detected policies
         from your cloud provider account to restore archival operations.</p>
-        <section class="- topic/section task/context section context" id="d2208093e76"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d2208227e76"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <p class="- topic/p p">Lifecycle policies configured directly in AWS S3 or Azure Blob Storage on
                 Rubrik-managed archival locations can move backup data to offline storage tiers or
                 delete it. This can make recovery impossible and halt new backups. After you delete
@@ -339,7 +339,7 @@
                 key or IAM Role-based (AWS) authentication, update the cloud account permissions
                 under Cloud Accounts to enable scanning.</div></div>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d2208093e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2208227e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">View Details</span> on the alert banner on the Data
                     Center Archival Locations page.</span>
                 <div class="- topic/itemgroup task/stepresult itemgroup stepresult">The Cloud Provider Lifecycle Policies panel opens, listing detected
@@ -360,7 +360,7 @@
                 <span class="- topic/ph task/cmd ph cmd">Navigate to each affected bucket or container and delete the lifecycle rules
                     listed in the panel.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2208093e157"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> clears the alert during the next daily scan, which can take up
+        <section class="- topic/section task/result section result" id="d2208227e157"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> clears the alert during the next daily scan, which can take up
             to 24 hours. Archival locations that <span class="- topic/ph ph">RSC</span> flagged become available for
             selection in SLA Domain workflows.</section>
     </div>

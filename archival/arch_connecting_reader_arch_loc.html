@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,7 +324,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Connect a Rubrik cluster to an archival location as a reader Rubrik cluster for
         disaster recovery.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1832564e80"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d1832698e80"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">Add a Rubrik cluster in <span class="- topic/ph ph">RSC</span> to be used as the recovery Rubrik
                     cluster, as described in <a class="- topic/xref xref" href="../saas/connecting_a_cdm_cluster.html" title="To enhance data protection capabilities, connect a Rubrik cluster to a Rubrik Security Cloud account.">Connecting a Rubrik cluster</a>.</li>
@@ -334,7 +334,7 @@
                     cluster.</li>
             </ul>
         </section>
-        <section class="- topic/section task/context section context" id="d1832564e104"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>During a disaster scenario, if the original owner archival location is unavailable,
+        <section class="- topic/section task/context section context" id="d1832698e104"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>During a disaster scenario, if the original owner archival location is unavailable,
             you can manually connect a reader cluster. After creating the reader, you can perform a
             selective refresh on the reader cluster to recover specific data.<p class="- topic/p p">If the owner is
                 available, Rubrik recommends that you disable access to the archival location from
@@ -344,7 +344,7 @@
                     data, the archival location configuration must be the same as the configuration
                     used by the owner cluster for connecting to the archival target.</div></div>
             </div></section>
-        <section class="- topic/ol task/steps ol steps" id="d1832564e121"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1832698e121"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -396,10 +396,10 @@
                 <span class="- topic/ph task/cmd ph cmd">Review the reader location configuration details and click
                         <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Connect</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1832564e284"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> creates the new archival location on the reader cluster for
+        <section class="- topic/section task/result section result" id="d1832698e284"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> creates the new archival location on the reader cluster for
             disaster recovery and initiates a job to synchronize the new location with Rubrik
             CDM.</section>
-        <section class="- topic/section task/postreq section postreq" id="d1832564e292"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>Monitor the synchronization progress of the location on the Event Logs page.</section>
+        <section class="- topic/section task/postreq section postreq" id="d1832698e292"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>Monitor the synchronization progress of the location on the Event Logs page.</section>
     </div>
     
 </article></main></div>

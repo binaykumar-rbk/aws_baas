@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,7 +324,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Convert an existing cloud-native Rubrik Cloud Vault location from the Backup tier to
         the Recovery tier to support advanced security operations.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2042390e71"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure the following:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d2042524e71"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure the following:<ul class="- topic/ul ul">
                 <li class="- topic/li li">For cloud-native Rubrik Cloud Vault (RCV) locations, you have sufficient
                     entitlement for the Recovery tier. If you do not have sufficient entitlement,
                     contact your Rubrik account team.</li>
@@ -336,12 +336,12 @@
                     locations have the same redundancy. The conversion operation is blocked if child
                     RCV locations have different redundancy types.</li>
             </ul> For a list of workloads that support the Recovery tier, see <a class="- topic/xref xref" href="rcv_supported_workloads_recovery_tier.html" title="The Recovery tier in Rubrik Cloud Vault is restricted to supported cloud-native workloads to facilitate orchestrated recovery. This allows for periodic recovery testing to support compliance and cyber preparedness.">Supported workloads for RCV Recovery tier</a>.</section>
-        <section class="- topic/section task/context section context" id="d2042390e95"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>For cloud-native RCV locations configured with source region, you can trigger the
+        <section class="- topic/section task/context section context" id="d2042524e95"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>For cloud-native RCV locations configured with source region, you can trigger the
             tier conversion operation only at the parent location level. Recovery tier conversion is
             an asynchronous process. During conversion, regular backup and recovery operations
             continue without interruption. <span class="- topic/ph ph">RSC</span> does not support converting an RCV
             location from the Recovery tier back to the Backup tier.</section>
-        <section class="- topic/ol task/steps ol steps" id="d2042390e104"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2042524e104"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -371,7 +371,7 @@
                 <span class="- topic/ph task/cmd ph cmd">Review the estimated entitlement consumption and click
                         <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Save</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2042390e214"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> updates the RCV location to the Recovery tier. If the conversion includes a
+        <section class="- topic/section task/result section result" id="d2042524e214"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> updates the RCV location to the Recovery tier. If the conversion includes a
             redundancy change, <span class="- topic/ph ph">RSC</span> updates the redundancy type before updating the
             tier. <span class="- topic/ph ph">RSC</span> applies the redundancy and tier change to all existing and
             future child RCV locations. For more information on redundancy conversion, see <a class="- topic/xref xref" href="rcv_converting_redundancy.html" title="Convert the storage redundancy of an existing RCV on Azure Backup tier location to meet security or compliance requirements.">Converting RCV redundancy</a>.</section>

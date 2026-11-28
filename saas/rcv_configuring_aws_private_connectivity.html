@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,7 +325,7 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Enable AWS VPC interface endpoints on an existing Rubrik Cloud Vault location for
         data center workloads to route archival traffic over private network paths. You must disable
         the location before making changes to its network settings.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2393333e75"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d2393467e75"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">VPC interface endpoints for the <code class="+ topic/ph pr-d/codeph ph codeph">com.amazonaws.&lt;region&gt;.s3</code>
                     service and one for <code class="+ topic/ph pr-d/codeph ph codeph">com.amazonaws.&lt;region&gt;.sts</code>, created in
@@ -336,7 +336,7 @@
                     to the specific RCV bucket ARN that you can get using Rubrik AI.</li>
             </ul>
         </section>
-        <section class="- topic/section task/context section context" id="d2393333e102"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d2393467e102"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <p class="- topic/p p">AWS VPC interface endpoints route archival traffic from your Rubrik cluster to the
                 RCV location over private network paths. AWS interface endpoints incur additional
                 hourly and per-GB data-processing charges in your AWS account. KMS requests are
@@ -350,7 +350,7 @@
             <p class="- topic/p p">To configure private connectivity when creating a new RCV location, see <a class="- topic/xref xref" href="creating_rcv_loc_dc_workloads_aws.html" title="Create a Rubrik Cloud Vault location, assign it to a Rubrik cluster, and configure encryption with an AWS KMS or RSA key for archiving backups of data center workloads.">Creating RCV locations for AWS
                     data center workloads</a>.</p>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d2393333e124"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2393467e124"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -407,7 +407,7 @@
                     connected to this location, update their network settings to match, or the
                     readers will disconnect.</div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2393333e287"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>Rubrik Cloud Vault routes archival traffic for this location through the configured
+        <section class="- topic/section task/result section result" id="d2393467e287"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>Rubrik Cloud Vault routes archival traffic for this location through the configured
             VPC interface endpoints instead of the public internet.</section>
     </div>
     

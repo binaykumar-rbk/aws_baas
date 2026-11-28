@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,12 +325,12 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Apply transforms to modify Kubernetes resource manifests when recovering a protection
         set, by configuring image substitutions, name remapping, or JSON patch operations in the
         recovery wizard.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2363403e70"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d2363537e70"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">Your Rubrik cluster is running Rubrik CDM version 9.6.0-p1 or later.</li>
             </ul>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d2363403e82"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2363537e82"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -399,7 +399,7 @@
                 <span class="- topic/ph task/cmd ph cmd">Confirm your recovery configuration and click
                     <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Recover</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2363403e275"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> starts the recovery job and applies the transforms to each
+        <section class="- topic/section task/result section result" id="d2363537e275"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> starts the recovery job and applies the transforms to each
             resource manifest before creating resources on the target cluster. The original snapshot
             is not modified. Check the job output if any resources are missing after recovery. An
             invalid JSON patch causes the affected resource to fail at this stage.</section>

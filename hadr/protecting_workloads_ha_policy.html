@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,14 +324,14 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Assign a High Availability SLA Domain to the protected workloads that you want to
         manage with an HA Policy.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1764265e59"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Verify the following:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d1764399e59"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Verify the following:<ul class="- topic/ul ul">
                 <li class="- topic/li li">Your system meets the requirements in <a class="- topic/xref xref" href="hadr_prerequisites.html" title="Information about the requirements, supported configurations, and limitations for High Availability.">High Availability prerequisites</a>.</li>
                 <li class="- topic/li li">A High Availability (HA) Policy exists with a configured cluster pair. For more
                     information, see <a class="- topic/xref xref" href="creating_ha_policies.html" title="Create HA Policies to define the primary and secondary Rubrik cluster pair, hosts, and the archival locations that participate in a failover.">Creating HA Policies</a>.</li>
                 <li class="- topic/li li">An HA SLA Domain is created and mapped to the HA Policy. For more information,
                     see <a class="- topic/xref xref" href="creating_ha_sla_domains.html" title="Create an HA SLA Domain with bidirectional replication to protect workloads with an HA Policy.">Creating HA SLA Domains</a>.</li>
             </ul></section>
-        <section class="- topic/section task/context section context" id="d1764265e85"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Assign the HA SLA Domain to individual protected workloads on the primary cluster
+        <section class="- topic/section task/context section context" id="d1764399e85"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Assign the HA SLA Domain to individual protected workloads on the primary cluster
             to start managing the workloads with the HA Policy. Rubrik recommends that you assign
             the HA SLA Domain to all protected workloads running on the host. Otherwise, workloads
             on the host that are not assigned to the associated HA SLA Domain stop being backed up
@@ -339,7 +339,7 @@
 <div class="- topic/note note note note_note"><span class="note__title">Note:</span> <div class="note__body">A host can belong to only one HA Policy. All protected workloads
                 on a host that are part of the HA Policy must use an HA SLA Domain mapped to that
                 same policy.</div></div></section>
-        <section class="- topic/ol task/steps ol steps" id="d1764265e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1764399e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">If you have not already done so, add the hosts where the protected workloads
                     reside to the HA Policy.</span>
                 <div class="- topic/itemgroup task/info itemgroup info">
@@ -393,7 +393,7 @@
                 <span class="- topic/ph task/cmd ph cmd">For each additional protected workload that you want to manage with the HA Policy, 
                 navigate to the workload and assign the HA SLA Domain.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1764265e208"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have added the hosts and protected workloads to the HA Policy. The primary
+        <section class="- topic/section task/result section result" id="d1764399e208"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have added the hosts and protected workloads to the HA Policy. The primary
             cluster replicates snapshots of protected workloads to the secondary cluster according
             to the HA SLA Domain configuration. You can monitor failover readiness on the HA Policy
             details page.<div class="- topic/note note tip note_tip"><span class="note__title">Tip:</span> <div class="note__body">If a host has protected workloads that are not assigned to

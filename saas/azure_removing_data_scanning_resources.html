@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -326,7 +326,7 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">After disabling data scanning, remove the Rubrik-created Azure resources by running a
         PowerShell cleanup script for an Azure subscription. The script preserves all resource
         groups and custom resources.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1647471e76"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d1647605e76"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">Ensure you have the Contributor role on the Azure subscription.</li>
                 <li class="- topic/li li">Download the <code class="+ topic/ph pr-d/codeph ph codeph">rubrik_resource_cleanup.ps1</code> script to your local
@@ -334,7 +334,7 @@
                     of the <code class="+ topic/ph pr-d/codeph ph codeph">rubrik_resource_cleanup.ps1</code> script.</li>
             </ul>
         </section>
-        <section class="- topic/section task/context section context" id="d1647471e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>The Azure resource cleanup script removes all Rubrik-created Azure resources, such
+        <section class="- topic/section task/context section context" id="d1647605e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>The Azure resource cleanup script removes all Rubrik-created Azure resources, such
             as Function Apps, Storage Accounts, and Key Vaults, while preserving your custom
             resources and resource groups. The script works by scanning the subscription for Rubrik
             resources and identifying the resource groups that contain them.<div class="- topic/p p">The script includes
@@ -354,7 +354,7 @@
                 <li class="- topic/li li"><code class="+ topic/ph pr-d/codeph ph codeph">Target</code>: Use this for target subscriptions that were being
                     scanned. The script scans primarily for SQL Servers and Databases.</li>
             </ul></section>
-        <section class="- topic/ol task/steps ol steps" id="d1647471e130"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1647605e130"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to the Azure portal.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click the Cloud Shell icon in the top navigation bar.</span>
@@ -412,7 +412,7 @@
                     </li>
                 </ul>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1647471e267"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have successfully removed the data scanning resources from <span class="- topic/ph ph">RSC</span>.</section>
+        <section class="- topic/section task/result section result" id="d1647605e267"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have successfully removed the data scanning resources from <span class="- topic/ph ph">RSC</span>.</section>
     </div>
     
 </article></main></div>

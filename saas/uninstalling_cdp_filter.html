@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -323,7 +323,7 @@
     <h1 class="- topic/title title topictitle1" id="ariaid-title1">Uninstalling the CDP filter</h1>
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Uninstall the CDP filter to stop continuous data protection.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2104508e70"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d2104642e70"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <div class="- topic/p p">To uninstall a CDP filter that is not part of a DRS cluster, confirm the following:<ul class="- topic/ul ul">
                     <li class="- topic/li li">The VMware compute cluster is configured in DRS mode or the virtual machine
                         is powered off.</li>
@@ -336,7 +336,7 @@
                 <li class="- topic/li li">All hosts have the vMotion Traffic Tag enabled.</li>
             </ul>
         </section>
-        <section class="- topic/section task/context section context" id="d2104508e102"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Only user accounts with data management privileges to manage the CDP IO filter or
+        <section class="- topic/section task/context section context" id="d2104642e102"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Only user accounts with data management privileges to manage the CDP IO filter or
             with administrator or owner roles can perform this task.<p class="- topic/p p">You can uninstall the CDP
                 filter if you no longer need it or if you remove the vCenter from the Rubrik
                 cluster.</p><p class="- topic/p p">If the vLCM cluster does not manage the vSphere cluster, <span class="- topic/ph ph">RSC</span> only issues a request to the vCenter Server to uninstall the CDP
@@ -344,7 +344,7 @@
                 request to the vCenter Server to uninstall the CDP filter, <span class="- topic/ph ph">RSC</span> also
                 issues a remediation request to the vSphere cluster. The remediation request is
                 necessary for the CDP filter to operate as designed.</p></section>
-        <section class="- topic/ol task/steps ol steps" id="d2104508e120"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2104642e120"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and
@@ -370,7 +370,7 @@
                 <div class="- topic/itemgroup task/stepresult itemgroup stepresult">An uninstalling status message appears. This can take a significant
                     period of time on a very large cluster.</div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2104508e204"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>After the filter is uninstalled, the CDP filter status changes to Uninstalled.<p class="- topic/p p">If
+        <section class="- topic/section task/result section result" id="d2104642e204"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>After the filter is uninstalled, the CDP filter status changes to Uninstalled.<p class="- topic/p p">If
                 the vLCM cluster manages the vSphere cluster, the corresponding uninstallation task
                 named Uninstall IO Filter on the vCenter Server will be marked as Failed and a
                 subsequent task Remediate Cluster will be marked as Successful.</p></section>

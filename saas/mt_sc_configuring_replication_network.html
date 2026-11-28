@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,7 +324,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Managed Service Provider (MSP) administrators configure the replication network paths that a tenant can use when
         creating replication pairings on a shared cluster.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1725050e69"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure you meet the following requirements:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d1725184e69"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure you meet the following requirements:<ul class="- topic/ul ul">
                 <li class="- topic/li li">Your user account in the <span class="- topic/ph ph">RSC</span> primary account has the
                         <code class="+ topic/ph pr-d/codeph ph codeph">Create and Edit Dedicated Tenant Accounts</code> permission.</li>
                 <li class="- topic/li li">All relevant shared clusters are registered to the primary account.</li>
@@ -332,14 +332,14 @@
                     or clusters assigned to it.</li>
                 <li class="- topic/li li">The cluster's network interfaces are configured.</li>
             </ul></section>
-        <section class="- topic/section task/context section context" id="d1725050e98"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d1725184e98"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <p class="- topic/p p">Replication network configuration is set in the primary account because the MSP owns
                 the physical network topology, VLAN provisioning, NAT gateway placement, and
                 firewall rules. The tenant account can view but cannot modify this configuration.
                 When creating a replication pairing, the tenant selects which approved path to
                 use.</p>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d1725050e107"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1725184e107"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">In the <span class="- topic/ph ph">RSC</span> primary account, navigate to <span class="+ topic/ph ui-d/menucascade ph menucascade"><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Dedicated Tenants</span><abbr title="and then"> &gt; </abbr><span class="+ topic/ph ui-d/uicontrol ph uicontrol"><var class="+ topic/keyword sw-d/varname keyword varname">Tenant Account</var></span><abbr title="and then"> &gt; </abbr><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Manage Clusters</span></span> and click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Next</span>.</span>
                 <div class="- topic/itemgroup task/stepresult itemgroup stepresult">The replication network path configuration page appears for the selected
                     cluster and tenant combination.</div>
@@ -365,12 +365,12 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Save</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1725050e183"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>
+        <section class="- topic/section task/result section result" id="d1725184e183"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>
             <p class="- topic/p p"><span class="- topic/ph ph">RSC</span> saves the network configuration as a property of the cluster and tenant
                 assignment. The tenant account can now view the configured paths in read-only mode
                 when creating a replication pairing.</p>
         </section>
-        <section class="- topic/section task/postreq section postreq" id="d1725050e194"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>
+        <section class="- topic/section task/postreq section postreq" id="d1725184e194"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>
             <p class="- topic/p p">After the initial configuration, the following lifecycle rules apply:</p>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">The MSP can add new paths to an existing cluster and tenant assignment at any

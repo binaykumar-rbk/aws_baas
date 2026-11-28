@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -331,7 +331,7 @@
         the required roles in <span class="- topic/ph ph">RSC</span>. <span class="- topic/ph ph">You add the
             AWS account manually using the self-managed deployment model where you provision and
             manage compute resources such as Exocompute in your own AWS account</span>.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1549828e89"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Before adding an AWS account in <span class="- topic/ph ph">RSC</span>, you must:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d1549962e89"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Before adding an AWS account in <span class="- topic/ph ph">RSC</span>, you must:<ul class="- topic/ul ul">
                 <li class="- topic/li li">Review and adjust Service Control Policies (SCPs) to ensure they do not restrict
                     necessary permissions, as SCPs can impact the <span class="- topic/ph ph">RSC</span> operations.
                     The <a class="- topic/xref xref" href="aws_scp_restrictions.html" title="Service control policies can restrict actions in AWS environments, potentially obstructing RSC operations such as S3 bucket creation. Understanding and adjusting these policies ensures RSC functionality while maintaining security and compliance.">AWS SCP restrictions</a> topic provides more information
@@ -352,7 +352,7 @@
                     recovery task may fail.</li>
             </ul><div class="- topic/note note note note_note"><span class="note__title">Note:</span> <div class="note__body"><span class="- topic/ph ph">RSC</span> does not support the
                 multiple-role IAM architecture when you add an AWS account manually.</div></div></section>
-        <section class="- topic/section task/context section context" id="d1549828e149"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>You can add an AWS account manually for protection using the
+        <section class="- topic/section task/context section context" id="d1549962e149"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>You can add an AWS account manually for protection using the
             self-managed deployment model by creating the required IAM roles in the AWS Management
             Console and entering their ARNs in <span class="- topic/ph ph">RSC</span>. In the self-managed deployment
             model, you provision and maintain compute resources, VPCs, subnets, security groups, and
@@ -365,7 +365,7 @@
             <p class="- topic/p p">This task has five stages: Open the add-account wizard, Select the use case and
                 permissions, Identify the account and regions, Set the role options, and Create the
                 roles and enter their ARNs.</p></section>
-        <section class="- topic/ol task/steps ol steps" id="d1549828e166"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><div class="- topic/li task/stepsection li stepsection">Stage 1: Open the add-account wizard</div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1549962e166"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><div class="- topic/li task/stepsection li stepsection">Stage 1: Open the add-account wizard</div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to the AWS Management Console using the AWS account you are
                     adding.</span>
                 <div class="- topic/itemgroup task/stepresult itemgroup stepresult">The AWS Management Console page appears.</div>
@@ -556,7 +556,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Submit</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1549828e674"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> creates the AWS cloud account for the specified AWS account with
+        <section class="- topic/section task/result section result" id="d1549962e674"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> creates the AWS cloud account for the specified AWS account with
             the IAM user and displays the account on the AWS page.</section>
     </div>
     

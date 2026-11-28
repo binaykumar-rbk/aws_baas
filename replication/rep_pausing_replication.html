@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -323,14 +323,14 @@
     <h1 class="- topic/title title topictitle1" id="ariaid-title1">Pausing replication</h1>
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Pause replication jobs temporarily to reduce network bandwidth demand.</p>
-        <section class="- topic/section task/context section context" id="d1806422e71"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Pausing replication from a source Rubrik cluster to a target Rubrik cluster does
+        <section class="- topic/section task/context section context" id="d1806556e71"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Pausing replication from a source Rubrik cluster to a target Rubrik cluster does
             not pause replication from other source Rubrik clusters to the same target Rubrik
                 cluster.<p class="- topic/p p">When a Rubrik cluster is a replication target, pausing replication across
                 the cluster can reduce demand on network bandwidth for the duration of the
                 pause.</p><div class="- topic/note note note note_note"><span class="note__title">Note:</span> <div class="note__body">You can configure a Quorum Authorization (QAuth)
                 policy for one or both the Rubrik clusters to prevent a user from pausing
                 replication between source and target clusters.</div></div></section>
-        <section class="- topic/ol task/steps ol steps" id="d1806422e85"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1806556e85"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -362,7 +362,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Pause</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1806422e180"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> completes, pauses, or cancels the in-progress replication jobs
+        <section class="- topic/section task/result section result" id="d1806556e180"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> completes, pauses, or cancels the in-progress replication jobs
             before pausing future replication activity from the source Rubrik cluster. Other target
             Rubrik clusters that use this cluster as a replication source continue to use network
             bandwidth for those replication jobs.</section>

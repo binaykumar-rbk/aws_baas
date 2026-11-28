@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -327,18 +327,18 @@
         configuration. Then, use the downloaded backup image to retrieve transaction logs required
         for verifying the Db2 data retrieval process on Rubrik CDM versions 9.0.1 or
         later.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1924128e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure that you are a part of the <code class="+ topic/ph pr-d/codeph ph codeph">Rubrik_Db2</code> security group to run
+        <section class="- topic/section task/prereq section prereq" id="d1924262e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure that you are a part of the <code class="+ topic/ph pr-d/codeph ph codeph">Rubrik_Db2</code> security group to run
             the fetch tool.</section>
-        <section class="- topic/section task/context section context" id="d1924128e86"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Use the downloaded image to troubleshoot potential issues and recover granular data
+        <section class="- topic/section task/context section context" id="d1924262e86"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Use the downloaded image to troubleshoot potential issues and recover granular data
             within the Db2 environment. The database can be in any of the following configurations:<ul class="- topic/ul ul">
                 <li class="- topic/li li">For Linux: standalone, Database Partitioning Feature, or High Availability
                     Disaster Recovery</li>
                 <li class="- topic/li li">For Windows: standalone or High Availability Disaster Recovery</li>
             </ul></section>
-        <section class="- topic/ol task/steps ol steps" id="d1924128e100"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><div class="- topic/ol task/steps ol steps"><div class="- topic/li task/step li step p">
+        <section class="- topic/ol task/steps ol steps" id="d1924262e100"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><div class="- topic/ol task/steps ol steps"><div class="- topic/li task/step li step p">
                 <span class="- topic/ph task/cmd ph cmd">Based on your operating system, perform one of the following:</span>
                 <div class="- topic/itemgroup task/info itemgroup info">
-                    <ul class="nav nav-tabs" role="tablist" aria-labelledby="tablist-d1924127e44"><li class="nav-item"><span class="nav-link active" data-bs-toggle="tab" role="tab" aria-selected="true" id="tab-d1924127e46" href="#d1924127e46-1" aria-controls="d1924127e46-1">Linux</span></li><li class="nav-item"><span class="nav-link" data-bs-toggle="tab" role="tab" aria-selected="false" id="tab-d1924127e201" href="#d1924127e201-2" aria-controls="d1924127e201-2">Windows</span></li></ul><div class="tab-content"><div role="tabpanel" class="tab-pane fade show active" id="d1924127e46-1" aria-labelledby="tab-d1924127e46"><div class="tab-pane-wrapper"><dd class="- topic/dd dd">
+                    <ul class="nav nav-tabs" role="tablist" aria-labelledby="tablist-d1924261e44"><li class="nav-item"><span class="nav-link active" data-bs-toggle="tab" role="tab" aria-selected="true" id="tab-d1924261e46" href="#d1924261e46-1" aria-controls="d1924261e46-1">Linux</span></li><li class="nav-item"><span class="nav-link" data-bs-toggle="tab" role="tab" aria-selected="false" id="tab-d1924261e201" href="#d1924261e201-2" aria-controls="d1924261e201-2">Windows</span></li></ul><div class="tab-content"><div role="tabpanel" class="tab-pane fade show active" id="d1924261e46-1" aria-labelledby="tab-d1924261e46"><div class="tab-pane-wrapper"><dd class="- topic/dd dd">
                                 <ol class="- topic/ol ol" type="a">
                                     <li class="- topic/li li">
                                         <p class="- topic/p p">Log in to the Db2 host.</p>
@@ -417,7 +417,7 @@
                                             example:<pre class="+ topic/pre pr-d/codeblock pre codeblock"><code>/usr/bin/rubrik/db2/db2_fetch_tool --src_instance_type=STANDALONE --src_workloadid=e2e7c59e-ed92-48da-a89f-a48e454db5d7 --chain_number=2 --start_log_seq_number=510 --end_log_seq_number=511 --logstream=0 --log_out_dir=$HOME/backup_logs/ --tool_log_path=/tmp/Db2_fetch_tool.log --fetch_tool_log_path=/tmp/vendorlib.log</code></pre></div>
                                     </li>
                                 </ol>
-                            </dd></div></div><div role="tabpanel" class="tab-pane fade" id="d1924127e201-2" aria-labelledby="tab-d1924127e201"><div class="tab-pane-wrapper"><dd class="- topic/dd dd">
+                            </dd></div></div><div role="tabpanel" class="tab-pane fade" id="d1924261e201-2" aria-labelledby="tab-d1924261e201"><div class="tab-pane-wrapper"><dd class="- topic/dd dd">
                                 <ol class="- topic/ol ol" type="a">
                                     <li class="- topic/li li">
                                         <p class="- topic/p p">Create a temporary directory.</p>
@@ -478,7 +478,7 @@
                             </dd></div></div></div>
                 </div>
             </div></div></section>
-        <section class="- topic/section task/result section result" id="d1924128e379"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The fetch tool downloads the archived log backup image. The downloaded image can be
+        <section class="- topic/section task/result section result" id="d1924262e379"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The fetch tool downloads the archived log backup image. The downloaded image can be
             used to validate the data retrieval process across different configurations.</section>
     </div>
     

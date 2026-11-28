@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,7 +324,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Resolve DNS debug log file path issues on a recovered domain controller by verifying
         and correcting the LogFilePath registry value.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1840524e70"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d1840658e70"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <div class="- topic/p p">Ensure you meet the following requirements:<ul class="- topic/ul ul">
                     <li class="- topic/li li">System state recovery to the target virtual machine is complete.</li>
                     <li class="- topic/li li">You have confirmed that the DNS Service is not running on the recovered
@@ -333,7 +333,7 @@
                         controller.</li>
                 </ul></div>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d1840524e90"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1840658e90"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Verify that the DNS Service is not running.</span>
                 <div class="- topic/itemgroup task/info itemgroup info">
                     <p class="- topic/p p">Run the following PowerShell command:</p>
@@ -397,7 +397,7 @@ Get-DnsServerDiagnostics | Select-Object LogFilePath, EnableLoggingToFile</code>
                 <div class="- topic/itemgroup task/stepresult itemgroup stepresult">The DNS Service status shows <dfn class="- topic/term term">Running</dfn> and the
                         <code class="+ topic/ph pr-d/codeph ph codeph">LogFilePath</code> reflects the corrected path.</div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1840524e240"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The DNS Service is running on the recovered domain controller. Name resolution for
+        <section class="- topic/section task/result section result" id="d1840658e240"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The DNS Service is running on the recovered domain controller. Name resolution for
             the domain is restored.</section>
     </div>
     

@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,7 +324,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Add an Amazon S3 archival location for data center workloads in <span class="- topic/ph ph">RSC</span>
         and configure its storage, encryption, and advanced settings.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1302549e84"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Use CDM version 9.1.3-p4 or later for the Rubrik cluster associated with the
+        <section class="- topic/section task/prereq section prereq" id="d1302683e84"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Use CDM version 9.1.3-p4 or later for the Rubrik cluster associated with the
             archival location if you use an account type that relies on IAM roles to access the
             Amazon S3 archival location. <div class="- topic/note note important note_important"><span class="note__title">Important:</span> <div class="note__body">Do not use lifecycle policies
                 outside of <span class="- topic/ph ph">RSC</span> to move Amazon S3 archiving data to an offline
@@ -338,11 +338,11 @@
                     <li class="- topic/li li">Amazon S3 Glacier Flexible Retrieval storage class</li>
                     <li class="- topic/li li">Amazon S3 Glacier Deep Archive storage class</li>
                 </ul></div></div></section>
-        <section class="- topic/section task/context section context" id="d1302549e109"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>You can add Amazon S3 archival locations to protect data in data center workloads.
+        <section class="- topic/section task/context section context" id="d1302683e109"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>You can add Amazon S3 archival locations to protect data in data center workloads.
             You can set account authentication based on IAM roles or access keys for accessing the
             Amazon S3 archival location. Rubrik recommends using IAM role-based authentication for
             better security and convenience.</section>
-        <section class="- topic/ol task/steps ol steps" id="d1302549e115"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1302683e115"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -444,7 +444,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Create</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1302549e417"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> initiates a job to create the archival location. When the job is
+        <section class="- topic/section task/result section result" id="d1302683e417"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> initiates a job to create the archival location. When the job is
             running, the <code class="+ topic/ph pr-d/codeph ph codeph">Status</code> column displays a loading symbol, which disappears
             when the location is created successfully.<div class="- topic/note note note note_note"><span class="note__title">Note:</span> <div class="note__body">If the job fails, <span class="- topic/ph ph">RSC</span>
                 removes the location entry from the Archival Locations page. The Events tab displays

@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,12 +324,12 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Recover Salesforce records, where <span class="- topic/ph ph">RSC</span> automatically includes the
         parent record in the recovery operation when it is a mandatory relationship.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2040624e84"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure that you have completed the following prerequisites:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d2040758e84"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure that you have completed the following prerequisites:<ul class="- topic/ul ul">
                 <li class="- topic/li li">You have the required permissions to perform recovery operations in <span class="- topic/ph ph">RSC</span>. For more information, see <a class="- topic/xref xref" href="salesforce_permissions.html" title="Backing up and restoring data requires that you assign certain Salesforce permissions for user account authentication in Salesforce.">Salesforce permissions for backup and recovery</a>.</li>
                 <li class="- topic/li li">A snapshot of the Salesforce organization that contains the records to recover
                     is available.</li>
             </ul></section>
-        <section class="- topic/section task/context section context" id="d2040624e104"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d2040758e104"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <p class="- topic/p p">Some Salesforce objects have mandatory parent relationships. When recovering a
                 record, <span class="- topic/ph ph">RSC</span> identifies any required relationship and prevents you
                 from removing it on the Hierarchy Restore page.</p>
@@ -337,7 +337,7 @@
                 incomplete or missing relationships in Salesforce. <span class="- topic/ph ph">RSC</span> fixes those
                 relationships before writing the recovered data to Salesforce.</p>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d2040624e125"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2040758e125"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -364,7 +364,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Review the recovery summary and click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Submit</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2040624e203"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> validates and fixes any incomplete or missing relationships and
+        <section class="- topic/section task/result section result" id="d2040758e203"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> validates and fixes any incomplete or missing relationships and
             then recovers the selected records along with the required parent records to Salesforce.
             If a required parent record does not exist in Salesforce, <span class="- topic/ph ph">RSC</span> creates
             the parent record. If the parent record already exists in Salesforce, <span class="- topic/ph ph">RSC</span> does not overwrite it.</section>

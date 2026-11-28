@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -330,7 +330,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Recover the Admin DB object of a MongoDB source to return the custom roles and users
         of the source to the state in a selected snapshot.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2161497e73"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d2161631e73"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <p class="- topic/p p">Confirm the following:</p>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">The Admin DB object has at least one snapshot.</li>
@@ -340,7 +340,7 @@
                 <li class="- topic/li li">No database recovery is running on the same source.</li>
             </ul>
         </section>
-        <section class="- topic/section task/context section context" id="d2161497e100"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d2161631e100"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <div class="- topic/note note important note_important"><span class="note__title">Important:</span> <div class="note__body">The recovery deletes all custom users and roles on the target
                 source, except the restore user and the roles assigned to it, and then recreates
                 them from the snapshot. Because the recovery applies at the source level, it affects
@@ -350,7 +350,7 @@
             <p class="- topic/p p">The recovery does not change databases or collections. To recover data, you must use
                 a separate database recovery.</p>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d2161497e119"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2161631e119"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Data
@@ -404,12 +404,12 @@
                     overwrites the current users and roles, and click
                         <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Recover</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2161497e284"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> recovers the RBAC configuration of the MongoDB source. You can
+        <section class="- topic/section task/result section result" id="d2161631e284"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> recovers the RBAC configuration of the MongoDB source. You can
             monitor the status of the recovery on the Events page. Recovered SCRAM users cannot log
             in until you reset their passwords. If the recovery fails, you can run the recovery
             again from the same snapshot. Each run deletes custom users and roles first, so the
             target converges on the state in the snapshot.</section>
-        <section class="- topic/section task/postreq section postreq" id="d2161497e292"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>
+        <section class="- topic/section task/postreq section postreq" id="d2161631e292"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>
             <div class="- topic/note note important note_important"><span class="note__title">Important:</span> <div class="note__body">You must reset the password of each recovered SCRAM user. <span class="- topic/ph ph">RSC</span> assigns a random password to each recovered SCRAM user during
                 the recovery and does not store or display it. LDAP users do not require a password
                 reset.</div></div>

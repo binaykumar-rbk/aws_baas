@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,13 +325,13 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Pause scheduled backup, archival, and replication actions for
         a specific database workload without affecting the protection of other objects managed by
         the SLA Domain.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1357740e71"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure that you use a Rubrik cluster running CDM version 9.5.1 or later. You must
+        <section class="- topic/section task/prereq section prereq" id="d1357874e71"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure that you use a Rubrik cluster running CDM version 9.5.1 or later. You must
             have administrator privileges to pause or resume protection for Informix
             instances.</section>
-        <section class="- topic/section task/context section context" id="d1357740e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>This task is useful when you need to perform maintenance or upgrades
+        <section class="- topic/section task/context section context" id="d1357874e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>This task is useful when you need to perform maintenance or upgrades
             on a database workload. You can pause backups to prevent failed-backup alerts from
             appearing on your monitoring dashboard.</section>
-        <section class="- topic/ol task/steps ol steps" id="d1357740e83"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1357874e83"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Data Protection</span>.</span>
@@ -357,7 +357,7 @@
                             assigned to the object.</td>
                     </tr></tbody></table></div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1357740e178"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> pauses or resumes protection for the selected
+        <section class="- topic/section task/result section result" id="d1357874e178"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> pauses or resumes protection for the selected
             object. If you resume protection outside the active backup window, <span class="- topic/ph ph">RSC</span> also initiates a new backup. <p class="- topic/p p">If Quorum Authorization is enabled for the
                 environment, <span class="- topic/ph ph">RSC</span> requires QAuth approval to complete a pause or
                 resume request.</p></section>

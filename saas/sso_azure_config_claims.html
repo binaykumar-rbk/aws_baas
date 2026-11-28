@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,15 +324,15 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">In the Azure portal, configure the claims for <span class="- topic/ph ph">RSC</span> by assigning values to the
         email address and group attributes.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2083235e73"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Upload the Rubrik metadata file to the enterprise application in Azure, as described
+        <section class="- topic/section task/prereq section prereq" id="d2083369e73"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Upload the Rubrik metadata file to the enterprise application in Azure, as described
             in <a class="- topic/xref xref" href="sso_azure_uploading_rsc_metadata_file.html" title="Upload the Rubrik metadata file to the enterprise application in Azure.">Uploading the Rubrik metadata file</a>.</section>
-        <section class="- topic/section task/context section context" id="d2083235e82"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>When a user authenticates to the <span class="- topic/ph ph">RSC</span> application using SSO, Azure
+        <section class="- topic/section task/context section context" id="d2083369e82"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>When a user authenticates to the <span class="- topic/ph ph">RSC</span> application using SSO, Azure
             sends <span class="- topic/ph ph">RSC</span> a SAML token for the user with claims that uniquely identify
             the user. The User Attributes &amp; Claims section on the SAML-based Sign-on page for
             the enterprise application lists the claims that are issued by default. You can
             customize the user attributes and claims by deleting the default claims and adding the
             claims required by <span class="- topic/ph ph">RSC</span>, as listed in <a class="- topic/xref xref" href="sso_azure_user_attributes_and_claims.html" title="For SSO authentication, RSC requires that Azure issue specific claims and attributes.">User attributes and claims in Azure</a>.</section>
-        <section class="- topic/ol task/steps ol steps" id="d2083235e100"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2083369e100"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">In the <span class="+ topic/keyword ui-d/wintitle keyword wintitle">User Attributes &amp; Claims</span> section of the
                     SAML-based Sign-on page, click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Edit</span>.</span>
                 <div class="- topic/itemgroup task/stepresult itemgroup stepresult">The User Attributes &amp; Claims page appears with the default values
@@ -356,8 +356,8 @@
                 <span class="- topic/ph task/cmd ph cmd">Add additional claims using these steps, starting with <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Add new
                         claim</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2083235e177"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>Azure configures the enterprise application with the specified claims.</section>
-        <section class="- topic/section task/postreq section postreq" id="d2083235e183"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>Create custom roles to enforce role-based access control for accounts that log in
+        <section class="- topic/section task/result section result" id="d2083369e177"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>Azure configures the enterprise application with the specified claims.</section>
+        <section class="- topic/section task/postreq section postreq" id="d2083369e183"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>Create custom roles to enforce role-based access control for accounts that log in
             to <span class="- topic/ph ph">RSC</span> using Azure SSO, as described in <a class="- topic/xref xref" href="sso_azure_creating_custom_app_roles.html" title="In the Azure portal, create custom app roles to determine the permissions for user accounts that log in to RSC using Azure SSO.">Creating custom app roles</a>.</section>
     </div>
     

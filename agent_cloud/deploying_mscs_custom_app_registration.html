@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,7 +324,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Connect up to 500 Microsoft Copilot Studio environments to <span class="- topic/ph ph">Agent Cloud</span> in
         a single connection using an app registration that you create and manage.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2159859e79"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Connecting Microsoft Copilot Studio to <span class="- topic/ph ph">Agent Cloud</span> with a custom app
+        <section class="- topic/section task/prereq section prereq" id="d2159993e79"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Connecting Microsoft Copilot Studio to <span class="- topic/ph ph">Agent Cloud</span> with a custom app
             registration requires:<ul class="- topic/ul ul">
                 <li class="- topic/li li">An app registration in Microsoft Entra ID, in the same tenant as the Power
                     Platform environments.</li>
@@ -338,14 +338,14 @@
             </ul>For more information, see <a class="- topic/xref xref" href="ms_copilot_studio_requirements_limitations_agent_cloud.html" title="Deploying Agent Cloud with Microsoft Copilot Studio requires specific components, administrator roles, API access, and table permissions. The requirements differ for a custom app registration, which Rubrik recommends, and the Rubrik-managed application. A Copilot Studio limitation causes Agent Cloud to display conversations only after 30 minutes of inactivity.">Microsoft Copilot Studio requirements and limitations for Agent Cloud</a>. Custom app
             registration does not require Microsoft Entra ID Global Administrator
             permissions.</section>
-        <section class="- topic/section task/context section context" id="d2159859e109"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Rubrik recommends the custom app registration method. With a custom app
+        <section class="- topic/section task/context section context" id="d2159993e109"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Rubrik recommends the custom app registration method. With a custom app
             registration, <span class="- topic/ph ph">Agent Cloud</span> discovers every environment
             to which you added the app registration as an application user, and you select the
             environments to connect. Use this method to connect more than one environment in a
             single connection, or if you cannot obtain Global Administrator approval to consent to a
             third-party application.<p class="- topic/p p">To connect a single environment by using an application that
                 Rubrik manages, see <a class="- topic/xref xref" href="deploying_mscs_rubrik_managed_apps.html" title="Connect a single Microsoft Copilot Studio environment to Agent Cloud by using an application that Rubrik creates and manages in your Microsoft Entra tenant, to enable agent discovery, activity logging, and real-time tool blocking.">Deploying Microsoft Copilot Studio for Rubrik-managed applications</a>.</p></section>
-        <section class="- topic/ol task/steps ol steps" id="d2159859e123"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2159993e123"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">In a new browser window, log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -431,11 +431,11 @@
                 <div class="- topic/itemgroup task/info itemgroup info">To enable tool blocking, continue with the deployment. You can also enable
                     tool blocking later from the Microsoft Copilot Studio connector page.</div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2159859e341"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">Agent Cloud</span> connects the selected Microsoft Copilot Studio environments.
+        <section class="- topic/section task/result section result" id="d2159993e341"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">Agent Cloud</span> connects the selected Microsoft Copilot Studio environments.
             On the Microsoft Copilot Studio connector page, expand a connection to view each
             selected environment and its status. To see the reason <span class="- topic/ph ph">Agent Cloud</span> marks an
             environment <samp class="+ topic/ph sw-d/msgph ph msgph">Error Connecting</samp>, hover over the status.</section>
-        <section class="- topic/section task/postreq section postreq" id="d2159859e355"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>
+        <section class="- topic/section task/postreq section postreq" id="d2159993e355"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">To enable tool blocking, continue the configuration in <a class="- topic/xref xref" href="enabling_tool_blocking_custom_app_registration.html" title="Enable tool blocking so that Microsoft Copilot Studio intercepts and blocks unauthorized tool usage and policy violations in real-time using Agent Cloud for a connection that uses a custom app registration.">Enabling tool blocking on custom app registration</a>.</li>
                 <li class="- topic/li li">You cannot change the environments of a connection after you create it. To add or

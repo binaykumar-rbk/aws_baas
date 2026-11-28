@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,17 +324,17 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Troubleshooting information to resolve the IO filter installation error that can
         occur when you install the CDP filter on VMware Cloud Foundation 9.0.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2364942e70"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure that you complete the following prerequisites:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d2365076e70"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure that you complete the following prerequisites:<ul class="- topic/ul ul">
                 <li class="- topic/li li">Ensure that you have SSH access to the vCenter Server Appliance (VCSA) as the
                         <kbd class="+ topic/ph sw-d/userinput ph userinput">root</kbd> user.</li>
                 <li class="- topic/li li">Ensure that the Rubrik cluster runs a Rubrik CDM version that supports CDP on
                     vSphere 9.x or later. The <cite class="- topic/cite cite">Rubrik Compatibility Matrix</cite> guide
                     provides more information about supported versions.</li>
             </ul></section>
-        <section class="- topic/section task/context section context" id="d2364942e90"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div><p class="- topic/p p">On VMware Cloud Foundation (VCF) 9.0, the Continuous Data Protection (CDP) filter installation
+        <section class="- topic/section task/context section context" id="d2365076e90"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div><p class="- topic/p p">On VMware Cloud Foundation (VCF) 9.0, the Continuous Data Protection (CDP) filter installation
                 can fail with an IO filter installation error. The error occurs when vCenter Update
                 Manager does not trust the SSL certificate of the online depot server.</p></section>
-        <section class="- topic/ol task/steps ol steps" id="d2364942e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2365076e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Use SSH to connect to the VCSA as the <kbd class="+ topic/ph sw-d/userinput ph userinput">root</kbd> user.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Run the following command:</span>
@@ -346,8 +346,8 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span> and reinstall the CDP filter.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2364942e139"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The CDP filter installation completes without the IO filter error.</section>
-        <section class="- topic/section task/postreq section postreq" id="d2364942e145"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>If the error persists, the common name (CN) on the SSL certificate of the depot
+        <section class="- topic/section task/result section result" id="d2365076e139"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The CDP filter installation completes without the IO filter error.</section>
+        <section class="- topic/section task/postreq section postreq" id="d2365076e145"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>If the error persists, the common name (CN) on the SSL certificate of the depot
             server does not match the host name or IP address that you used in the command. To
             address this, you can generate a new SSL certificate with a CN that matches that host
             name or IP address, rerun the command, and reinstall the CDP filter.</section>

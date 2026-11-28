@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,20 +324,20 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Start a failback to restore backup and recovery operations from the secondary Rubrik
         cluster to the original primary Rubrik cluster after a failover.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1701844e58"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Verify the following:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d1701978e58"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Verify the following:<ul class="- topic/ul ul">
                 <li class="- topic/li li">A failover has completed and the secondary cluster is actively backing up
                     workloads and archiving data. For more information, see <a class="- topic/xref xref" href="performing_failover.html" title="Start a manual failover to transfer backup and recovery operations from the primary Rubrik cluster to the secondary Rubrik cluster in a High Availability Policy.">Performing a failover</a>.</li>
                 <li class="- topic/li li">If a forced failover occurred, reconciliation between the two clusters is
                     complete.</li>
                 <li class="- topic/li li">The original primary cluster becomes available again and is reachable.</li>
             </ul></section>
-        <section class="- topic/section task/context section context" id="d1701844e78"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d1701978e78"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <p class="- topic/p p">Failback restores operations to the original primary cluster after a failover event.
                 Failback uses the clean failover process: the system pauses backups on the current
                 primary (secondary) cluster, waits for all pending snapshots to replicate back to
                 the original primary cluster, and then transitions operations.</p>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d1701844e87"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1701978e87"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -370,7 +370,7 @@
                     the active cluster. Backup operations restart, and archival ownership returns to
                     the original primary cluster.</div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1701844e173"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The original primary cluster resumes normal operations, continuing incremental
+        <section class="- topic/section task/result section result" id="d1701978e173"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The original primary cluster resumes normal operations, continuing incremental
             backups and data replication to the secondary cluster, while taking back archival
                 ownership.
 <p class="- topic/p p">For snapshot archiving, <span class="- topic/ph ph">RSC</span> uploads only snapshots that

@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,13 +324,13 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Start a prioritized data recovery using the API to restore selected data for a
         OneDrive group from an indexed Microsoft 365 snapshot.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1891017e82"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Set up the API, as described in<a class="- topic/xref xref" href="m365_setting_up_api_mass_recovery.html" title="Set up the API to recover multiple Microsoft Exchange, SharePoint, or OneDrive objects for a Microsoft 365 group in a single action. Additionally, you can set up the API to perform a prioritized data recovery for Exchange, SharePoint, and OneDrive. You can recover selected, important data first from these workloads before restoring all objects.">Setting up the API for Microsoft 365 for mass recovery and prioritized data recovery</a>.</section>
-        <section class="- topic/section task/context section context" id="d1891017e91"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d1891151e82"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Set up the API, as described in<a class="- topic/xref xref" href="m365_setting_up_api_mass_recovery.html" title="Set up the API to recover multiple Microsoft Exchange, SharePoint, or OneDrive objects for a Microsoft 365 group in a single action. Additionally, you can set up the API to perform a prioritized data recovery for Exchange, SharePoint, and OneDrive. You can recover selected, important data first from these workloads before restoring all objects.">Setting up the API for Microsoft 365 for mass recovery and prioritized data recovery</a>.</section>
+        <section class="- topic/section task/context section context" id="d1891151e91"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <div class="- topic/p p">
             <div class="- topic/note note note note_note"><span class="note__title">Note:</span> <div class="note__body">This feature is not supported for Sophos customers.</div></div>
         </div>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d1891017e107"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1891151e107"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Start PowerShell.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Switch to the polaris-o365 repository.</span>
@@ -344,7 +344,7 @@
                         <pre class="+ topic/pre pr-d/codeblock pre codeblock"><code>Start-PrioritizedDataRecovery -Name prioritized-recovery -RecoveryPoint "2024-03-22 09:11:20" -SubscriptionName MSFT -ConfiguredGroupName -OneDrive_group WorkloadType OneDrive -FromTime "2024-09-03 18:50:20”  -UntilTime untilTime “2024-12-03 18:50:20” -ShouldSkipItemPermission True -InplaceRecovery True</code></pre></div>
                 </div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1891017e163"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>PowerShell displays a message indicating that prioritized data recovery has started.
+        <section class="- topic/section task/result section result" id="d1891151e163"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>PowerShell displays a message indicating that prioritized data recovery has started.
             The Events tab displays the status of the recovery and the instance ID of the
             recovery.</section>
     </div>

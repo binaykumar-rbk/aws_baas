@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,19 +324,19 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">You can resume protection for MySQL instances that were previously paused to restore
         scheduled backup operations according to the assigned SLA Domain policy.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2054838e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d2054972e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">The MySQL instances must be in a paused state.</li>
                 <li class="- topic/li li">You must have the required permissions to manage protection for MySQL instances.
                     For more information, see <a class="- topic/xref xref" href="mysql_required_perms.html" title="Information about the permissions that RSC requires to protect your MySQL instances.">Required permissions for MySQL protection</a>.</li>
             </ul>
         </section>
-        <section class="- topic/section task/context section context" id="d2054838e95"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>If an object is paused through multiple sources, such as a direct object-level
+        <section class="- topic/section task/context section context" id="d2054972e95"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>If an object is paused through multiple sources, such as a direct object-level
             pause, an ancestor object pause, an SLA Domain pause, or a cluster-level pause, you must
             resume all pause sources before scheduled backups resume for that object.<p class="- topic/p p">You can
  resume protection from either the MySQL inventory page or the Pause Management
                 page.</p></section>
-        <section class="- topic/ol task/steps ol steps" id="d2054838e103"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2054972e103"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -357,7 +357,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Resume</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2054838e171"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> resumes the protection for the selected object.<div class="- topic/note note note note_note"><span class="note__title">Note:</span> <div class="note__body">If the
+        <section class="- topic/section task/result section result" id="d2054972e171"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> resumes the protection for the selected object.<div class="- topic/note note note note_note"><span class="note__title">Note:</span> <div class="note__body">If the
                 object remains paused after resuming, a higher-level SLA Domain or cluster pause may
                 still be active. <span class="- topic/ph ph">RSC</span> displays an informational message in this case,
                 indicating that higher-level pauses are still in effect. To resolve this, resume

@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -287,12 +287,12 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">To protect your data, back up the Oracle databases on a Rubrik cluster by using an
         incremental RMAN merge.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1557851e33"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Complete all requirements described in <a class="- topic/xref xref" href="setup_oracle.html" title="You get started with Oracle database protection by installing RBS on each Oracle host and adding each host to the RSC inventory.">Set up Oracle workloads</a>.</section>
-        <section class="- topic/section task/context section context" id="d1557851e42"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Through the network file system (NFS) or secure thrift, the Oracle Recovery Manager
+        <section class="- topic/section task/prereq section prereq" id="d1557985e33"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Complete all requirements described in <a class="- topic/xref xref" href="setup_oracle.html" title="You get started with Oracle database protection by installing RBS on each Oracle host and adding each host to the RSC inventory.">Set up Oracle workloads</a>.</section>
+        <section class="- topic/section task/context section context" id="d1557985e42"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Through the network file system (NFS) or secure thrift, the Oracle Recovery Manager
             (RMAN) reads the previous snapshot and aggregates the changes to form a new
                 snapshot.<p class="- topic/p p">Backing up databases updates the RMAN settings using the
                     <span class="+ topic/keyword sw-d/cmdname keyword cmdname">CONFIGURE CONTROLFILE AUTOBACKUP ON</span> command.</p></section>
-        <section class="- topic/ol task/steps ol steps" id="d1557851e53"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1557985e53"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to the Rubrik CDM web UI.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">On the navigation menu, click <span class="+ topic/ph ui-d/menucascade ph menucascade"><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Servers &amp; Apps </span><abbr title="and then"> &gt; </abbr><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Oracle DBs</span></span>.</span>
@@ -326,7 +326,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Submit</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1557851e166"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The Rubrik cluster assigns the selected SLA Domain and the other settings to the
+        <section class="- topic/section task/result section result" id="d1557985e166"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The Rubrik cluster assigns the selected SLA Domain and the other settings to the
             host and to all databases within the selection group.</section>
     </div>
     

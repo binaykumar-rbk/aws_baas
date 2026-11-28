@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,13 +324,13 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Configure your Active Directory domain so that <span class="- topic/ph ph">RSC</span> can track identity
         activities in the domain.</p>
-        <section class="- topic/section task/context section context" id="d1596829e78"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>To configure an AD domain manually, configure the Event Log Readers permissions,
+        <section class="- topic/section task/context section context" id="d1596963e78"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>To configure an AD domain manually, configure the Event Log Readers permissions,
             the System Access Control List (SACL) settings, and the Group Policy Object (GPO)
                 settings.<div class="- topic/note note note note_note"><span class="note__title">Note:</span> <div class="note__body">Perform these configuration steps with elevated privileges as a
                 domain administrator. You can perform the manual steps on a domain controller or on
                 a host that has the Remote Server Administration Tools (RSAT)
             installed.</div></div></section>
-        <section class="- topic/ol task/steps ol steps" id="d1596829e90"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1596963e90"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Configure the Event Log Readers permissions. For more information, see <a class="- topic/xref xref" href="ir_configuring_event_log_readers.html" title="Grant the account that RBS uses read access to the Security event log on the domain controllers, so that RSC can identify which user made each change.">Configuring Event Log Readers permissions</a>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Configure the domain partition SACL settings. For more information, see <a class="- topic/xref xref" href="ir_setting_up_sacl.html" title="Set up the System Access Control List on the domain partition to identify the actor responsible for detected actions in Active Directory.">Setting up SACLs for the domain partition</a>.</span>
@@ -340,7 +340,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Configure the GPO settings. For more information, see <a class="- topic/xref xref" href="ir_configuring_ad_domain_gpo.html" title="Create a dedicated Group Policy Object that enables the audit policies RSC requires to track changes in an Active Directory domain.">Configuring GPO settings for an AD domain</a>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1596829e128"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have manually configured the AD domain. <span class="- topic/ph ph">RSC</span> tracks and logs
+        <section class="- topic/section task/result section result" id="d1596963e128"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have manually configured the AD domain. <span class="- topic/ph ph">RSC</span> tracks and logs
             identity activity in the domain.</section>
     </div>
     

@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -323,7 +323,7 @@
     <h1 class="- topic/title title topictitle1" id="ariaid-title1">Exporting custom or generic OTLP traces</h1>
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Configure a custom agent or an OpenTelemetry Collector to export OTLP traces to <span class="- topic/ph ph">Agent Cloud</span>.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1644221e79"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>You must have: <ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d1644355e79"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>You must have: <ul class="- topic/ul ul">
                 <li class="- topic/li li">An OpenTelemetry connection created in <span class="- topic/ph ph">Agent Cloud</span>. Copy the OTLP
                     endpoint URL and bearer token from the connection wizard. For more information,
                     see <a class="- topic/xref xref" href="opentelemetry_agent_cloud_all.html#connecting_opentelemetry_agent_cloud" title="Create an OpenTelemetry connection to obtain the OTLP endpoint URL and bearer token that your instrumented AI agents use to export traces to Agent Cloud.">Creating an OpenTelemetry connection</a>.</li>
@@ -335,7 +335,7 @@
                 including <code class="+ topic/ph pr-d/codeph ph codeph">gen_ai.operation.name</code>, <code class="+ topic/ph pr-d/codeph ph codeph">gen_ai.*</code> message
                 attributes, and <code class="+ topic/ph pr-d/codeph ph codeph">gen_ai.conversation.id</code>.</p>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d1644221e117"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1644355e117"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Choose how to export traces to <span class="- topic/ph ph">Agent Cloud</span>:</span>
                 <div class="simpletable-container"><table class="- topic/simpletable task/choicetable simpletable choicetable choicetableborder"><colgroup><col style="width:50%"/><col style="width:50%"/></colgroup><thead><tr class="- topic/sthead task/chhead sthead chhead"><th scope="col" class="- topic/stentry task/choptionhd stentry choptionhd">Method</th><th scope="col" class="- topic/stentry task/chdeschd stentry chdeschd">Description</th></tr></thead><tbody><tr class="- topic/strow task/chrow strow chrow">
                         <th scope="row" class="- topic/stentry task/choption stentry choption">Direct OTLP/HTTP export</th>
@@ -369,7 +369,7 @@ service:
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Run your application and verify that a session appears in <span class="- topic/ph ph">Agent Cloud</span> within approximately 2 minutes.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1644221e210"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>Your application or Collector exports traces to <span class="- topic/ph ph">Agent Cloud</span>. Each unique
+        <section class="- topic/section task/result section result" id="d1644355e210"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>Your application or Collector exports traces to <span class="- topic/ph ph">Agent Cloud</span>. Each unique
             value of <code class="+ topic/ph pr-d/codeph ph codeph">gen_ai.conversation.id</code> appears as a separate session.</section>
     </div>
     

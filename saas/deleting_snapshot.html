@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,7 +325,7 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Delete a specific snapshot or multiple snapshots of a workload object or multiple
         objects when you want to identify unmanaged snapshots and perform cleanup activity to reduce
         cloud costs, respectively.</p>
-        <section class="- topic/section task/context section context" id="d1487969e74"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>You can delete the following specific snapshots:<ul class="- topic/ul ul">
+        <section class="- topic/section task/context section context" id="d1488103e74"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>You can delete the following specific snapshots:<ul class="- topic/ul ul">
                 <li class="- topic/li li">Policy-based snapshot with no SLA Domain assigned</li>
                 <li class="- topic/li li">Policy-based and on-demand snapshots with Forever retention policy</li>
             </ul><p class="- topic/p p">You cannot delete policy-based and on-demand snapshots with an SLA Domain
@@ -336,7 +336,7 @@
             </ul>If the object is managed by a Rubrik cluster running CDM version 9.5.1 or later,
             you can delete snapshots from individual locations without first changing the SLA Domain
             or retention of the snapshot. See <a class="- topic/xref xref" href="granular_snapshot_deletion.html" title="You can delete snapshot copies from individual locations without changing the SLA Domain or retention of the snapshot.">Granular snapshot deletion</a>.<div class="- topic/note note note note_note"><span class="note__title">Note:</span> <div class="note__body">You cannot delete a relic or active protected object.</div></div></section>
-        <section class="- topic/ol task/steps ol steps" id="d1487969e110"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1488103e110"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -419,11 +419,11 @@
                     appears. Submit the request and wait for the approval before the deletion
                     proceeds.</div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1487969e347"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> removes the selected snapshots from the specified locations. The
+        <section class="- topic/section task/result section result" id="d1488103e347"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> removes the selected snapshots from the specified locations. The
             snapshot entries are removed from the list view immediately. Actual storage capacity is
             reclaimed asynchronously based on backup chain dependencies and cluster
             deduplication.</section>
-        <section class="- topic/section task/postreq section postreq" id="d1487969e355"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>
+        <section class="- topic/section task/postreq section postreq" id="d1488103e355"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>
             <p class="- topic/p p">To reclaim storage across an entire cluster by removing relic, downloaded, protected,
                 or unprotected snapshots, see <a class="- topic/xref xref" href="cleaning_cluster_storage.html" title="Remove relic, downloaded, protected, or unprotected snapshots from a CDM cluster to reclaim storage space.">Cleaning up cluster storage</a>.</p>
         </section>

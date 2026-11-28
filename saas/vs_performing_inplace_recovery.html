@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,12 +325,12 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Perform an in-place recovery of a vSphere virtual machine to restore it to its
         original state while preserving its identity and location within the vSphere
         environment.</p>
-        <section class="- topic/section task/context section context" id="d1286988e75"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Rubrik clusters enable in-place recovery of local and archived snapshots. In-place
+        <section class="- topic/section task/context section context" id="d1287122e75"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Rubrik clusters enable in-place recovery of local and archived snapshots. In-place
             recovery is incompatible with replicated snapshots because the replication target
             cluster may lack the original ESXi hosts and datastores required to overwrite the source
             VMDK files.<div class="- topic/note note note note_note"><span class="note__title">Note:</span> <div class="note__body">To prevent the recovery job from stalling, do not initiate an in-place
                 recovery of vSphere virtual machines through VMware vCenter.</div></div></section>
-        <section class="- topic/ol task/steps ol steps" id="d1286988e87"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1287122e87"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -369,7 +369,7 @@
                 <div class="- topic/itemgroup task/stepresult itemgroup stepresult">The Events tab lists the activity log that displays the audit events
                     related to the In-Place Recovery process.</div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1286988e194"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The Rubrik cluster initiates the in-place recovery of the virtual machine with the
+        <section class="- topic/section task/result section result" id="d1287122e194"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The Rubrik cluster initiates the in-place recovery of the virtual machine with the
             selected snapshot. The recovery process does not change the name or location of the
             virtual machine.</section>
     </div>

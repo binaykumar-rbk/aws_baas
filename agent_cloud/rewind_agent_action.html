@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,13 +324,13 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Undo the changes that an AI agent action made, by restoring the affected objects to
         their state before the action.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2316533e71"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div><p class="- topic/p p">Confirm the following:</p><ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d2316667e71"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div><p class="- topic/p p">Confirm the following:</p><ul class="- topic/ul ul">
                 <li class="- topic/li li">Rubrik protects the affected object, and a complete snapshot exists that was
                     taken within seven days before the action.</li>
                 <li class="- topic/li li">The workload type is supported. For more information, see <a class="- topic/xref xref" href="supported_workloads_for_agent_rewind.html" title="Information about the workloads that Agent Rewind supports, including their restore scope, restore destination, and notes for each workload type.">Supported workloads for Agent Rewind</a>.</li>
                 <li class="- topic/li li">You have permission to perform remediation in <span class="- topic/ph ph">Agent Cloud</span>.</li>
             </ul> For details, see <a class="- topic/xref xref" href="rewind_agent_violations.html" title="Agent Rewind undoes the changes that an agent action made to your data by restoring the affected objects from Rubrik backups, without rolling back the entire workload. You can start a rewind from the Sessions page, or from any page that displays the action or alert detail tray. Rewind requires a complete Rubrik snapshot taken within seven days before the action.">Rewind agent actions</a>.</section>
-        <section class="- topic/section task/context section context" id="d2316533e99"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d2316667e99"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <p class="- topic/p p">You can start a rewind from any page that opens an action or alert details tray. The
                 starting page depends on where you discovered the issue.</p>
             <div class="table-container"><table class="- topic/table table frame-all" data-cols="3"><caption><span class="- topic/desc desc tabledesc">The following table lists where you can discover an issue and the page from
@@ -384,7 +384,7 @@
                     </tbody></table></div>
             
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d2316533e270"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2316667e270"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -422,7 +422,7 @@
                 <div class="- topic/itemgroup task/stepresult itemgroup stepresult"><span class="- topic/ph ph">Agent Cloud</span> starts the restore and shows the rewind status
                     next to the action.</div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2316533e413"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The restore starts, and the rewind status appears next to the action. The rewind
+        <section class="- topic/section task/result section result" id="d2316667e413"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The restore starts, and the rewind status appears next to the action. The rewind
             reverts only the items in the restore plan. The agent, the policy that flagged the
             action, and the alert and violation records are unchanged and remain available for
             investigation and audit.</section>

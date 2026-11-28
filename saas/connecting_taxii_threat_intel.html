@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,16 +324,16 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Connect a TAXII 2.1 server to <span class="- topic/ph ph">RSC</span> so that <span class="- topic/ph ph">Threat Monitoring</span> can scan your data using indicators of compromise from a
         TAXII feed.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2378663e85"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Complete the prerequisites in <a class="- topic/xref xref" href="prereqs_taxii_threat_intel.html" title="TAXII server, authentication, and role requirements for connecting a TAXII threat intel source to RSC.">Prerequisites for TAXII threat intel integration</a>. Have
+        <section class="- topic/section task/prereq section prereq" id="d2378797e85"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Complete the prerequisites in <a class="- topic/xref xref" href="prereqs_taxii_threat_intel.html" title="TAXII server, authentication, and role requirements for connecting a TAXII threat intel source to RSC.">Prerequisites for TAXII threat intel integration</a>. Have
             the Trusted Automated eXchange of Intelligence Information (TAXII) server URL,
             credentials, and the IDs of the collections that you want to poll ready. You must be
             signed in to <span class="- topic/ph ph">RSC</span> as an administrator or owner.</section>
-        <section class="- topic/section task/context section context" id="d2378663e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d2378797e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <p class="- topic/p p"><img class="- topic/image image" src="../reuse/conrefs/../../saas/images/hourglass.svg" width="20" alt=""/><cite class="- topic/cite cite">This topic describes a feature or features that Rubrik is gradually
                 rolling out to customers.</cite></p>
             <p class="- topic/p p">You can connect up to 10 TAXII threat intel sources.</p>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d2378663e111"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2378797e111"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -423,7 +423,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Done</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2378663e409"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">Threat Monitoring</span> uses the file hashes and YARA rules from your TAXII
+        <section class="- topic/section task/result section result" id="d2378797e409"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">Threat Monitoring</span> uses the file hashes and YARA rules from your TAXII
             collections to scan both existing snapshots and new data for threats. <span class="- topic/ph ph">RSC</span> polls the configured collections every 24 hours and ingests new IOCs that meet your
             filter settings. For more information, see <a class="- topic/xref xref" href="taxii_threat_intel_filters.html" title="Filters that Threat Monitoring applies to indicators of compromise ingested from a TAXII threat intel source.">IOC filters for TAXII threat intel sources</a>.</section>
     </div>

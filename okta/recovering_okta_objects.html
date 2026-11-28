@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,7 +324,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Recover required Okta objects using automated or on-demand snapshots of your Okta
         tenant when a critical object is accidentally deleted or changed.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1852997e73"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d1853131e73"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">Understand the recovery scope, multi-valued data rules, user status recovery
                     rules, and group rules recovery behavior, as described in <a class="- topic/xref xref" href="relationship_restore_scope.html" title="Granular recovery for Okta objects enables you to restore selected objects along with their dependencies. RSC provides options to recover selected objects, interconnected objects, and their relationships. This feature enables you to re-establish broken links and corrupted relationships, such as those between users and groups.">Relationship restore scope</a>, <a class="- topic/xref xref" href="recreate_objects_restore_relationships.html" title="RSC enhances granular recovery of critical Okta objects by discovering, displaying, and simplifying the complex, interlinked object structure and dependencies in Okta. This enables you to precisely select and manage the recovery of critical Okta objects and their associated dependencies.">Recreate objects and restore relationships</a>, <a class="- topic/xref xref" href="multivalued_data_recovery_rules.html" title="Information about how to handle conflicts for multi-valued data, both attributes and relationships, during recovery. RSC provides two options, overwrite or merge values, enabling you to select the option that best meets your organizational requirements for data consistency.">Multi-valued data recovery rules</a>, <a class="- topic/xref xref" href="user_status_recovery_rules.html" title="Information about how RSC recovers users that were in a Staged or Locked Out status when the snapshot was taken. Okta does not support reverting user statuses, so RSC provides settings to control how it restores user statuses.">User status recovery rules</a>, and <a class="- topic/xref xref" href="okta_group_rules_recovery.html" title="To recover a group rule, it is important to understand that an Okta group rule cannot exist without its target groups. RSC applies dependency-aware behavior when recovering group rules.">Okta group rules recovery</a>.</li>
@@ -335,7 +335,7 @@
                 <li class="- topic/li li">To recover objects to a different Okta tenant, follow the steps in <a class="- topic/xref xref" href="recovering_okta_objects_cross_tenant.html" title="Recover Okta directory objects from a source tenant snapshot to a different onboarded target tenant.">Recovering Okta directory objects to a different tenant</a>.</li>
             </ul>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d1852997e124"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1853131e124"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -516,7 +516,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Review all your selections and click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Recover</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1852997e643"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> starts the recovery for each selected object and recovers the
+        <section class="- topic/section task/result section result" id="d1853131e643"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> starts the recovery for each selected object and recovers the
             related objects and their relationships to the live tenant according to the selected
             recovery scope.</section>
     </div>

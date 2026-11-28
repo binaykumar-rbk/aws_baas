@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,13 +325,13 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Recover <span class="- topic/ph ph">Rubrik Cloud Cluster Elastic Storage on Amazon Web Services</span>. You can do this only when you cannot recover
         the cluster nodes by other means and the cluster has immutability enabled.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1624231e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Before you recover <span class="- topic/ph ph">Rubrik Cloud Cluster Elastic Storage on Amazon Web Services</span>, ensure that the conditions
+        <section class="- topic/section task/prereq section prereq" id="d1624365e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Before you recover <span class="- topic/ph ph">Rubrik Cloud Cluster Elastic Storage on Amazon Web Services</span>, ensure that the conditions
             described in <a class="- topic/xref xref" href="cces_recoverability.html" title="Rebuild your Rubrik Cloud Cluster Elastic Storage instance to recover cluster data when all other methods for recovering the cluster nodes fail.">Rubrik Cloud Cluster Elastic Storage recoverability</a> are met. Additionally,
             configuration settings for accessing the S3 bucket must remain the same.<p class="- topic/p p">You cannot
                 use this method to recover Live Mounts that were running on the cluster.</p><div class="- topic/note note important note_important"><span class="note__title">Important:</span> <div class="note__body">Rebuilding a cluster poses the risk of data loss. Only use this
                 task after exhausting other options and with the guidance of Rubrik
             support.</div></div></section>
-        <section class="- topic/ol task/steps ol steps" id="d1624231e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1624365e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Contact Rubrik support to enable recovery of <span class="- topic/ph ph">Rubrik Cloud Cluster Elastic Storage on Amazon Web Services</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
@@ -397,7 +397,7 @@
                 <div class="- topic/itemgroup task/stepresult itemgroup stepresult">Recovery of the cluster starts, and the cluster downloads metadata from
                     the S3 bucket.</div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1624231e283"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> creates new nodes by transferring this metadata to new nodes.
+        <section class="- topic/section task/result section result" id="d1624365e283"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> creates new nodes by transferring this metadata to new nodes.
             The cluster reconnects to <span class="- topic/ph ph">RSC</span>. The backups continue as scheduled, and
             you can access all the snapshots on the cluster.</section>
     </div>

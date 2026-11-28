@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -323,20 +323,20 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Recover some or all repositories within an Azure DevOps project to a new target
         project in a single bulk restore operation.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1312859e51"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d1312993e51"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <div class="- topic/p p">Verify that the destination organization has the required recovery permissions, or be
                 prepared to elevate privileges during the wizard. For more information, see <a class="- topic/xref xref" href="azr_devops_privilege_elevation.html" title="RSC enhances the security of your Azure DevOps environment by employing a least privilege model that limits the access granted to the minimal necessary roles and resources for both repository and Developer Collaboration recovery.">Privilege elevation for Azure DevOps recovery</a>.<div class="- topic/note note important note_important"><span class="note__title">Important:</span> <div class="note__body">The target
                     project name must not already exist in the destination organization. <span class="- topic/ph ph">RSC</span> validates the name before starting the restore and returns
                     an error if the project already exists.</div></div></div>
         </section>
-        <section class="- topic/section task/context section context" id="d1312859e72"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d1312993e72"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <p class="- topic/p p">Project-level bulk recovery lets you restore some or all repositories from a
                 protected Azure DevOps project to a new target project. You select a point in time
                 snapshot, and <span class="- topic/ph ph">RSC</span> recovers the closest available snapshot for each
                 selected repository. Use this option when you need to recover an entire project
                 rather than individual repositories.</p>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d1312859e84"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1312993e84"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -442,7 +442,7 @@
                     selected repositories in parallel. A progress view appears showing each phase of
                     the recovery job.</div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1312859e337"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>After the recovery completes, <span class="- topic/ph ph">RSC</span> displays a recovery overview page
+        <section class="- topic/section task/result section result" id="d1312993e337"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>After the recovery completes, <span class="- topic/ph ph">RSC</span> displays a recovery overview page
             that shows the status of each repository. Each repository is listed with one of the
             following statuses:<ul class="- topic/ul ul">
                 <li class="- topic/li li"><samp class="+ topic/ph sw-d/msgph ph msgph">Passed</samp>: The repository was recovered successfully.</li>
@@ -451,7 +451,7 @@
                 <li class="- topic/li li"><samp class="+ topic/ph sw-d/msgph ph msgph">Skipped</samp>: The repository was not recovered because no snapshot was
                     found for the specified point in time.</li>
             </ul></section>
-        <section class="- topic/section task/postreq section postreq" id="d1312859e363"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>You can click the <code class="+ topic/ph pr-d/codeph ph codeph">Download Report</code> option to export the full
+        <section class="- topic/section task/postreq section postreq" id="d1312993e363"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>You can click the <code class="+ topic/ph pr-d/codeph ph codeph">Download Report</code> option to export the full
             recovery report as a CSV file.</section>
     </div>
     

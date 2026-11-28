@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -323,7 +323,7 @@
     <h1 class="- topic/title title topictitle1" id="ariaid-title1">Configuring a Pydantic AI agent with OpenTelemetry</h1>
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Configure a Pydantic AI agent to export OpenTelemetry traces to <span class="- topic/ph ph">Agent Cloud</span> using the built-in instrumentation support of Pydantic AI.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1662483e79"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d1662617e79"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">Complete the requirements in <a class="- topic/xref xref" href="opentelemetry_agent_cloud_all.html#opentelemetry_requirements_agent_cloud" title="Information about the permissions, endpoint configuration, and span attributes required to connect Agent Cloud to an agent instrumented with OpenTelemetry.">OpenTelemetry requirements</a>.</li>
                 <li class="- topic/li li">Pydantic AI sets <code class="+ topic/ph pr-d/codeph ph codeph">gen_ai.conversation.id</code> automatically per run
@@ -339,7 +339,7 @@
                 spans to the tracer provider you pass to
                 <code class="+ topic/ph pr-d/codeph ph codeph">InstrumentationSettings</code>.</p>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d1662483e117"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1662617e117"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to the Pydantic AI agent CLI.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Install the required packages.</span>
@@ -371,7 +371,7 @@ Agent.instrument_all(InstrumentationSettings(tracer_provider=provider, include_c
                 <span class="- topic/ph task/cmd ph cmd">Run your agent and verify that a session appears in <span class="- topic/ph ph">Agent Cloud</span>
                     within approximately 2 minutes.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1662483e163"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>Your Pydantic AI agent exports traces to <span class="- topic/ph ph">Agent Cloud</span>. Each agent run
+        <section class="- topic/section task/result section result" id="d1662617e163"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>Your Pydantic AI agent exports traces to <span class="- topic/ph ph">Agent Cloud</span>. Each agent run
             appears as a session identified by its <code class="+ topic/ph pr-d/codeph ph codeph">gen_ai.conversation.id</code>.</section>
     </div>
     

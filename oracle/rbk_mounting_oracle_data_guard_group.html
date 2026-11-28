@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,7 +324,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Live Mount an Oracle Data Guard group to create a primary database from a
         point-in-time copy of a source Data Guard group.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1630418e75"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Complete the following:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d1630552e75"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Complete the following:<ul class="- topic/ul ul">
                 <li class="- topic/li li">If you want to mount a recovery point that is between snapshots, successfully
                     complete archived redo log backups that cover the recovery point period.</li>
                 <li class="- topic/li li">Complete the prerequisites, as described in <a class="- topic/xref xref" href="live_mount_prerequisites.html" title="Information about the requirements you must meet before you can Live Mount an Oracle database.">Live Mount prerequisites</a>. The steps for a Live Mount recovery
@@ -332,10 +332,10 @@
                     prerequisites are the same.</li>
             </ul><p class="- topic/p p">For information about recovery customization options available during this task,
                 see <a class="- topic/xref xref" href="adv_settings_oracle_live_mount_recovery.html" title="Information about advanced settings for an Oracle Live Mount recovery where you can customize the Live Mount operation.">Advanced settings for Oracle Live Mount recovery</a>.</p></section>
-        <section class="- topic/section task/context section context" id="d1630418e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>With Live Mount, the database is instantiated from a copy stored on <span class="- topic/ph ph">RSC</span>. Live Mount brings up the database with datafiles present on
+        <section class="- topic/section task/context section context" id="d1630552e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>With Live Mount, the database is instantiated from a copy stored on <span class="- topic/ph ph">RSC</span>. Live Mount brings up the database with datafiles present on
             storage, but redo logs and control files are left on the host (file system or ASM) to
             allow live migration.</section>
-        <section class="- topic/ol task/steps ol steps" id="d1630418e106"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1630552e106"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Data Protection</span>.</span>
@@ -392,12 +392,12 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Live Mount</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1630418e289"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The Oracle host mounts the NFS share exported by the Rubrik cluster and creates a
+        <section class="- topic/section task/result section result" id="d1630552e289"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The Oracle host mounts the NFS share exported by the Rubrik cluster and creates a
             primary database using datafiles from the NFS share.<div class="- topic/p p">
                 <div class="- topic/note note important note_important"><span class="note__title">Important:</span> <div class="note__body">The Live Mount fails if the live-mounted host, the RAC, or
                     the Rubrik cluster reboots.</div></div>
             </div></section>
-        <section class="- topic/section task/postreq section postreq" id="d1630418e304"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>If a Live Mount fails, you must go to the Live Mounts page, find the failed Live
+        <section class="- topic/section task/postreq section postreq" id="d1630552e304"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>If a Live Mount fails, you must go to the Live Mounts page, find the failed Live
             Mount entry, click <img class="- topic/image image" height="16" width="NaN" src="../images/ui-icons/More.svg" alt="More"/>, and then click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Unmount</span>. After the metadata from the
             failed Live Mount is removed, you can retry the Live Mount. For more information, see
                 <a class="- topic/xref xref" href="rbk_unmounting_oracle_live_mount.html" title="Unmount live mounted Oracle databases and mounted objects from RSC.">Unmounting an Oracle Live Mount on RSC</a>.</section>

@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,7 +325,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Set content capture on managed devices so that Claude Cowork sessions that Claude
         Desktop sends to <span class="- topic/ph ph">Agent Cloud</span> include prompts and tool content.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1942447e81"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Confirm the following:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d1942581e81"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Confirm the following:<ul class="- topic/ul ul">
                 <li class="- topic/li li">You have created an OpenTelemetry connection and configured the Monitoring
                     settings in Claude so that Claude Desktop sends telemetry to <span class="- topic/ph ph">Agent Cloud</span>. For more information, see <a class="- topic/xref xref" href="opentelemetry_agent_cloud_all.html#connecting_opentelemetry_agent_cloud" title="Create an OpenTelemetry connection to obtain the OTLP endpoint URL and bearer token that your instrumented AI agents use to export traces to Agent Cloud.">Creating an OpenTelemetry connection</a> and <a class="- topic/xref xref" href="claude_connections_overview.html" title="You can connect Claude Code, Claude Cowork, and Claude chat to Agent Cloud for session visibility and real-time enforcement.">Claude connections overview</a>.</li>
                 <li class="- topic/li li">You have access to the mobile device management (MDM) solution that deploys
@@ -334,14 +334,14 @@
                     the collector.</li>
             </ul>
         </section>
-        <section class="- topic/section task/context section context" id="d1942447e108"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Claude Desktop reads the <code class="+ topic/ph pr-d/codeph ph codeph">otlpContentCapture</code> setting as a list of
+        <section class="- topic/section task/context section context" id="d1942581e108"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Claude Desktop reads the <code class="+ topic/ph pr-d/codeph ph codeph">otlpContentCapture</code> setting as a list of
             values. This setting belongs to Claude Desktop and applies to any OpenTelemetry Protocol
             (OTLP) collector.<p class="- topic/p p">Claude Desktop on Enterprise and Team plans reads this setting from
                 the same managed configuration locations that this task describes. To turn content
                 capture off, set the value to an empty list, <code class="+ topic/ph pr-d/codeph ph codeph">[]</code>.</p><div class="- topic/note note important note_important"><span class="note__title">Important:</span> <div class="note__body">Claude Desktop sends prompt and tool content to the collector
                 without redaction.</div></div><div class="- topic/note note important note_important"><span class="note__title">Important:</span> <div class="note__body">Content capture has limits on the
                 sessions it covers. For more information, see <a class="- topic/xref xref" href="claude_connections_overview.html" title="You can connect Claude Code, Claude Cowork, and Claude chat to Agent Cloud for session visibility and real-time enforcement.">Claude connections overview</a>.</div></div></section>
-        <section class="- topic/ol task/steps ol steps" id="d1942447e137"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1942581e137"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Based on your operating system, deploy the setting to your managed devices:</span>
                 <div class="- topic/itemgroup task/info itemgroup info">
                     <ul class="- topic/ul ul">

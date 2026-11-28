@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -323,10 +323,10 @@
     <h1 class="- topic/title title topictitle1" id="ariaid-title1">Adding email claim rules</h1>
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Add a claim rule to define how ADFS formats email claims sent to <span class="- topic/ph ph">RSC</span>.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1508578e74"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Complete the steps in the Add Relying Party Trust Wizard as described in <a class="- topic/xref xref" href="adding_relying_party_trust.html" title="Add RSC as a Relying Party Trust in the ADFS management console to establish a trust relationship between RSC and ADFS.">Adding RSC as a Relying Party Trust</a>.</section>
-        <section class="- topic/section task/context section context" id="d1508578e83"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>ADFS offers a set of templates for configuring claims. Use the Send Claims Using a
+        <section class="- topic/section task/prereq section prereq" id="d1508712e74"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Complete the steps in the Add Relying Party Trust Wizard as described in <a class="- topic/xref xref" href="adding_relying_party_trust.html" title="Add RSC as a Relying Party Trust in the ADFS management console to establish a trust relationship between RSC and ADFS.">Adding RSC as a Relying Party Trust</a>.</section>
+        <section class="- topic/section task/context section context" id="d1508712e83"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>ADFS offers a set of templates for configuring claims. Use the Send Claims Using a
             Custom Rule template to set up a custom email rule.</section>
-        <section class="- topic/ol task/steps ol steps" id="d1508578e89"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1508712e89"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">On the Windows Server running ADFS, open the ADFS management console.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">In the left pane, open the folder of the Service Provider and click
@@ -378,8 +378,8 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">OK</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1508578e253"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The ADFS management console configures email custom claim rule.</section>
-        <section class="- topic/section task/postreq section postreq" id="d1508578e259"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>Add a group claim rule. If groups do not follow a naming convention, add a claim
+        <section class="- topic/section task/result section result" id="d1508712e253"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The ADFS management console configures email custom claim rule.</section>
+        <section class="- topic/section task/postreq section postreq" id="d1508712e259"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>Add a group claim rule. If groups do not follow a naming convention, add a claim
             rule that sends all group claims, as described in <a class="- topic/xref xref" href="adding_group_claim_rule_all_groups.html" title="Add a claim rule to include all the group claims in the outgoing token sent to RSC.">Adding a group claim rule for all groups</a>. If groups follow a naming convention, add a
             claim rule that sends all group claims followed by a group filter claim rule, as
             described in <a class="- topic/xref xref" href="adding_group_filter_claim_rules.html" title="Add claim rules that allow only group claims that start with certain characters to be sent to RSC.">Adding group filter claim rules</a>. </section>

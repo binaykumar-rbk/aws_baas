@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,13 +324,13 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Set up an advanced export to a log shipping target to receive logs of the
         transactions that are run on the primary database.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1999184e69"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Register the secondary Windows Server host on the same Rubrik cluster where the
+        <section class="- topic/section task/prereq section prereq" id="d1999318e69"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Register the secondary Windows Server host on the same Rubrik cluster where the
             primary Windows Server host is registered.</section>
-        <section class="- topic/section task/context section context" id="d1999184e75"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Setting up a log shipping target requires a primary Microsoft SQL Server database
+        <section class="- topic/section task/context section context" id="d1999318e75"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Setting up a log shipping target requires a primary Microsoft SQL Server database
             that is protected by an SLA Domain and is configured to use the Full or Bulk-logged
             recovery model.<p class="- topic/p p">The advanced method provides options to rename and provide a location
                 for each of the database files.</p></section>
-        <section class="- topic/ol task/steps ol steps" id="d1999184e83"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1999318e83"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Data
@@ -394,7 +394,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Add</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1999184e264"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The Rubrik system creates a secondary database by restoring the most recent snapshot
+        <section class="- topic/section task/result section result" id="d1999318e264"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The Rubrik system creates a secondary database by restoring the most recent snapshot
             of the primary database and prepares to ship the primary database transaction logs.
                 <p class="- topic/p p">The secondary database is established and receives the transaction logs of the
                 primary database at regular intervals.</p></section>

@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,11 +325,11 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Download the log backup images for a database to retrieve transaction logs that are
         required for verifying the Db2 data retrieval process for Rubrik CDM versions 9.0.0 and
         9.0.1.</p>
-        <section class="- topic/section task/context section context" id="d2224399e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Use the downloaded images to troubleshoot potential issues and recover granular
+        <section class="- topic/section task/context section context" id="d2224533e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Use the downloaded images to troubleshoot potential issues and recover granular
             data within the Db2 environment. The database can be in any of the following
             configurations: standalone, Database Partitioning Feature, or High Availability Disaster
             Recovery.</section>
-        <section class="- topic/ol task/steps ol steps" id="d2224399e83"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2224533e83"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to the Db2 host.</span>
                 <div class="- topic/itemgroup task/info itemgroup info">
                     <div class="- topic/p p">At the prompt, enter:<pre class="+ topic/pre pr-d/codeblock pre codeblock"><code>su - db2inst1</code></pre></div>
@@ -394,9 +394,9 @@
                         </ul></div>
                 </div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2224399e254"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The fetch tool downloads the archived log backup image. You can use the image to
+        <section class="- topic/section task/result section result" id="d2224533e254"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The fetch tool downloads the archived log backup image. You can use the image to
             validate the data retrieval process across different configurations.</section>
-        <section class="- topic/example example" id="d2224399e260"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Example</h2></div>
+        <section class="- topic/example example" id="d2224533e260"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Example</h2></div>
             <div class="- topic/p p">In this example, we retrieve the Log File Chain ID where the last log is S0000141.LOG.
                 Then we use that ID to retrieve the log backup.<pre class="+ topic/pre pr-d/codeblock pre codeblock"><code>db2fmtlog 141
 Output:

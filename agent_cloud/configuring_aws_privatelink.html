@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,11 +324,11 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Configure AWS PrivateLink to create a private endpoint in your workload VPC using the
         AWS Management Console.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1683234e74"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>This task is optional. Complete <a class="- topic/xref xref" href="deploying_aws_vpc_rsc.html" title="Deploy AWS VPC infrastructure in your AWS account to enable Agent Cloud. Rubrik Support completes the final configuration steps.">Deploying AWS VPC on Agent Cloud</a> and wait
+        <section class="- topic/section task/prereq section prereq" id="d1683368e74"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>This task is optional. Complete <a class="- topic/xref xref" href="deploying_aws_vpc_rsc.html" title="Deploy AWS VPC infrastructure in your AWS account to enable Agent Cloud. Rubrik Support completes the final configuration steps.">Deploying AWS VPC on Agent Cloud</a> and wait
             for Rubrik Support to confirm that the data plane is deployed before you start. After you
             send the endpoint details to Rubrik, Rubrik Support configures the HTTPS endpoint; see
                 <a class="- topic/xref xref" href="https_endpoint_access_aws.html" title="When you have established network connectivity, Rubrik configures an HTTPS endpoint for your dataplane.">HTTPS endpoint access for AWS</a>.</section>
-        <section class="- topic/section task/context section context" id="d1683234e86"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>AWS PrivateLink creates a VPC Endpoint in your VPC that tunnels traffic to the
+        <section class="- topic/section task/context section context" id="d1683368e86"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>AWS PrivateLink creates a VPC Endpoint in your VPC that tunnels traffic to the
             internal NLB of the data plane using the AWS backbone. The VPC Endpoint provides the
             strongest network isolation.<div class="- topic/p p">When configuring the AWS PrivateLink, consider that:<ul class="- topic/ul ul">
                     <li class="- topic/li li">The VPC Endpoint Service must exist before you can create a VPC
@@ -337,7 +337,7 @@
                         specify.</li>
                     <li class="- topic/li li">Data transfer charges apply.</li>
                 </ul></div></section>
-        <section class="- topic/ol task/steps ol steps" id="d1683234e105"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1683368e105"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">In the AWS Management Console, retrieve the VPC Endpoint Service Name by
                     navigating to <span class="+ topic/ph ui-d/menucascade ph menucascade"><span class="+ topic/ph ui-d/uicontrol ph uicontrol">VPC Console</span><abbr title="and then"> &gt; </abbr><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Endpoint Services</span></span>.</span>
                 <div class="- topic/itemgroup task/info itemgroup info">Record the VPC Service Name in a location you can access
@@ -382,7 +382,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Send the VPC Endpoint DNS or IP address to Rubrik.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1683234e258"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have configured the AWS PrivateLink.<p class="- topic/p p">Rubrik uses the VPC Endpoint DNS or IP
+        <section class="- topic/section task/result section result" id="d1683368e258"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have configured the AWS PrivateLink.<p class="- topic/p p">Rubrik uses the VPC Endpoint DNS or IP
                 address to configure the CNAME record and TLS certificate for your HTTPS endpoint.
                 After configured, Rubrik provides your direct ingress hostname. Your applications
                 use this HTTPS hostname. They must never use the raw DNS name or IP.</p></section>

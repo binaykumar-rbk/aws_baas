@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,7 +325,7 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Use the automated recovery workflow to restore a MySQL instance as a standalone
         setup. This process simplifies recovery by automating manual steps required for
         instance-level recovery.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1857083e70"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure the following:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d1857217e70"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure the following:<ul class="- topic/ul ul">
                 <li class="- topic/li li">The target MySQL instance must be in a running state. You cannot use a stopped
                     instance as a recovery target.</li>
                 <li class="- topic/li li">The restore user on the source MySQL instance must have the following
@@ -338,11 +338,11 @@
                     restart of the MySQL instance is required after recovery.</li>
                 <li class="- topic/li li">Socket connection is enabled for the restore user.</li>
             </ul></section>
-        <section class="- topic/section task/context section context" id="d1857083e101"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>The automated instance restore process stops the running MySQL instance on the
+        <section class="- topic/section task/context section context" id="d1857217e101"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>The automated instance restore process stops the running MySQL instance on the
             target, deletes the existing data directory, overwrites it with the restored data, and
             restarts the MySQL instance. After the restart, <span class="- topic/ph ph">RSC</span> applies the binary
             transaction logs on the MySQL instance, if applicable.</section>
-        <section class="- topic/ol task/steps ol steps" id="d1857083e110"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1857217e110"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/mysql/../../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -409,7 +409,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Recover</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1857083e308"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have recovered the MySQL instance.</section>
+        <section class="- topic/section task/result section result" id="d1857217e308"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have recovered the MySQL instance.</section>
     </div>
     
 </article></main></div>

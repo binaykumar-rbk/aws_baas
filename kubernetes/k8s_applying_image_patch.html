@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,17 +324,17 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Apply an image-only patch to the Kubernetes protection images on your cluster, based
         on the method you used to onboard the cluster.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1558790e76"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Identify the patch tag, which uses the
+        <section class="- topic/section task/prereq section prereq" id="d1558924e76"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Identify the patch tag, which uses the
                     <code class="+ topic/ph pr-d/codeph ph codeph"><var class="+ topic/keyword sw-d/varname keyword varname">cdm_version</var>-r<var class="+ topic/keyword sw-d/varname keyword varname">n</var></code> format,
             for example, <code class="+ topic/ph pr-d/codeph ph codeph">9.6.1-r1</code>. For information about image tags, see <a class="- topic/xref xref" href="k8s_image_tags.html" title="Rubrik publishes the Kubernetes protection images to Docker Hub with version tags that match the Rubrik CDM version.">Kubernetes protection image tags</a>.<p class="- topic/p p">You can find the tags for each image in the <a class="- topic/xref xref" href="https://hub.docker.com/u/rubrikinc" target="_blank" rel="external noopener">Rubrik
                     Docker Hub registry</a>.</p></section>
-        <section class="- topic/section task/context section context" id="d1558790e100"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Rubrik can patch a single Kubernetes protection image between Rubrik CDM releases.
+        <section class="- topic/section task/context section context" id="d1558924e100"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Rubrik can patch a single Kubernetes protection image between Rubrik CDM releases.
             This patch uses an <code class="+ topic/ph pr-d/codeph ph codeph">-r<var class="+ topic/keyword sw-d/varname keyword varname">n</var></code> tag and is separate from a
             CDM patch.<p class="- topic/p p">Steps 1 and 2 apply only to the manually maintained image cache or registry
                 method. If you use a pull-through cache or a mirrored cache, skip steps 1 and 2
                 because the registry pulls the patched image from Docker Hub when it is needed
                 during step 3.</p></section>
-        <section class="- topic/ol task/steps ol steps" id="d1558790e113"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1558924e113"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Pull the patched image from Docker Hub by its patch tag.</span>
                 <div class="- topic/itemgroup task/info itemgroup info">The tags and <code class="+ topic/ph pr-d/codeph ph codeph">docker pull</code> command for the
                         <code class="+ topic/ph pr-d/codeph ph codeph">kupr-proxy</code> image can be found in the <a class="- topic/xref xref" href="https://hub.docker.com/r/rubrikinc/kupr-proxy/tags" target="_blank" rel="external noopener">kupr-proxy tags on Docker Hub</a>.</div>
@@ -353,7 +353,7 @@
                             the images on your Kubernetes cluster.</td>
                     </tr></tbody></table></div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1558790e192"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The Kubernetes protection images on your Kubernetes cluster use the patch
+        <section class="- topic/section task/result section result" id="d1558924e192"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The Kubernetes protection images on your Kubernetes cluster use the patch
             tag.</section>
     </div>
     

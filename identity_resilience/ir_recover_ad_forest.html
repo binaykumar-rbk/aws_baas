@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,7 +325,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Restore an Active Directory forest to a verified recovery point as the first
         step of the clean recovery process.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2236038e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure the following before you begin:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d2236172e77"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure the following before you begin:<ul class="- topic/ul ul">
                 <li class="- topic/li li">Active Directory is protected under <span class="- topic/ph ph">RSC</span>.</li>
                 <li class="- topic/li li">A snapshot taken before the breach is available to use as the recovery
                     baseline.</li>
@@ -333,7 +333,7 @@
                     as possible. <span class="- topic/ph ph">RSC</span> uses the latest available snapshot as the
                     comparison point for the change analysis after recovery completes.</li>
             </ul></section>
-        <section class="- topic/ol task/steps ol steps" id="d2236038e100"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2236172e100"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Data
@@ -430,11 +430,11 @@
                 <span class="- topic/ph task/cmd ph cmd">Review the recovery configuration and click
                         <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Recover</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2236038e394"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> initiates Active Directory Forest Recovery (ADFR) to the
+        <section class="- topic/section task/result section result" id="d2236172e394"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> initiates Active Directory Forest Recovery (ADFR) to the
             selected recovery point. After ADFR completes, <span class="- topic/ph ph">RSC</span> automatically begins
             computing the change comparison between the recovery point and the latest available
             snapshot.</section>
-        <section class="- topic/section task/postreq section postreq" id="d2236038e405"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>After ADFR completes, review and replay the legitimate changes from the
+        <section class="- topic/section task/postreq section postreq" id="d2236172e405"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>After ADFR completes, review and replay the legitimate changes from the
             compromise window using roll forward. For more information, see <a class="- topic/xref xref" href="ir_perform_roll_fwd_rec_ad.html" title="Monitor a Clean Recovery session, review classified changes, and execute the roll forward to return the restored Active Directory forest to an operational state.">Performing roll forward recovery for Active Directory</a>.</section>
     </div>
     

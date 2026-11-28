@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,7 +324,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Run a script on the SAP HANA host to clean up the details of the source database
         using the CLI.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1928865e83"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>The SAP HANA host must have Python version 3.4 or later installed.<p class="- topic/p p">For Rubrik clusters running Rubrik CDM versions 7.0.4, 8.0.1, or
+        <section class="- topic/section task/prereq section prereq" id="d1928999e83"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>The SAP HANA host must have Python version 3.4 or later installed.<p class="- topic/p p">For Rubrik clusters running Rubrik CDM versions 7.0.4, 8.0.1, or
                 later, the service account session token-based authentication is used by default.
                 You can use the authentication mechanism of username and password until Multi-Factor
                 Authentication is enabled on the Rubrik cluster. However, Rubrik recommends that you
@@ -333,10 +333,10 @@
                         ManageDataSource privilege for SAP HANA databases.</li>
                     <li class="- topic/li li">Get an API access token from your Rubrik cluster using the <span class="- topic/ph ph">RSC</span> service account credentials.</li>
                 </ul></div></section>
-        <section class="- topic/section task/context section context" id="d1928865e107"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>The sap_hana_restore.pex script is installed as part of the Rubrik Backup Service
+        <section class="- topic/section task/context section context" id="d1928999e107"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>The sap_hana_restore.pex script is installed as part of the Rubrik Backup Service
             installation. This script can be run with the unconfigure option to clean up the details
             of a source database.</section>
-        <section class="- topic/ol task/steps ol steps" id="d1928865e113"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1928999e113"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Open a terminal session on the host running the destination SAP HANA
                     database.</span>
             </li><li class="- topic/li task/step li step">
@@ -380,7 +380,7 @@ unconfigure \
                 <span class="- topic/ph task/cmd ph cmd">Enter the API access token or the administrator login credentials for the
                     Rubrik cluster depending on the authentication method you chose.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1928865e207"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The script runs and cleans up the details of the source database.</section>
+        <section class="- topic/section task/result section result" id="d1928999e207"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The script runs and cleans up the details of the source database.</section>
     </div>
     
 </article></main></div>

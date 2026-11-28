@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,11 +324,11 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Verify the signatures of the Kubernetes protection container images using the Cosign
         CLI to confirm that the images are authentic.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1943564e72"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d1943698e72"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <p class="- topic/p p">Install the Cosign CLI on the machine where you run the verification, as described in
                 the Sigstore documentation.</p>
         </section>
-        <section class="- topic/section task/context section context" id="d1943564e81"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d1943698e81"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <p class="- topic/p p">The Rubrik cluster signs the Kubernetes protection container images using Cosign and
                 attaches the signatures to the images in the rubrikinc organization on Docker Hub,
                     <a class="- topic/xref xref" href="https://hub.docker.com/u/rubrikinc" target="_blank" rel="external noopener">https://hub.docker.com/u/rubrikinc</a>. Rubrik also publishes the public key in the kubernetes-protection keys
@@ -337,7 +337,7 @@
             <p class="- topic/p p">The Rubrik cluster signs protection images in Rubrik CDM versions 9.6.1 and later.
                 Images from earlier versions do not have a signature.</p>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d1943564e96"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1943698e96"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Download <span class="+ topic/ph sw-d/filepath ph filepath">images.pub</span> to the machine where you run the
                     verification.</span>
                 <div class="- topic/itemgroup task/info itemgroup info">The <span class="+ topic/ph sw-d/filepath ph filepath">images.pub</span> file is located in the
@@ -375,7 +375,7 @@
                             <code class="+ topic/ph pr-d/codeph ph codeph">latest</code> tag, because it can point to an unsigned
                         image.</div></div></div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1943564e235"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>Cosign confirms that the image signature is valid.</section>
+        <section class="- topic/section task/result section result" id="d1943698e235"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>Cosign confirms that the image signature is valid.</section>
     </div>
     
 </article></main></div>

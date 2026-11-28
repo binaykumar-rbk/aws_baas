@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -326,7 +326,7 @@
         center workloads to route archival traffic over the Azure backbone network instead of the
         public internet. You must disable the location before you create a private
         endpoint.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1547115e80"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d1547249e80"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">An RCV location on Azure for data center workloads.</li>
                 <li class="- topic/li li">Permissions in the Azure portal to create private endpoints in your
@@ -334,14 +334,14 @@
                 <li class="- topic/li li">Environment requirements, as described in <a class="- topic/xref xref" href="rcv_reqs_using_private_endpoint.html" title="Connecting a private endpoint to send data to Rubrik Cloud Vault over a private connection has specific requirements.">Requirements for using a private endpoint with Rubrik Cloud Vault</a>.</li>
             </ul>
         </section>
-        <section class="- topic/section task/context section context" id="d1547115e101"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d1547249e101"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <p class="- topic/p p">A private endpoint creates a private connection between your Azure virtual network
                 and the RCV storage account. Azure private endpoints incur additional charges in
                 your Azure account.</p>
             <div class="- topic/note note note note_note"><span class="note__title">Note:</span> <div class="note__body">Archiving stops while the location is disabled.</div></div>
             <p class="- topic/p p">For RCV locations for cloud-native workloads, see <a class="- topic/xref xref" href="adding_private_endpoint.html" title="Create a private endpoint connection from your environment to an RCV Cloud Native location to secure network traffic between your workloads and the RCV archival storage.">Adding a private endpoint for RCV Cloud Native locations</a>.</p>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d1547115e123"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1547249e123"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -421,9 +421,9 @@
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../images/ui-icons/More.svg" alt="More"/> for the location
                     and select <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Enable Rubrik Cloud Vault</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1547115e367"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The private endpoint connection is configured for the RCV location. Network settings
+        <section class="- topic/section task/result section result" id="d1547249e367"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The private endpoint connection is configured for the RCV location. Network settings
             on the owner and reader clusters must be updated to use the private endpoint.</section>
-        <section class="- topic/section task/postreq section postreq" id="d1547115e373"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>
+        <section class="- topic/section task/postreq section postreq" id="d1547249e373"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">Configure the Rubrik cluster to resolve the storage URL to the private endpoint
                     IP address:<ul class="- topic/ul ul">

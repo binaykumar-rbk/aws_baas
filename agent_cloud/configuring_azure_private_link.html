@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -323,10 +323,10 @@
     <h1 class="- topic/title title topictitle1" id="ariaid-title1">Configuring Azure Private Link</h1>
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Configure Azure Private Link to create a private endpoint in your VNet.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2346449e74"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>This task is optional. Complete <a class="- topic/xref xref" href="deploying_azure_vpc_agent_operations.html" title="Deploy Azure VNet on Agent Cloud by provisioning the Azure infrastructure in your Azure subscription. Rubrik Support completes the deployment by performing the final deployment steps.">Deploying Azure VNet on Agent Cloud</a> and wait for Rubrik Support to
+        <section class="- topic/section task/prereq section prereq" id="d2346583e74"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>This task is optional. Complete <a class="- topic/xref xref" href="deploying_azure_vpc_agent_operations.html" title="Deploy Azure VNet on Agent Cloud by provisioning the Azure infrastructure in your Azure subscription. Rubrik Support completes the deployment by performing the final deployment steps.">Deploying Azure VNet on Agent Cloud</a> and wait for Rubrik Support to
             finish the deployment before you start. After you send the endpoint IP address to
             Rubrik, Rubrik configures the HTTPS endpoint. For more information, see <a class="- topic/xref xref" href="https_endpoint_access_azure.html" title="When you have established network connectivity, Rubrik configures an HTTPS endpoint for your dataplane.">HTTPS endpoint access for Azure</a>.</section>
-        <section class="- topic/section task/context section context" id="d2346449e86"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>When configuring the Azure Private Link, consider that:<ul class="- topic/ul ul">
+        <section class="- topic/section task/context section context" id="d2346583e86"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>When configuring the Azure Private Link, consider that:<ul class="- topic/ul ul">
                 <li class="- topic/li li">The Private Link Service must exist before you can create a Private
                     Endpoint (automatic for module-managed VNETs; BYO VNET users create it
                     themselves)</li>
@@ -336,7 +336,7 @@
                 <li class="- topic/li li">Private Endpoint and Private Link Service must be in the same Azure
                     region (cross-region requires a proxy or gateway)</li>
             </ul></section>
-        <section class="- topic/ol task/steps ol steps" id="d2346449e106"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2346583e106"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">In the Azure Portal, navigate to <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Private Link Services</span>
                     and selecting the service.</span>
             </li><li class="- topic/li task/step li step">
@@ -427,7 +427,7 @@ az network private-endpoint create `
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Send the Private Endpoint IP to your Rubrik representative.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2346449e306"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have configured the Azure Private Link.<p class="- topic/p p">Rubrik configures the CNAME record and
+        <section class="- topic/section task/result section result" id="d2346583e306"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have configured the Azure Private Link.<p class="- topic/p p">Rubrik configures the CNAME record and
                 TLS certificate for your HTTPS endpoint using the internal load balancer IP. This is
                 the only URL your applications should use. You must never connect to raw IP
                 addresses directly.</p></section>

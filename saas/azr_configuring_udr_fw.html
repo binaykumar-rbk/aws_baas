@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -326,7 +326,7 @@
         outbound traffic through an Azure firewall. This setup ensures compliance with Azure
         policies by routing traffic through defined routes, eliminating the need for public IP
         addresses for AKS nodes.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1789327e83"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Before configuring the User Defined Routing (UDR) setup, ensure that you meet the
+        <section class="- topic/section task/prereq section prereq" id="d1789461e83"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Before configuring the User Defined Routing (UDR) setup, ensure that you meet the
             following prerequisites:<ul class="- topic/ul ul">
                 <li class="- topic/li li">Make sure you have permissions to create and configure UDRs and route tables in
                     your Azure subscription.</li>
@@ -347,7 +347,7 @@ FWROUTE_NAME="${PREFIX}-fwrn"
 FWROUTE_NAME_INTERNET="${PREFIX}-fwinternet"</code></pre></li>
             </ul><p class="- topic/p p">The <a class="- topic/xref xref" href="https://learn.microsoft.com/en-us/azure/aks/egress-udr" target="_blank" rel="external noopener">Azure documentation</a> provides more
                 information about the prerequisites for configuring UDR.</p></section>
-        <section class="- topic/section task/context section context" id="d1789327e107"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>This task is for a scenario where you have configured an Azure firewall and have
+        <section class="- topic/section task/context section context" id="d1789461e107"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>This task is for a scenario where you have configured an Azure firewall and have
             completed the following tasks:<ul class="- topic/ul ul">
                 <li class="- topic/li li">Created an Azure Virtual Network (VNet) with subnets to host the Azure
                     Kubernetes Service (AKS) cluster and the Azure firewall using the <span class="+ topic/keyword sw-d/cmdname keyword cmdname">az
@@ -366,7 +366,7 @@ FWROUTE_NAME_INTERNET="${PREFIX}-fwinternet"</code></pre></li>
                     command.<pre class="+ topic/pre pr-d/codeblock pre codeblock"><code>FWPUBLIC_IP=$(az network public-ip show --resource-group $RG --name $FWPUBLICIP_NAME --query "ipAddress" -o tsv)
 FWPRIVATE_IP=$(az network firewall show --resource-group $RG --name $FWNAME --query "ipConfigurations[0].privateIPAddress" -o tsv)</code></pre></li>
             </ul></section>
-        <section class="- topic/ol task/steps ol steps" id="d1789327e153"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1789461e153"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Open the Azure CLI.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">At the prompt, enter <kbd class="+ topic/ph sw-d/userinput ph userinput">az login</kbd>.</span>
@@ -419,9 +419,9 @@ az network route-table route create --resource-group $RG --name $FWROUTE_NAME_IN
                     <pre class="+ topic/pre pr-d/codeblock pre codeblock"><code>az network vnet subnet update --resource-group $RG --vnet-name $VNET_NAME --name $AKSSUBNET_NAME --route-table $FWROUTE_TABLE_NAME</code></pre>
                 </div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1789327e275"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have successfully configured UDR for AKS clusters to manage outbound traffic
+        <section class="- topic/section task/result section result" id="d1789461e275"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You have successfully configured UDR for AKS clusters to manage outbound traffic
             through an Azure firewall.</section>
-        <section class="- topic/section task/postreq section postreq" id="d1789327e281"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>Edit the advanced Exocompute settings in <span class="- topic/ph ph">RSC</span> to
+        <section class="- topic/section task/postreq section postreq" id="d1789461e281"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>Edit the advanced Exocompute settings in <span class="- topic/ph ph">RSC</span> to
             turn on the <code class="+ topic/ph pr-d/codeph ph codeph">User Defined Routing</code> option, as described in <a class="- topic/xref xref" href="updating_adv_exo_settings_rmc_clusters.html" title="Update additional advanced Exocompute settings for Rubrik-managed clusters for better performance, scalability, and security.">Updating advanced Exocompute settings for Rubrik clusters</a>. You can also configure any
             other advanced settings as required.</section>
     </div>

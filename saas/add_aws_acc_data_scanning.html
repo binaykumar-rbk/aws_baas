@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -327,7 +327,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Add an AWS account in <span class="- topic/ph ph">RSC</span> for protection and to enable data scanning.
         Data scanning helps you manage cloud posture risks.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1405587e89"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>If you want to scan data in EBS volumes, ensure the following:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d1405721e89"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>If you want to scan data in EBS volumes, ensure the following:<ul class="- topic/ul ul">
                 <li class="- topic/li li">The EC2 instance created for data scanning has the required permissions to
                     create public IP addresses to communicate with <span class="- topic/ph ph">RSC</span>. For more
                     information on managing public IP addresses, see <a class="- topic/xref xref" href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/working-with-ip-addresses.html" target="_blank" rel="external noopener">AWS documentation</a>.</li>
@@ -337,12 +337,12 @@
                     authorize elevated categories, such as <code class="+ topic/ph pr-d/codeph ph codeph">Export</code>,
                         <code class="+ topic/ph pr-d/codeph ph codeph">Restore</code>, or <code class="+ topic/ph pr-d/codeph ph codeph">Recover Files</code>.</li>
             </ul></section>
-        <section class="- topic/section task/context section context" id="d1405587e121"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>When you add an AWS account in <span class="- topic/ph ph">RSC</span> for protection using a
+        <section class="- topic/section task/context section context" id="d1405721e121"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>When you add an AWS account in <span class="- topic/ph ph">RSC</span> for protection using a
             CloudFormation Template (CFT), you can enable data scanning.
             <p class="- topic/p p">This task has five stages: Open the add-account wizard, Select the use cases,
                 method, and regions, Designate the outpost account, Set the role options, and
                 Deploy the CloudFormation template.</p></section>
-        <section class="- topic/ol task/steps ol steps" id="d1405587e132"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><div class="- topic/li task/stepsection li stepsection">Stage 1: Open the add-account wizard</div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1405721e132"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><div class="- topic/li task/stepsection li stepsection">Stage 1: Open the add-account wizard</div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to the AWS Management Console using the AWS account you are
                     adding.</span>
                 <div class="- topic/itemgroup task/stepresult itemgroup stepresult">The AWS Management Console page appears.</div>
@@ -560,7 +560,7 @@
                 <div class="- topic/itemgroup task/stepresult itemgroup stepresult">AWS CloudFormation creates the stack and displays it in the Stacks
                     page.</div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1405587e723"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> adds the AWS cloud account with data scanning enabled and
+        <section class="- topic/section task/result section result" id="d1405721e723"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> adds the AWS cloud account with data scanning enabled and
             generates a dashboard that displays the sensitivity of the objects in your AWS
             accounts.</section>
     </div>

@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,7 +325,7 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">As an <span class="- topic/ph ph">RSC</span> user with required privileges, restore a failed server or
         domain controller to a new host or virtual machine using the bare-metal recovery
         type.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1952883e81"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d1953017e81"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">You must have <var class="+ topic/keyword sw-d/varname keyword varname">Export snapshots</var> data management recovery
                     privileges.</li>
@@ -335,13 +335,13 @@
                 <li class="- topic/li li">Verify that the drive layout of the target host is the same as the source host.</li>
             </ul>
         </section>
-        <section class="- topic/section task/context section context" id="d1952883e102"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Bare-metal recovery includes two important tasks to complete the recovery of
+        <section class="- topic/section task/context section context" id="d1953017e102"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Bare-metal recovery includes two important tasks to complete the recovery of
             snapshot information to a new host, either a physical or virtual machine:<ul class="- topic/ul ul">
                 <li class="- topic/li li">Creating an SMB share in <span class="- topic/ph ph">RSC</span></li>
                 <li class="- topic/li li">Recovering the SMB share information to the new host or virtual machine, using
                     Windows console</li>
             </ul></section>
-        <section class="- topic/ol task/steps ol steps" id="d1952883e118"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1953017e118"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Data
@@ -405,11 +405,11 @@
                 <span class="- topic/ph task/cmd ph cmd">Review your selections and click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Recover</span>.</span>
                 <div class="- topic/itemgroup task/stepresult itemgroup stepresult">The SMB share creation is initiated.</div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1952883e315"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> starts the live mount of domain controller data to recover the
+        <section class="- topic/section task/result section result" id="d1953017e315"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> starts the live mount of domain controller data to recover the
             data to a new host, using bare-metal recovery. You can track the progress on the Events
             tab. In the Events timeline, a path to the SMB share displays after the mount completes
             successfully.</section>
-        <section class="- topic/section task/postreq section postreq" id="d1952883e323"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>To recover the domain controller data on a new host or virtual machine, provide the
+        <section class="- topic/section task/postreq section postreq" id="d1953017e323"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>To recover the domain controller data on a new host or virtual machine, provide the
             SMB share details in the Windows console. The SMB share details for the Windows host are
             provided in the <a class="- topic/xref xref" href="https://support.rubrik.com/s/article/000012708" target="_blank" rel="external noopener">KB article</a>. After the recovery is completed,
             the restored machine has an IP address different from that of the original domain

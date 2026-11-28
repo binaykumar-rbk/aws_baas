@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,14 +325,14 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Depending on your specific requirements, you can configure <span class="- topic/ph ph">RSC</span> to
         take application-consistent or crash-consistent snapshots for your AHV virtual machines at
         the Nutanix cluster level.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1401482e74"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>For Windows AHV virtual machines, application-consistent snapshots require the
+        <section class="- topic/section task/prereq section prereq" id="d1401616e74"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>For Windows AHV virtual machines, application-consistent snapshots require the
             Rubrik Backup Service (RBS) to be installed and connected. If RBS is unavailable, <span class="- topic/ph ph">RSC</span> falls back to the Nutanix API, which requires Nutanix Guest Tools
             (NGT) to be installed on the AHV virtual machine. For Linux AHV virtual machines, NGT is
             optional, and its presence determines whether the snapshot is application-consistent or
             crash-consistent. For the full prerequisite matrix, see <a class="- topic/xref xref" href="ahv_snapshot_consistency.html" title="With the AHV snapshot consistency feature, you can select the type of snapshot you want RSC to take. Depending on your specific requirements, RSC can take either application-consistent snapshots or crash-consistent snapshots.">AHV snapshot consistency</a>.</section>
-        <section class="- topic/section task/context section context" id="d1401482e86"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>The AHV snapshot consistency feature for a Nutanix cluster is available only on a
+        <section class="- topic/section task/context section context" id="d1401616e86"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>The AHV snapshot consistency feature for a Nutanix cluster is available only on a
             Rubrik cluster running Rubrik CDM version 9.1 or later.</section>
-        <section class="- topic/ol task/steps ol steps" id="d1401482e92"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1401616e92"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -362,7 +362,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Update</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1401482e190"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> takes the configured snapshot type for your AHV virtual machines
+        <section class="- topic/section task/result section result" id="d1401616e190"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> takes the configured snapshot type for your AHV virtual machines
             running on the selected Nutanix cluster.</section>
     </div>
     

@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,7 +324,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">You can assign a data protection policy to a MySQL instance to protect data against
         accidental deletion, corruption, and cyber threats.</p>
-        <section class="- topic/section task/context section context" id="d1831916e74"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>The MySQL backup in <span class="- topic/ph ph">RSC</span> requires a read lock to ensure data
+        <section class="- topic/section task/context section context" id="d1832050e74"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>The MySQL backup in <span class="- topic/ph ph">RSC</span> requires a read lock to ensure data
             consistency during the snapshot process. <span class="- topic/ph ph">RSC</span> initiates this by running
             the <span class="+ topic/keyword sw-d/cmdname keyword cmdname">FLUSH TABLES WITH READ LOCK</span> command.<div class="- topic/p p">The lock is applied only
                 for a short duration; however, it blocks all write operations to the MySQL instance
@@ -334,7 +334,7 @@
                 recommends performing backups from a replica host running in read-only
                     mode.<div class="- topic/note note note note_note"><span class="note__title">Note:</span> <div class="note__body">Backup support for a replica host is not enabled by default. Contact
                     Rubrik Support to enable this feature.</div></div></div></section>
-        <section class="- topic/ol task/steps ol steps" id="d1831916e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1832050e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/mysql/../../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -374,7 +374,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Assign</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1831916e226"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> processes the specified assignments and begins protecting the
+        <section class="- topic/section task/result section result" id="d1832050e226"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> processes the specified assignments and begins protecting the
             selected MySQL instance accordingly.<p class="- topic/p p">You can view the latest user note on the MySQL
                 instance overview page.</p></section>
     </div>

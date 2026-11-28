@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,19 +325,19 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Install the Rubrik endpoint detection binary on a macOS device and schedule it to run
         every five minutes so <span class="- topic/ph ph">Agent Cloud</span> can monitor Claude Code activity and enforce
         policies.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1805302e79"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>In addition to the requirements described in <a class="- topic/xref xref" href="endpoint_detection_requirements_agent_cloud.html" title="Requirements for running the Rubrik endpoint detection binary on employee devices: the requirements that apply to every deployment, and the additional requirements for MDM deployments and for manual installation.">Endpoint detection requirements</a>, confirm that you have:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d1805436e79"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>In addition to the requirements described in <a class="- topic/xref xref" href="endpoint_detection_requirements_agent_cloud.html" title="Requirements for running the Rubrik endpoint detection binary on employee devices: the requirements that apply to every deployment, and the additional requirements for MDM deployments and for manual installation.">Endpoint detection requirements</a>, confirm that you have:<ul class="- topic/ul ul">
                 <li class="- topic/li li">Claude Code installed on the device. To install Claude Code, see <a class="- topic/xref xref" href="https://claude.com/claude-code" target="_blank" rel="external noopener">Claude
                         Code</a>.</li>
                 <li class="- topic/li li">Your macOS account password for the one-time installation.</li>
             </ul>
             <p class="- topic/p p">Review the <a class="- topic/xref xref" href="endpoint_detection_requirements_agent_cloud.html#endpoint_detection_requirements_agent_cloud__sec_manual">Additional requirements for manual installation</a> requirements before you start. To get the endpoint URL and API key, create the connection. For more information, see <a class="- topic/xref xref" href="connecting_mdm_agent_cloud.html" title="Connect Mobile Device Management to Agent Cloud to monitor and manage AI agent actions on managed endpoints.">Connecting Mobile Device Management</a>.</p></section>
-        <section class="- topic/section task/context section context" id="d1805302e108"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div><p class="- topic/p p">The examples that follow use:</p><ul class="- topic/ul ul">
+        <section class="- topic/section task/context section context" id="d1805436e108"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div><p class="- topic/p p">The examples that follow use:</p><ul class="- topic/ul ul">
                 <li class="- topic/li li"><var class="+ topic/keyword sw-d/varname keyword varname">&lt;path-to-binary&gt;</var> as a placeholder for that absolute
                     path</li>
                 <li class="- topic/li li"><var class="+ topic/keyword sw-d/varname keyword varname">&lt;YOUR_API_KEY&gt;</var> for the API key</li>
                 <li class="- topic/li li"><var class="+ topic/keyword sw-d/varname keyword varname">&lt;YOUR_ENDPOINT_URL&gt;</var> for the endpoint URL.</li>
             </ul></section>
-        <section class="- topic/ol task/steps ol steps" id="d1805302e132"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1805436e132"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Open a terminal on the macOS device.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Make the Rubrik endpoint detection binary executable.</span>
@@ -369,7 +369,7 @@
                 <div class="- topic/itemgroup task/stepresult itemgroup stepresult">Claude Code reads the newly installed managed settings on
                     startup.</div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1805302e192"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The device now reports Claude Code activity to <span class="- topic/ph ph">Agent Cloud</span> on the
+        <section class="- topic/section task/result section result" id="d1805436e192"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The device now reports Claude Code activity to <span class="- topic/ph ph">Agent Cloud</span> on the
             configured schedule, and Claude Code enforces the managed settings that <span class="- topic/ph ph">Agent Cloud</span> distributes.</section>
     </div>
     

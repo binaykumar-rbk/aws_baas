@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -328,7 +328,7 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Configure an Amazon S3 Gateway VPC endpoint in the VPC used by your Exocompute
         cluster to route S3 traffic over the AWS private network and avoid NAT gateway data
         processing charges.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1674494e79"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d1674628e79"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">Confirm that you have the VPC ID and the route table IDs for the subnets that
                     your Exocompute configuration uses. For more information about subnet
@@ -339,12 +339,12 @@
                         <code class="+ topic/ph pr-d/codeph ph codeph">ec2:ModifyVpcEndpoint</code>.</li>
             </ul>
         </section>
-        <section class="- topic/section task/context section context" id="d1674494e106"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>A Gateway VPC endpoint for Amazon S3 routes traffic from your Exocompute EKS
+        <section class="- topic/section task/context section context" id="d1674628e106"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>A Gateway VPC endpoint for Amazon S3 routes traffic from your Exocompute EKS
             worker nodes directly to S3 over the AWS private network, without passing through a NAT
             gateway. You must associate the endpoint with the route tables for all subnets used by
             your Exocompute configuration. Subnets that do not have the endpoint route continue to
             send S3 traffic through the NAT gateway and incur data processing charges.</section>
-        <section class="- topic/ol task/steps ol steps" id="d1674494e112"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1674628e112"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to the AWS Management Console and open the VPC dashboard.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">In the navigation pane, select <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Endpoints</span>.</span>
@@ -390,10 +390,10 @@
                 <div class="- topic/itemgroup task/stepresult itemgroup stepresult">The endpoint appears in the Endpoints list with a status of
                         <samp class="+ topic/ph sw-d/msgph ph msgph">Available</samp>.</div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1674494e237"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The S3 Gateway VPC endpoint is configured. EKS worker node traffic to Amazon S3
+        <section class="- topic/section task/result section result" id="d1674628e237"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The S3 Gateway VPC endpoint is configured. EKS worker node traffic to Amazon S3
             now routes over the AWS private network. NAT gateway data processing charges no longer
             apply to S3 traffic from your Exocompute cluster.</section>
-        <section class="- topic/section task/postreq section postreq" id="d1674494e243"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>Verify that each Exocompute subnet route table contains a new route entry with the
+        <section class="- topic/section task/postreq section postreq" id="d1674628e243"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>Verify that each Exocompute subnet route table contains a new route entry with the
             following values:<ul class="- topic/ul ul">
                 <li class="- topic/li li">Destination: The S3 managed prefix list ID, shown as
                         <code class="+ topic/ph pr-d/codeph ph codeph">pl-xxxxxxxx</code></li>

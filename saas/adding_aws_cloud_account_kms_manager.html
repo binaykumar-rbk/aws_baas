@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -326,16 +326,16 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Add
         a cloud account-based key manager to give <span class="- topic/ph ph">RSC</span> access to your AWS KMS key for
         client-side encrypted cloud-native archival locations.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1278460e82"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>The AWS cloud account must be onboarded in <span class="- topic/ph ph">RSC</span> with the <code class="+ topic/ph pr-d/codeph ph codeph">Key
+        <section class="- topic/section task/prereq section prereq" id="d1278594e82"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>The AWS cloud account must be onboarded in <span class="- topic/ph ph">RSC</span> with the <code class="+ topic/ph pr-d/codeph ph codeph">Key
                 Management </code> use case enabled.
             For
             a self-managed account, see <a class="- topic/xref xref" href="aws_cnp_client_side_encryption.html" title="Client-side encryption protects archived workload data using your AWS KMS key before the data is written to cloud storage.">Client-side encryption for AWS workloads</a>. For an
                 <span class="- topic/ph ph">RSC</span>-managed account, see <a class="- topic/xref xref" href="adding_aws_account_rsc_managed.html" title="Add an AWS account to RSC using the RSC-managed deployment model so that RSC provisions and manages all compute and storage resources on your behalf.">Adding an RSC-managed AWS account for protection</a>.</section>
-        <section class="- topic/section task/context section context" id="d1278460e103"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>A Cloud Account-based key manager lets <span class="- topic/ph ph">RSC</span> reach your AWS KMS key
+        <section class="- topic/section task/context section context" id="d1278594e103"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>A Cloud Account-based key manager lets <span class="- topic/ph ph">RSC</span> reach your AWS KMS key
             through the IAM role of an onboarded cloud account, so no separate IAM user credentials
             are required. Cloud-native archival locations that use client-side encryption require a
             Cloud Account-based key manager.</section>
-        <section class="- topic/ol task/steps ol steps" id="d1278460e112"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1278594e112"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -375,10 +375,10 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Review the details and click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Add</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1278460e242"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> registers the key manager. The key manager appears in Encryption
+        <section class="- topic/section task/result section result" id="d1278594e242"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> registers the key manager. The key manager appears in Encryption
             Management and is available for selection when you create a client-side encrypted
             cloud-native archival location. </section>
-        <section class="- topic/section task/postreq section postreq" id="d1278460e250"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>Create a client-side encrypted archival location. For more information, see <a class="- topic/xref xref" href="creating_cloud_archival_location_aws_storage_account.html" title="Create a customer-controlled AWS archival location and select the encryption type for EC2 instance, EBS volume, S3 buckets, or DynamoDB table snapshots.">Creating archival locations for AWS storage accounts</a> or <a class="- topic/xref xref" href="creating_rcv_loc_cn_workloads_aws.html" title="Create a Rubrik Cloud Vault location to archive the backups of cloud-native workloads.">Creating RCV locations for cloud native workloads on AWS</a>.</section>
+        <section class="- topic/section task/postreq section postreq" id="d1278594e250"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>Create a client-side encrypted archival location. For more information, see <a class="- topic/xref xref" href="creating_cloud_archival_location_aws_storage_account.html" title="Create a customer-controlled AWS archival location and select the encryption type for EC2 instance, EBS volume, S3 buckets, or DynamoDB table snapshots.">Creating archival locations for AWS storage accounts</a> or <a class="- topic/xref xref" href="creating_rcv_loc_cn_workloads_aws.html" title="Create a Rubrik Cloud Vault location to archive the backups of cloud-native workloads.">Creating RCV locations for cloud native workloads on AWS</a>.</section>
     </div>
     
 </article></main></div>

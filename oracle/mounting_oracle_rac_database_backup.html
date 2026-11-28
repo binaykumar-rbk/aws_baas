@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,14 +324,14 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Use Live Mount to mount an Oracle RAC database snapshot directly to an Oracle host
         for immediate access without a full restore.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2258350e75"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Complete the prerequisites as described in <a class="- topic/xref xref" href="live_mount_prerequisites.html" title="Information about the requirements you must meet before you can Live Mount an Oracle database.">Live Mount prerequisites</a>. For recovery options that are available for
+        <section class="- topic/section task/prereq section prereq" id="d2258484e75"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Complete the prerequisites as described in <a class="- topic/xref xref" href="live_mount_prerequisites.html" title="Information about the requirements you must meet before you can Live Mount an Oracle database.">Live Mount prerequisites</a>. For recovery options that are available for
             Live Mounts, see <a class="- topic/xref xref" href="adv_settings_oracle_live_mount_recovery.html" title="Information about advanced settings for an Oracle Live Mount recovery where you can customize the Live Mount operation.">Advanced settings for Oracle Live Mount recovery</a>.<p class="- topic/p p">Rubrik
                 recommends enabling Oracle Direct Network File System (dNFS) on Oracle RAC nodes to
                 take advantage of the potential performance improvements for database
             recovery.</p></section>
-        <section class="- topic/section task/context section context" id="d2258350e89"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div><span class="- topic/ph ph">RSC</span> overwrites files in the target directories during the
+        <section class="- topic/section task/context section context" id="d2258484e89"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div><span class="- topic/ph ph">RSC</span> overwrites files in the target directories during the
             recovery.</section>
-        <section class="- topic/ol task/steps ol steps" id="d2258350e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2258484e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -438,9 +438,9 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Live Mount</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2258350e379"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The Rubrik cluster mounts the NFS share to the specified Oracle RAC and brings up
+        <section class="- topic/section task/result section result" id="d2258484e379"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The Rubrik cluster mounts the NFS share to the specified Oracle RAC and brings up
             the Oracle database using datafiles stored on the Rubrik cluster.</section>
-        <section class="- topic/section task/postreq section postreq" id="d2258350e385"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>If you used a pre-recovery script, check for notifications of script failures in
+        <section class="- topic/section task/postreq section postreq" id="d2258484e385"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>If you used a pre-recovery script, check for notifications of script failures in
             the Activity Log.<p class="- topic/p p">The Live Mount fails when the live-mounted RAC or the Rubrik cluster
                 reboots. If a Live Mount fails, go to the Live Mounts page, find the failed Live
                 Mount entry, and enter the <span class="+ topic/keyword sw-d/cmdname keyword cmdname">unmount</span> command with the

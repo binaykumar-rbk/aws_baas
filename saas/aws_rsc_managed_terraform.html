@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -326,7 +326,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Add an AWS account that uses the <span class="- topic/ph ph">RSC</span>-managed deployment model by
         using the <span class="- topic/ph ph">RSC</span> provider for Terraform.</p>
-        <section class="- topic/section task/prereq section prereq" id="d2411031e78"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d2411165e78"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             Before
             you begin:
             <ul class="- topic/ul ul">
@@ -337,7 +337,7 @@
                     more information, see <a class="- topic/xref xref" href="aws_deployment_checklist_rsc_managed.html" title="Use this pre-flight checklist to confirm that the licenses, access, AWS account, and protection plan are in place before you add an AWS account that uses the RSC-managed deployment model.">Deployment checklist for RSC-managed AWS protection</a>.</li>
             </ul>
         </section>
-        <section class="- topic/section task/context section context" id="d2411031e105"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d2411165e105"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <p class="- topic/p p">The onboarding flow has three resources: the account resource, the CloudFormation
                 stack, and the stack completion resource. You choose the features and regions in
                 the account resource. If you do not specify features or regions, the provider uses
@@ -345,7 +345,7 @@
                 AWS cloud is supported.</p>
             <p class="- topic/p p">For examples and the full resource reference, see the <a class="- topic/xref xref" href="https://registry.terraform.io/providers/rubrikinc/polaris/latest/docs" target="_blank" rel="external noopener">Terraform registry</a>.</p>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d2411031e123"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2411165e123"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Define the account with the <code class="+ topic/ph pr-d/codeph ph codeph">polaris_aws_account_managed</code>
                     resource.</span>
                 <div class="- topic/itemgroup task/info itemgroup info">
@@ -382,10 +382,10 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Run <code class="+ topic/ph pr-d/codeph ph codeph">terraform apply</code>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2411031e188"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>
+        <section class="- topic/section task/result section result" id="d2411165e188"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>
             <p class="- topic/p p">The AWS account is added to <span class="- topic/ph ph">RSC</span> with the <span class="- topic/ph ph">RSC</span>-managed deployment model. To confirm the setup, see <a class="- topic/xref xref" href="aws_verify_account_setup.html" title="Confirm that the AWS account is connected, that RSC discovers your workloads, and that the permissions are in place before you assign protection.">Verifying your AWS account setup</a>.</p>
         </section>
-        <section class="- topic/section task/postreq section postreq" id="d2411031e206"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>
+        <section class="- topic/section task/postreq section postreq" id="d2411165e206"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>
             <p class="- topic/p p">Consider the following when you manage the account with Terraform:</p>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">You can change the account name in place.</li>

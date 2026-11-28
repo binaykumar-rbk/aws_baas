@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,14 +325,14 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">You can pause protection for individual MySQL instances to temporarily suspend
         scheduled backup operations during maintenance windows or troubleshooting without affecting
         other instances in the environment.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1429490e79"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
+        <section class="- topic/section task/prereq section prereq" id="d1429624e79"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li">The Rubrik cluster must be running CDM version 9.5.1 or later.</li>
                 <li class="- topic/li li">You must have the required permissions to manage protection for MySQL objects.
                     For more information, see <a class="- topic/xref xref" href="mysql_required_perms.html" title="Information about the permissions that RSC requires to protect your MySQL instances.">Required permissions for MySQL protection</a>.</li>
             </ul>
         </section>
-        <section class="- topic/section task/context section context" id="d1429490e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d1429624e97"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <p class="- topic/p p">When you pause protection for a MySQL instance, the following behavior applies:</p>
             <ul class="- topic/ul ul">
                 <li class="- topic/li li"><span class="- topic/ph ph">RSC</span> suspends scheduled backups and log backups for the paused
@@ -344,7 +344,7 @@
                 <li class="- topic/li li"><span class="- topic/ph ph">RSC</span> still permits on-demand backups.</li>
             </ul>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d1429490e129"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1429624e129"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/mysql/../../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -367,7 +367,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Pause</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1429490e210"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> pauses the protection for the selected MySQL instance.<p class="- topic/p p">If
+        <section class="- topic/section task/result section result" id="d1429624e210"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> pauses the protection for the selected MySQL instance.<p class="- topic/p p">If
                 quorum authorization (QAuth) is configured for the Pause Protection of Objects
                 policy, the pause request must be approved before it takes effect.</p><p class="- topic/p p">You can
                 view all paused objects by navigating to <span class="+ topic/ph ui-d/menucascade ph menucascade"><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Settings</span><abbr title="and then"> &gt; </abbr><span class="+ topic/ph ui-d/uicontrol ph uicontrol">Pause Management</span></span> and selecting the <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Via Object</span> tab.</p></section>

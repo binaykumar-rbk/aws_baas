@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,11 +324,11 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Recover an Oracle database from a replicated snapshot of the database stored on
         another Rubrik cluster.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1930325e70"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>The database must be protected by an SLA Domain that includes a replication
+        <section class="- topic/section task/prereq section prereq" id="d1930459e70"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>The database must be protected by an SLA Domain that includes a replication
                 policy.<p class="- topic/p p">Verify that the database is replicated. For replicated databases, the
                 Rubrik Cluster column in the All Databases view shows the cluster name followed by
                 and n replicas where n specifies the number of replicas.</p></section>
-        <section class="- topic/section task/context section context" id="d1930325e78"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Replication is an effective disaster recovery strategy that enables you to store
+        <section class="- topic/section task/context section context" id="d1930459e78"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Replication is an effective disaster recovery strategy that enables you to store
             snapshots of critical databases on a secondary cluster, often with extended retention
             periods. Recovering from a replica is generally faster than downloading a snapshot from
             an archival location.<div class="- topic/p p">After you select a snapshot from the replica, you can use one of
@@ -338,7 +338,7 @@
                         immediate access without a full restore.</li>
                 </ul></div>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d1930325e95"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1930459e95"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -378,8 +378,8 @@
                     <li class="- topic/li task/choice li choice">Live Mount</li>
                 </ul>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1930325e214"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The replication target cluster prepares the database for recovery.</section>
-        <section class="- topic/section task/postreq section postreq" id="d1930325e220"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>To finish the recovery, follow the instructions that correspond to the recovery
+        <section class="- topic/section task/result section result" id="d1930459e214"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The replication target cluster prepares the database for recovery.</section>
+        <section class="- topic/section task/postreq section postreq" id="d1930459e220"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>To finish the recovery, follow the instructions that correspond to the recovery
             method you want to use:<ul class="- topic/ul ul">
                 <li class="- topic/li li">Clone: <a class="- topic/xref xref" href="about_db_clones.html" title="You can clone an Oracle database to a target location by selecting a recovery point.">Database clones for Oracle</a></li>
                 <li class="- topic/li li">Live Mount: <a class="- topic/xref xref" href="oracle_live_mount.html" title="An Oracle Live Mount creates a database from a point-in-time copy of the source database to reduce the recovery time.">Oracle Live Mount</a></li>

@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,13 +325,13 @@
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Link two multi-data center availability groups to a bidirectional SLA Domain that
         spans two Rubrik clusters. This configuration enables the SLA Domain to manage protection
         for primary and secondary database replicas located in different data centers.</p>
-        <section class="- topic/section task/prereq section prereq" id="d1950445e76"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure that the following prerequisites are met:<ul class="- topic/ul ul">
+        <section class="- topic/section task/prereq section prereq" id="d1950579e76"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Before you begin</h2></div>Ensure that the following prerequisites are met:<ul class="- topic/ul ul">
                 <li class="- topic/li li">Verify the requirements in <a class="- topic/xref xref" href="mssql_prereqs_multi_data_center_ag.html" title="Microsoft SQL Server hosts and Rubrik clusters must meet the following requirements before they can support multi-data center availability groups.">Prerequisites for multi-data center availability groups</a>.</li>
                 <li class="- topic/li li">Create a bidirectional replication SLA Domain as described in <a class="- topic/xref xref" href="mssql_creating_bidi_repl_sla_domain.html" title="Create a bidirectional replication SLA Domain to protect the primary and secondary database replicas of multi-data center availability groups that span two Rubrik clusters.">Creating a bidirectional replication SLA Domain</a>.</li>
             </ul></section>
-        <section class="- topic/section task/context section context" id="d1950445e96"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Linking the availability groups sets up replication for all the databases in the
+        <section class="- topic/section task/context section context" id="d1950579e96"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Linking the availability groups sets up replication for all the databases in the
             distributed availability group.</section>
-        <section class="- topic/ol task/steps ol steps" id="d1950445e102"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1950579e102"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Data
@@ -364,11 +364,11 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Assign</span>.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1950445e215"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You
+        <section class="- topic/section task/result section result" id="d1950579e215"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>You
             have successfully linked the availability groups and assigned the SLA Domain.
                 <span class="- topic/keyword keyword">RSC</span> links the availability groups
             asynchronously.</section>
-        <section class="- topic/section task/postreq section postreq" id="d1950445e224"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>You can view the job progress on the Events page. The linking is complete when the
+        <section class="- topic/section task/postreq section postreq" id="d1950579e224"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>You can view the job progress on the Events page. The linking is complete when the
             selected objects display the new SLA Domain and a Linked label on the Availability
             Groups tab.</section>
     </div>

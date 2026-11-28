@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,14 +325,14 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Configure the Rubrik integration to use a non-admin OpenStack service account by
         creating a custom role that grants only the permissions that Rubrik requires.</p>
-        <section class="- topic/section task/context section context" id="d1517519e60"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d1517653e60"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             <p class="- topic/p p">This procedure applies to OpenStack Caracal (2024.1) and later. Create a
                 custom role, grant it to the Rubrik service account, and add per-service
                     <span class="+ topic/ph sw-d/filepath ph filepath">policy.yaml</span> overrides to allow that role to access only the
                 API endpoints that Rubrik uses. This topic uses <code class="+ topic/ph pr-d/codeph ph codeph">rubrik_backup</code> as
                 the example role name.</p>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d1517519e75"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1517653e75"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Create a custom role for Rubrik.</span>
                 <div class="- topic/itemgroup task/info itemgroup info">
                     <pre class="+ topic/pre pr-d/codeblock pre codeblock"><code>openstack role create rubrik_backup</code></pre>
@@ -552,7 +552,7 @@ oc delete pod -n openstack -l service=keystone</code></pre>
                     </li>
                 </ol>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1517519e303"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>
+        <section class="- topic/section task/result section result" id="d1517653e303"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>
             <p class="- topic/p p">The Rubrik service account now has the minimum required permissions to integrate with OpenStack.</p>
             <p class="- topic/p p">The following table describes how Rubrik uses each permission.</p>
             <div class="table-container"><table class="- topic/table table frame-all" data-cols="3"><caption><span class="- topic/desc desc tabledesc">The following table describes how Rubrik uses each permission.</span></caption><colgroup><col style="width:16.666666666666664%"/><col style="width:33.33333333333333%"/><col style="width:50%"/></colgroup><thead class="- topic/thead thead">
@@ -760,7 +760,7 @@ oc delete pod -n openstack -l service=keystone</code></pre>
                         </tr>
                     </tbody></table></div>
         </section>
-        <section class="- topic/section task/postreq section postreq" id="d1517519e820"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>After adding the hypervisor policy rules for the first time, run a full
+        <section class="- topic/section task/postreq section postreq" id="d1517653e820"><div class="tasklabel"><h2 class="sectiontitle tasklabel">What to do next</h2></div>After adding the hypervisor policy rules for the first time, run a full
             environment refresh in Rubrik before you attempt any restores.</section>
     </div>
     

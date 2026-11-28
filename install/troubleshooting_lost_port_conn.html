@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -324,10 +324,10 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Updating the bond configuration based on the switch Link Aggregation Control Protocol
         support resolves lost port connections.</p>
-        <section class="- topic/section task/context section context" id="d1396762e73"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Incompatibility between a switch configuration and the Link Aggregation Control
+        <section class="- topic/section task/context section context" id="d1396896e73"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>Incompatibility between a switch configuration and the Link Aggregation Control
             Protocol (LACP) can cause Rubrik cluster nodes to lose bond0 connectivity. Updating the
             bond configuration restores network performance.</section>
-        <section class="- topic/ol task/steps ol steps" id="d1396762e79"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d1396896e79"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Connect to each node using the Intelligent Platform Management Interface (IPMI)
                     or a console.</span>
                 <div class="- topic/itemgroup task/info itemgroup info">If bond1 is active, connect with SSH to the bond1 local IPv6 address or the
@@ -339,7 +339,7 @@
                     <pre class="+ topic/pre pr-d/codeblock pre codeblock"><code>network bond_mode set</code></pre>
                 </div>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d1396762e104"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The Rubrik cluster restores connectivity through the Active-Backup bond
+        <section class="- topic/section task/result section result" id="d1396896e104"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div>The Rubrik cluster restores connectivity through the Active-Backup bond
             mode.</section>
     </div>
 </article></main></div>

@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261128221115"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128213308"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261128221115"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -325,7 +325,7 @@
     
     <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">Remove a Network Connector appliance from a Rubrik cluster in the <span class="- topic/ph ph">RSC</span>
         tenant account.</p>
-        <section class="- topic/section task/context section context" id="d2318864e64"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
+        <section class="- topic/section task/context section context" id="d2318998e64"><div class="tasklabel"><h2 class="sectiontitle tasklabel">About this task</h2></div>
             
             <div class="- topic/note note warning note_warning"><span class="note__title">Warning:</span> <div class="note__body">Removing a Network Connector while backup or recovery jobs are in
                 progress might interrupt those jobs. <span class="- topic/ph ph">RSC</span> automatically routes in-progress jobs to other registered
@@ -336,7 +336,7 @@
                 Network Connector for a tenant on a cluster and you unassign the cluster
                 from the tenant account, the cluster cleans up the tenant network automatically.</p>
         </section>
-        <section class="- topic/ol task/steps ol steps" id="d2318864e83"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+        <section class="- topic/ol task/steps ol steps" id="d2318998e83"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Procedure</h2></div><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Log in to <span class="- topic/ph ph">RSC</span>.</span>
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Click <img class="- topic/image image" height="16" width="NaN" src="../reuse/conrefs/../../images/ui-icons/AppTray.svg" alt="Applications"/> and select
@@ -353,7 +353,7 @@
             </li><li class="- topic/li task/step li step">
                 <span class="- topic/ph task/cmd ph cmd">Review the message and click <span class="+ topic/ph ui-d/uicontrol ph uicontrol">Remove</span> to confirm.</span>
             </li></ol></section>
-        <section class="- topic/section task/result section result" id="d2318864e145"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> removes the Network Connector and revokes its credentials. <span class="- topic/ph ph">RSC</span> records an event for the removal in the tenant account. If this was the last
+        <section class="- topic/section task/result section result" id="d2318998e145"><div class="tasklabel"><h2 class="sectiontitle tasklabel">Results</h2></div><span class="- topic/ph ph">RSC</span> removes the Network Connector and revokes its credentials. <span class="- topic/ph ph">RSC</span> records an event for the removal in the tenant account. If this was the last
             registered Network Connector and you unassign the cluster from the tenant account,
             <span class="- topic/ph ph">RSC</span> also removes the tenant network.</section>
     </div>
