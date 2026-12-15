@@ -5,9 +5,9 @@
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2025032023"/>
     <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2025032023"/>
 
-    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261129145542"></script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20261215095908"></script>
     <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2025032023"></script>
-    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261129145542"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20261215095908"></script>
     <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2025032023"></script>
     <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2025032023"></script>
 <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2025032023"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/html-tiles-style-en_min.css?buildId=2025032023"/>
@@ -295,10 +295,12 @@
             
             <p class="- topic/p p">The Agents inventory lists every discovered agent with its connection type, the date
                 it was first discovered, its active violations and alerts, and its agent status. The
-                status of an agent is authorized or unauthorized. A system policy handles
+                status of an agent is unreviewed, authorized, or unauthorized. A system policy handles
                 unauthorized agents, and whether <span class="- topic/ph ph">Agent Cloud</span> can block them depends on
                 whether the connection supports blocking. The Discovered tab lists the agents that
-                    <span class="- topic/ph ph">Agent Cloud</span> has found. The page also shows how many agents are high
+                    <span class="- topic/ph ph">Agent Cloud</span> has found. The Catalog tab lists the browser AI agents
+                that the browser extension can detect. On this tab, you mark each agent as
+                Authorized or Unauthorized. The page also shows how many agents are high
                 risk and how many are inactive.</p>
             <div class="table-container"><table class="- topic/table table frame-all" data-cols="2"><caption><span class="- topic/desc desc tabledesc">The following table describes the filters available on the Agent Inventory
                     page.</span></caption><colgroup><col style="width:35.97122302158273%"/><col style="width:64.02877697841726%"/></colgroup><thead class="- topic/thead thead">
@@ -312,9 +314,14 @@
                             <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__2">Applications accessible by the AI agent.</td>
                         </tr>
                         <tr class="- topic/row">
-                            <td class="- topic/entry entry colsep-1 rowsep-0" headers="ai_inventory_agent_cloud__sec_agents__entry__1">Agent Risk</td>
-                            <td class="- topic/entry entry colsep-0 rowsep-0" headers="ai_inventory_agent_cloud__sec_agents__entry__2">Level of risk the action performed by the AI agent poses for your
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__1">Agent Risk</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__2">Level of risk the action performed by the AI agent poses for your
                                 data or configuration.</td>
+                        </tr>
+                        <tr class="- topic/row">
+                            <td class="- topic/entry entry colsep-1 rowsep-0" headers="ai_inventory_agent_cloud__sec_agents__entry__1">Agent Status</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-0" headers="ai_inventory_agent_cloud__sec_agents__entry__2">Approval status of the AI agent. The status is Unreviewed, Authorized, or
+                                Unauthorized.</td>
                         </tr>
                     </tbody></table></div>
             <p class="- topic/p p">The thumbtack icon pins AI agents to the top of the list. Pinned AI agents remain at
@@ -322,75 +329,80 @@
             <div class="table-container"><table class="- topic/table table frame-all" data-cols="2"><caption><span class="- topic/desc desc tabledesc">The following table describes the columns displayed on the Agent Inventory
                     page.</span></caption><colgroup><col style="width:36.496350364963504%"/><col style="width:63.503649635036496%"/></colgroup><thead class="- topic/thead thead">
                         <tr class="- topic/row">
-                            <th class="- topic/entry entry colsep-1 rowsep-1" id="ai_inventory_agent_cloud__sec_agents__entry__7">Column</th>
-                            <th class="- topic/entry entry colsep-0 rowsep-1" id="ai_inventory_agent_cloud__sec_agents__entry__8">Description</th>
+                            <th class="- topic/entry entry colsep-1 rowsep-1" id="ai_inventory_agent_cloud__sec_agents__entry__9">Column</th>
+                            <th class="- topic/entry entry colsep-0 rowsep-1" id="ai_inventory_agent_cloud__sec_agents__entry__10">Description</th>
                         </tr>
                     </thead><tbody class="- topic/tbody tbody">
                         <tr class="- topic/row">
-                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__7">Name</td>
-                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__8">Name of the discovered AI agent.</td>
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__9">Name</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__10">Name of the discovered AI agent.</td>
                         </tr>
                         <tr class="- topic/row">
-                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__7">Agent Risk</td>
-                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__8">Current risk level <span class="- topic/ph ph">Agent Cloud</span> assigns to the AI
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__9">Agent Risk</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__10">Current risk level <span class="- topic/ph ph">Agent Cloud</span> assigns to the AI
                                 agent.</td>
                         </tr>
                         <tr class="- topic/row">
-                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__7">Active Violations</td>
-                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__8">Number of active violations for each AI agent.</td>
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__9">Active Violations</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__10">Number of active violations for each AI agent.</td>
                         </tr>
                         <tr class="- topic/row">
-                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__7">Active Alerts</td>
-                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__8">Number of active alerts for each AI agent.</td>
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__9">Active Alerts</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__10">Number of active alerts for each AI agent.</td>
                         </tr>
                         <tr class="- topic/row">
-                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__7">Apps Accessible</td>
-                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__8">Applications the AI agent can access.</td>
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__9">Apps Accessible</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__10">Applications the AI agent can access.</td>
                         </tr>
                         <tr class="- topic/row">
-                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__7">Connection Type</td>
-                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__8">Connection from which the AI agents originate. For example,
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__9">Connection Type</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__10">Connection from which the AI agents originate. For example,
                                 Microsoft Copilot Studio, LiteLLM, or Rubrik Gateway.</td>
                         </tr>
                         <tr class="- topic/row">
-                            <td class="- topic/entry entry colsep-1 rowsep-0" headers="ai_inventory_agent_cloud__sec_agents__entry__7">First Discovered</td>
-                            <td class="- topic/entry entry colsep-0 rowsep-0" headers="ai_inventory_agent_cloud__sec_agents__entry__8">Initial date and time <span class="- topic/ph ph">Agent Cloud</span> discovered the AI
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__9">Agent Status</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__10">Approval status of the AI agent. The status is Unreviewed, Authorized, or
+                                Unauthorized.</td>
+                        </tr>
+                        <tr class="- topic/row">
+                            <td class="- topic/entry entry colsep-1 rowsep-0" headers="ai_inventory_agent_cloud__sec_agents__entry__9">First Discovered</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-0" headers="ai_inventory_agent_cloud__sec_agents__entry__10">Initial date and time <span class="- topic/ph ph">Agent Cloud</span> discovered the AI
                                 agent.</td>
                         </tr>
                     </tbody></table></div>
             <div class="table-container"><table class="- topic/table table frame-all" data-cols="2"><caption><span class="- topic/desc desc tabledesc">You can select an agent to open its details. The following table describes the
                     tabs.</span></caption><colgroup><col style="width:36.36363636363637%"/><col style="width:63.63636363636363%"/></colgroup><thead class="- topic/thead thead">
                         <tr class="- topic/row">
-                            <th class="- topic/entry entry colsep-1 rowsep-1" id="ai_inventory_agent_cloud__sec_agents__entry__23">Tab</th>
-                            <th class="- topic/entry entry colsep-0 rowsep-1" id="ai_inventory_agent_cloud__sec_agents__entry__24">Description</th>
+                            <th class="- topic/entry entry colsep-1 rowsep-1" id="ai_inventory_agent_cloud__sec_agents__entry__27">Tab</th>
+                            <th class="- topic/entry entry colsep-0 rowsep-1" id="ai_inventory_agent_cloud__sec_agents__entry__28">Description</th>
                         </tr>
                     </thead><tbody class="- topic/tbody tbody">
                         <tr class="- topic/row">
-                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__23">Overview</td>
-                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__24">A summary of the agent and its connection.</td>
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__27">Overview</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__28">A summary of the agent and its connection.</td>
                         </tr>
                         <tr class="- topic/row">
-                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__23">Usage</td>
-                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__24">Token usage and estimated cost, broken down by model, with the
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__27">Usage</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__28">Token usage and estimated cost, broken down by model, with the
                                 top identities and sessions by spend, for connections that report
                                 usage.</td>
                         </tr>
                         <tr class="- topic/row">
-                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__23">Violations and Alerts</td>
-                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__24">The configuration violations and the alerts raised for the
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__27">Violations and Alerts</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__28">The configuration violations and the alerts raised for the
                                 agent.</td>
                         </tr>
                         <tr class="- topic/row">
-                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__23">Actions and Sessions</td>
-                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__24">The agent's recorded actions and sessions.</td>
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__27">Actions and Sessions</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__28">The agent's recorded actions and sessions.</td>
                         </tr>
                         <tr class="- topic/row">
-                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__23">Identities</td>
-                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__24">The people and service accounts that use the agent.</td>
+                            <td class="- topic/entry entry colsep-1 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__27">Identities</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-1" headers="ai_inventory_agent_cloud__sec_agents__entry__28">The people and service accounts that use the agent.</td>
                         </tr>
                         <tr class="- topic/row">
-                            <td class="- topic/entry entry colsep-1 rowsep-0" headers="ai_inventory_agent_cloud__sec_agents__entry__23">Capabilities</td>
-                            <td class="- topic/entry entry colsep-0 rowsep-0" headers="ai_inventory_agent_cloud__sec_agents__entry__24">The skills, MCP servers, and plugins that the agent uses.
+                            <td class="- topic/entry entry colsep-1 rowsep-0" headers="ai_inventory_agent_cloud__sec_agents__entry__27">Capabilities</td>
+                            <td class="- topic/entry entry colsep-0 rowsep-0" headers="ai_inventory_agent_cloud__sec_agents__entry__28">The skills, MCP servers, and plugins that the agent uses.
                                 Endpoint detection reports these for Claude Code.</td>
                         </tr>
                     </tbody></table></div>
@@ -578,7 +590,7 @@
         </div> 
         <footer class="navbar navbar-default wh_footer">
   <div class=" footer-container mx-auto ">
-    <div class="footer-group"><div class="footer"><ul class="footernav"><li><a href="https://support.rubrik.com/" target="_blank">Support</a></li><li class="footer-divider" aria-hidden="true"></li><li><a href="https://www.rubrik.com/legal" target="_blank">Legal</a></li><li class="footer-divider" aria-hidden="true"></li><li><a href="https://www.rubrik.com/legal/privacy-policy" target="_blank">Privacy Policy</a></li><li class="footer-divider" aria-hidden="true"></li><li><a href="https://www.rubrik.com/legal/terms-of-use" target="_blank">Terms of Use</a></li><li class="footer-divider" aria-hidden="true"></li><li><a href="https://www.rubrik.com/legal/cookie-policy" target="_blank">Cookie Policy</a></li><li class="footer-divider" aria-hidden="true"></li><li><a href="https://www.rubrik.com/trust" target="_blank">Trust</a></li></ul></div><div class="footer"><ul class="footernav"><li><a href="https://www.rubrik.com/legal/privacy-request" target="_blank">CA Residents only: Do not sell or share my personal information</a></li><li class="footer-divider" aria-hidden="true"></li><li><a href="https://www.rubrik.com/legal/privacy-request" target="_blank">Do not share my sensitive information</a></li></ul></div><div class="footer footer-generated">Generated on: 2026-11-29</div><div class="footer footer-copyright">Copyright © Rubrik - Zero Trust Data Security™</div></div>
+    <div class="footer-group"><div class="footer"><ul class="footernav"><li><a href="https://support.rubrik.com/" target="_blank">Support</a></li><li class="footer-divider" aria-hidden="true"></li><li><a href="https://www.rubrik.com/legal" target="_blank">Legal</a></li><li class="footer-divider" aria-hidden="true"></li><li><a href="https://www.rubrik.com/legal/privacy-policy" target="_blank">Privacy Policy</a></li><li class="footer-divider" aria-hidden="true"></li><li><a href="https://www.rubrik.com/legal/terms-of-use" target="_blank">Terms of Use</a></li><li class="footer-divider" aria-hidden="true"></li><li><a href="https://www.rubrik.com/legal/cookie-policy" target="_blank">Cookie Policy</a></li><li class="footer-divider" aria-hidden="true"></li><li><a href="https://www.rubrik.com/trust" target="_blank">Trust</a></li></ul></div><div class="footer"><ul class="footernav"><li><a href="https://www.rubrik.com/legal/privacy-request" target="_blank">CA Residents only: Do not sell or share my personal information</a></li><li class="footer-divider" aria-hidden="true"></li><li><a href="https://www.rubrik.com/legal/privacy-request" target="_blank">Do not share my sensitive information</a></li></ul></div><div class="footer footer-generated">Generated on: 2026-12-15</div><div class="footer footer-copyright">Copyright © Rubrik - Zero Trust Data Security™</div></div>
   </div>
 </footer>
         

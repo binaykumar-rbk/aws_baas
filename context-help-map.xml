@@ -18,6 +18,12 @@
    <appContext helpID="web_browser_support_rsc"
                path="saas/web_browser_support_rsc.html"/>
    <appContext helpID="rsc_settings_menu" path="saas/rsc_settings_menu.html"/>
+   <appContext helpID="preview_features_overview"
+               path="agent_cloud/preview_features_overview.html"/>
+   <appContext helpID="preview_features_enabling"
+               path="agent_cloud/opting_in_preview_features.html"/>
+   <appContext helpID="disabling_preview_features"
+               path="agent_cloud/opting_out_preview_features.html"/>
    <appContext helpID="finding_rsc_region" path="saas/finding_rsc_region.html"/>
    <appContext helpID="finding_ip_address" path="saas/finding_ip_address.html"/>
    <appContext helpID="rubrik_clusters" path="saas/common/rubrik_clusters.html"/>
@@ -121,6 +127,11 @@
    <appContext helpID="node_fw_update" path="saas/common/node_fw_update.html"/>
    <appContext helpID="updating_node_firmware_in_rsc"
                path="saas/common/updating_node_firmware_in_rsc.html"/>
+   <appContext helpID="cluster_node_reboot"
+               path="saas/common/cluster_node_reboot.html"/>
+   <appContext helpID="rebooting_cluster_rsc"
+               path="saas/common/rebooting_cluster_rsc.html"/>
+   <appContext helpID="rebooting_node_rsc" path="saas/common/rebooting_node_rsc.html"/>
    <appContext helpID="node_removal_rsc" path="saas/node_removal_rsc.html"/>
    <appContext helpID="remvg_node_rubrik_third_party_hw_cluster"
                path="saas/common/remvg_node_rubrik_third_party_hw_cluster.html"/>
@@ -130,6 +141,14 @@
                path="saas/common/prerequisites_node_replacement.html"/>
    <appContext helpID="replacing_node_rbk_third_party_hw_cluster"
                path="saas/common/replacing_node_rbk_third_party_hw_cluster.html"/>
+   <appContext helpID="node_maintenance_mode"
+               path="saas/common/node_maintenance_mode.html"/>
+   <appContext helpID="node_maintenance_mode_reqs"
+               path="saas/common/node_maintenance_mode_reqs.html"/>
+   <appContext helpID="entering_node_maint_mode_rsc"
+               path="saas/common/entering_node_maint_mode_rsc.html"/>
+   <appContext helpID="exiting_node_maint_mode_rsc"
+               path="saas/common/exiting_node_maint_mode_rsc.html"/>
    <appContext helpID="node_details_disk_rbk_or_supp_tp_cluster"
                path="saas/common/node_details_disk_rbk_or_supp_tp_cluster.html"/>
    <appContext helpID="removing_disk_rbk_or_supp_tp_cluster"
@@ -571,6 +590,8 @@
    <appContext helpID="snapshot_window" path="cdm_old/snapshot_window.html"/>
    <appContext helpID="granular_frequencies_cm_manage_protection_wizard"
                path="dlc/dlc_granular_snapshot_scheduling.html"/>
+   <appContext helpID="dlc_configuring_daily_granular_ss"
+               path="dlc/dlc_configuring_daily_granular_ss.html"/>
    <appContext helpID="dlc_configuring_weekly_granular_ss"
                path="dlc/dlc_configuring_weekly_granular_ss.html"/>
    <appContext helpID="dlc_configuring_monthly_granular_ss"
@@ -742,6 +763,14 @@
                path="saas/snapshot_frequency_mapping.html"/>
    <appContext helpID="granular_snapshot_deletion"
                path="saas/granular_snapshot_deletion.html"/>
+   <appContext helpID="granular_snapshot_deletion_protection"
+               path="saas/granular_snapshot_deletion_protection.html"/>
+   <appContext helpID="granular_snapshot_deletion_locations"
+               path="saas/granular_snapshot_deletion_locations.html"/>
+   <appContext helpID="granular_snapshot_deletion_events"
+               path="saas/granular_snapshot_deletion_events.html"/>
+   <appContext helpID="granular_snapshot_deletion_troubleshooting"
+               path="saas/granular_snapshot_deletion_troubleshooting.html"/>
    <appContext helpID="changing_retention_period_snapshot"
                path="saas/changing_retention_period_snapshot.html"/>
    <appContext helpID="changing_retention_multiple_objects"
@@ -1904,15 +1933,15 @@
    <appContext helpID="aws_protect_implementation"
                path="saas/aws_protect_implementation.html"/>
    <appContext helpID="aws_quick_links" path="saas/aws_quick_links.html"/>
+   <appContext helpID="aws_choose_deployment_models_cloud_acc"
+               path="saas/aws_choose_deployment_models_cloud_acc.html"/>
+   <appContext helpID="aws_hosted_license_usage"
+               path="saas/aws_hosted_license_usage.html"/>
    <appContext helpID="aws_planning_protection"
                path="saas/aws_planning_protection.html"/>
-   <appContext helpID="aws_deployment_models_cloud_acc"
-               path="saas/aws_deployment_models_cloud_acc.html"/>
    <appContext helpID="aws_cloud_discovery" path="saas/aws_cloud_discovery.html"/>
    <appContext helpID="aws_ephemeral_vm_exclusion_from_discovery"
                path="saas/aws_ephemeral_vm_exclusion_from_discovery.html"/>
-   <appContext helpID="aws_hosted_license_usage"
-               path="saas/aws_hosted_license_usage.html"/>
    <appContext helpID="aws_rbac_cnp" path="saas/aws_rbac_cnp.html"/>
    <appContext helpID="aws_creating_custom_rbac_role"
                path="saas/aws_creating_custom_rbac_role.html"/>
@@ -1944,8 +1973,8 @@
                path="saas/cces_iaas_workloads_prerequisites.html"/>
    <appContext helpID="adding_aws_account_rsc_managed"
                path="saas/adding_aws_account_rsc_managed.html"/>
-   <appContext helpID="cces_troubleshooting_iaas_workload"
-               path="saas/cces_troubleshooting_iaas_workload.html"/>
+   <appContext helpID="cces_iaas_workload_protection_issues"
+               path="saas/cces_iaas_workload_protection_issues.html"/>
    <appContext helpID="aws_rsc_managed_terraform"
                path="saas/aws_rsc_managed_terraform.html"/>
    <appContext helpID="aws_deploy_self_managed"
@@ -2209,6 +2238,13 @@
    <appContext helpID="aws_hosted_sla_domains" path="saas/aws_hosted_sla_domains.html"/>
    <appContext helpID="aws_region_level_sla_domain_assignment"
                path="saas/aws_region_level_sla_domain_assignment.html"/>
+   <appContext helpID="aws_kms_encryption" path="saas/aws_kms_encryption.html"/>
+   <appContext helpID="aws_kms_replication_scenarios"
+               path="saas/aws_kms_replication_scenarios.html"/>
+   <appContext helpID="aws_kms_archival_indexing_scenarios"
+               path="saas/aws_kms_archival_indexing_scenarios.html"/>
+   <appContext helpID="aws_kms_export_scenarios"
+               path="saas/aws_kms_export_scenarios.html"/>
    <appContext helpID="aws_protection_config" path="saas/aws_protection_config.html"/>
    <appContext helpID="aws_creating_custom_sla"
                path="saas/aws_creating_custom_sla.html"/>
@@ -2274,6 +2310,14 @@
    <appContext helpID="viewing_the_aws_accounts_page"
                path="saas/viewing_the_aws_accounts_page.html"/>
    <appContext helpID="aws_account_status" path="saas/aws_account_status.html"/>
+   <appContext helpID="aws_single_to_multiple_role_migration"
+               path="saas/aws_single_to_multiple_role_migration.html"/>
+   <appContext helpID="aws_role_migration_operations"
+               path="saas/aws_role_migration_operations.html"/>
+   <appContext helpID="aws_role_migration_prepare_policies"
+               path="saas/aws_role_migration_prepare_policies.html"/>
+   <appContext helpID="aws_role_migration_verification"
+               path="saas/aws_role_migration_verification.html"/>
    <appContext helpID="aws_updating_indv_acc_perms_template"
                path="saas/aws_updating_indv_acc_perms_template.html"/>
    <appContext helpID="aws_updating_perms_org_acc"
@@ -2287,12 +2331,16 @@
                path="saas/aws_migrating_existing_acc_org.html"/>
    <appContext helpID="aws_cloud_account_deletion"
                path="saas/aws_cloud_account_deletion.html"/>
+   <appContext helpID="aws_disabling_cloud_account"
+               path="saas/aws_disabling_cloud_account.html"/>
    <appContext helpID="deleting_aws_cloud_account"
                path="saas/deleting_aws_cloud_account.html"/>
    <appContext helpID="aws_deleting_cloud_account_resources"
                path="saas/aws_deleting_cloud_account_resources.html"/>
    <appContext helpID="aws_disabling_cloud_discovery"
                path="saas/aws_disabling_cloud_discovery.html"/>
+   <appContext helpID="aws_rds_disabling_cloud_account"
+               path="saas/aws_rds_disabling_cloud_account.html"/>
    <appContext helpID="aws_rds_deleting_cloud_account"
                path="saas/aws_rds_deleting_cloud_account.html"/>
    <appContext helpID="cloud_workload_dashboard_aws"
@@ -3449,6 +3497,14 @@
                path="kubernetes/k8s_workload_protection.html"/>
    <appContext helpID="k8s_deployment_architecture"
                path="kubernetes/k8s_deployment_architecture.html"/>
+   <appContext helpID="k8s_onboarding_methods"
+               path="kubernetes/k8s_onboarding_methods.html"/>
+   <appContext helpID="k8s_architecture_kubeconfig"
+               path="kubernetes/k8s_architecture_kubeconfig.html"/>
+   <appContext helpID="k8s_architecture_manifest"
+               path="kubernetes/k8s_architecture_manifest.html"/>
+   <appContext helpID="k8s_network_requirements"
+               path="kubernetes/k8s_network_requirements.html"/>
    <appContext helpID="k8s_protection_images"
                path="kubernetes/k8s_protection_images.html"/>
    <appContext helpID="k8s_verifying_protection_images"
@@ -3507,6 +3563,14 @@
    <appContext helpID="k8s_rba_affinity" path="kubernetes/k8s_rba_affinity.html"/>
    <appContext helpID="k8s_rba_affinity_prerequisites"
                path="kubernetes/k8s_rba_affinity_prerequisites.html"/>
+   <appContext helpID="k8s_workloadconfig_pod_placement"
+               path="kubernetes/k8s_workloadconfig_pod_placement.html"/>
+   <appContext helpID="k8s_supported_workloads_workloadconfig"
+               path="kubernetes/k8s_supported_workloads_workloadconfig.html"/>
+   <appContext helpID="k8s_configuring_workloadconfig"
+               path="kubernetes/k8s_configuring_workloadconfig.html"/>
+   <appContext helpID="k8s_viewing_workloadconfig_resource"
+               path="kubernetes/k8s_viewing_workloadconfig_resource.html"/>
    <appContext helpID="k8s_viewing_agent_configuration"
                path="kubernetes/k8s_viewing_agent_configuration.html"/>
    <appContext helpID="k8s_manifest_based_onboarding_resources"
@@ -3553,12 +3617,26 @@
                path="kubernetes/exporting_snapshots_created_k8s_labels.html"/>
    <appContext helpID="k8s_cluster_protection_set"
                path="kubernetes/k8s_cluster_protection_set.html"/>
-   <appContext helpID="k8s_protection_set_updates_rsc"
-               path="kubernetes/k8s_protection_set_updates_rsc.html"/>
+   <appContext helpID="k8s_application_protection_set"
+               path="kubernetes/k8s_application_protection_set.html"/>
+   <appContext helpID="k8s_application_ps_resource_selection"
+               path="kubernetes/k8s_application_ps_resource_selection.html"/>
+   <appContext helpID="k8s_application_ps_namespaces"
+               path="kubernetes/k8s_application_ps_namespaces.html"/>
+   <appContext helpID="k8s_application_ps_entry_points"
+               path="kubernetes/k8s_application_ps_entry_points.html"/>
+   <appContext helpID="k8s_application_ps_dependencies"
+               path="kubernetes/k8s_application_ps_dependencies.html"/>
+   <appContext helpID="k8s_creating_application_protection_set"
+               path="kubernetes/k8s_creating_application_protection_set.html"/>
+   <appContext helpID="k8s_application_protectionset_crd"
+               path="kubernetes/k8s_application_protectionset_crd.html"/>
    <appContext helpID="k8s_creating_custom_protection_set"
                path="kubernetes/k8s_creating_custom_protection_set.html"/>
    <appContext helpID="k8s_creating_dflt_protec_set_namespace"
                path="kubernetes/k8s_creating_dflt_protec_set_namespace.html"/>
+   <appContext helpID="k8s_protection_set_updates_rsc"
+               path="kubernetes/k8s_protection_set_updates_rsc.html"/>
    <appContext helpID="k8s_editing_protection_set"
                path="kubernetes/k8s_editing_protection_set.html"/>
    <appContext helpID="k8s_disabling_default_protection_set"
@@ -3567,14 +3645,6 @@
                path="kubernetes/k8s_deleting_protection_set_rsc.html"/>
    <appContext helpID="k8s_velero_exclude_label"
                path="kubernetes/k8s_velero_exclude_label.html"/>
-   <appContext helpID="k8s_application_protection_set"
-               path="kubernetes/k8s_application_protection_set.html"/>
-   <appContext helpID="k8s_application_ps_namespace_patterns"
-               path="kubernetes/k8s_application_ps_namespace_patterns.html"/>
-   <appContext helpID="k8s_creating_application_protection_set"
-               path="kubernetes/k8s_creating_application_protection_set.html"/>
-   <appContext helpID="k8s_application_protectionset_crd"
-               path="kubernetes/k8s_application_protectionset_crd.html"/>
    <appContext helpID="k8s_browse_kubernetes_snapshots"
                path="kubernetes/k8s_browse_kubernetes_snapshots.html"/>
    <appContext helpID="k8s_browsing_kubernetes_snapshots"
@@ -3724,7 +3794,7 @@
    <appContext helpID="ahv_adding_nx_cluster"
                path="nutanix_ahv/ahv_adding_nx_cluster.html"/>
    <appContext helpID="ahv_nx_pc_deplymnt_multiple_rbk_clstr"
-               path="nutanix_ahv/ahv_nx_pc_deplymnt_multiple_rbk_clstr.html"/>
+               path="nutanix_ahv/ahv_nx_pc_deplymnt_rbk_clstr.html"/>
    <appContext helpID="permissions_adding_pc_rubrik_clusters"
                path="nutanix_ahv/permissions_adding_pc_rubrik_clusters.html"/>
    <appContext helpID="ahv_adding_nx_prism_central_rbk_clstr"
@@ -4056,6 +4126,10 @@
    <appContext helpID="hyperv_export" path="saas/hyper_v/hyperv_export.html"/>
    <appContext helpID="hyperv_performing_export"
                path="saas/hyper_v/hyperv_performing_export.html"/>
+   <appContext helpID="azrloc_exporting_azure_local_vm"
+               path="saas/hyper_v/azrloc_exporting_azure_local_vm.html"/>
+   <appContext helpID="azrloc_static_ip_after_export"
+               path="saas/hyper_v/azrloc_static_ip_after_export.html"/>
    <appContext helpID="hyperv_recovery_vms_mount_virtual_disk"
                path="saas/hyper_v/hyperv_recovery_vms_mount_virtual_disk.html"/>
    <appContext helpID="hyperv_recovering_mounting_disks"
@@ -4090,6 +4164,22 @@
                path="saas/hyper_v/rbs_azure_local_wdac_enabled.html"/>
    <appContext helpID="installing_rbs_wdac_azr_local"
                path="saas/hyper_v/installing_rbs_wdac_azr_local.html"/>
+   <appContext helpID="azrloc_cloud_account_integration"
+               path="saas/hyper_v/azrloc_cloud_account_integration.html"/>
+   <appContext helpID="azrloc_adding_subscription_with_oauth"
+               path="saas/hyper_v/azrloc_adding_subscription_with_oauth.html"/>
+   <appContext helpID="azrloc_adding_subscription_without_oauth"
+               path="saas/hyper_v/azrloc_adding_subscription_without_oauth.html"/>
+   <appContext helpID="azrloc_managing_granular_permissions"
+               path="saas/hyper_v/azrloc_managing_granular_permissions.html"/>
+   <appContext helpID="azrloc_upgrading_account"
+               path="saas/hyper_v/azrloc_upgrading_account.html"/>
+   <appContext helpID="azrloc_refreshing_subscription"
+               path="saas/hyper_v/azrloc_refreshing_subscription.html"/>
+   <appContext helpID="azrloc_deleting_subscription"
+               path="saas/hyper_v/azrloc_deleting_subscription.html"/>
+   <appContext helpID="azrloc_azure_native_coexistence"
+               path="saas/hyper_v/azrloc_azure_native_coexistence.html"/>
    <appContext helpID="hyperv_scvmm_tags_tab"
                path="saas/hyper_v/hyperv_scvmm_tags_tab.html"/>
    <appContext helpID="hyperv_assigning_system_tags_scvmm"
@@ -4251,6 +4341,8 @@
                path="proxmox/taking_on_demand_snapshot_proxmox_vm.html"/>
    <appContext helpID="proxmox_vm_recovery_options"
                path="proxmox/proxmox_vm_recovery_options.html"/>
+   <appContext helpID="preparing_proxmox_vm_folder_file_recovery"
+               path="proxmox/preparing_proxmox_vm_folder_file_recovery.html"/>
    <appContext helpID="downloading_proxmox_vm_snapshot"
                path="proxmox/downloading_proxmox_vm_snapshot.html"/>
    <appContext helpID="exporting_proxmox_vm_snapshot"
@@ -4998,6 +5090,8 @@
                path="mongodb/scripts_create_roles_backup_restore_mgdb.html"/>
    <appContext helpID="mdb_large_scale_sharded_support"
                path="mongodb/mdb_large_scale_sharded_support.html"/>
+   <appContext helpID="mdb_config_db_backup_sharded"
+               path="mongodb/mdb_config_db_backup_sharded.html"/>
    <appContext helpID="mongodb_db_limitations"
                path="mongodb/mongodb_db_limitations.html"/>
    <appContext helpID="mdb_rbac_backup_restore_overview"
@@ -5109,6 +5203,10 @@
    <appContext helpID="mdb_event_log_details"
                path="mongodb/mdb_event_log_details.html"/>
    <appContext helpID="mdb_recover" path="mongodb/mdb_recover.html"/>
+   <appContext helpID="mdb_recovering_cluster"
+               path="mongodb/mdb_recovering_cluster.html"/>
+   <appContext helpID="mdb_cluster_level_recovery_limitations"
+               path="mongodb/mdb_cluster_level_recovery_limitations.html"/>
    <appContext helpID="mdb_cross_version_compatibility"
                path="mongodb/mdb_cross_version_compatibility.html"/>
    <appContext helpID="mongodb_point_in_time_recovery"
@@ -6654,6 +6752,8 @@
                path="saas/m365_performing_mass_recvry_entraid_grps.html"/>
    <appContext helpID="m365_performing_mass_recvry_sharepoint_grps"
                path="saas/m365_performing_mass_recvry_sharepoint_grps.html"/>
+   <appContext helpID="m365_performing_mass_recvry_sharepoint_grps_sub"
+               path="saas/m365_performing_mass_recvry_sharepoint_grps_sub.html"/>
    <appContext helpID="m365_performing_mass_recvry_teams_grps"
                path="saas/m365_performing_mass_recvry_teams_grps.html"/>
    <appContext helpID="m365_downloading_mass_recovery_reports"
@@ -7294,6 +7394,8 @@
                path="saas/everpure_configuring_app_consistent_backups.html"/>
    <appContext helpID="everpure_protection_group_monitoring"
                path="saas/everpure_protection_group_monitoring.html"/>
+   <appContext helpID="everpure_volume_indexing"
+               path="saas/everpure_volume_indexing.html"/>
    <appContext helpID="everpure_volume_recovery"
                path="saas/everpure_volume_recovery.html"/>
    <appContext helpID="ri_ransomware_monitoring"
@@ -7399,7 +7501,8 @@
    <appContext helpID="tm_prereqs_and_supported_workloads"
                path="saas/tm_prereqs_and_supported_workloads.html"/>
    <appContext helpID="tm_ioc_support" path="saas/tm_ioc_support.html"/>
-   <appContext helpID="tm_enabling" path="saas/tm_enabling.html"/>
+   <appContext helpID="configuring_tm_ad_settings"
+               path="saas/configuring_tm_ad_settings.html"/>
    <appContext helpID="enabling_auto_quarantine"
                path="saas/enabling_auto_quarantine.html"/>
    <appContext helpID="viewing_threat_monitoring_info"
@@ -7679,6 +7782,8 @@
                path="saas/rbac_orchestrated_recovery.html"/>
    <appContext helpID="orchestrated_recovery_operating_systems"
                path="saas/orchestrated_recovery_operating_systems.html"/>
+   <appContext helpID="oar_hyperv_requirements"
+               path="saas/oar_hyperv_requirements.html"/>
    <appContext helpID="supported_rep_targets_for_failover"
                path="saas/supported_rep_targets_for_failover.html"/>
    <appContext helpID="oar_sizing_rto_rpo" path="saas/oar_sizing_rto_rpo.html"/>
@@ -7687,6 +7792,8 @@
    <appContext helpID="creating_cyber_rp_vsphere"
                path="saas/creating_cyber_rp_vsphere.html"/>
    <appContext helpID="creating_cyber_rp_ahv" path="saas/creating_cyber_rp_ahv.html"/>
+   <appContext helpID="creating_cyber_rp_hyperv"
+               path="saas/creating_cyber_rp_hyperv.html"/>
    <appContext helpID="creating_cyber_rp_azure"
                path="saas/creating_cyber_rp_azure.html"/>
    <appContext helpID="creating_cyber_rp_aws" path="saas/creating_cyber_rp_aws.html"/>
@@ -7716,6 +7823,8 @@
                path="saas/performing_cyber_recovery_vsphere.html"/>
    <appContext helpID="performing_cyber_recovery_ahv_vms"
                path="saas/performing_cyber_recovery_ahv_vms.html"/>
+   <appContext helpID="performing_cyber_recovery_hyperv_vms"
+               path="saas/performing_cyber_recovery_hyperv_vms.html"/>
    <appContext helpID="performing_cyber_recovery_azure_vms"
                path="saas/performing_cyber_recovery_azure_vms.html"/>
    <appContext helpID="performing_cyber_recovery_aws_vms"
@@ -7729,10 +7838,14 @@
    <appContext helpID="recovery_without_rp" path="saas/recovery_without_rp.html"/>
    <appContext helpID="performing_cyber_recovery_live_mount"
                path="saas/performing_cyber_recovery_live_mount.html"/>
+   <appContext helpID="performing_cyber_recovery_live_mount_hyperv"
+               path="saas/performing_cyber_recovery_live_mount_hyperv.html"/>
    <appContext helpID="performing_cyber_recovery_export_vsphere"
                path="saas/performing_cyber_recovery_export_vsphere.html"/>
    <appContext helpID="performing_cyber_recovery_export_ahv"
                path="saas/performing_cyber_recovery_export_ahv.html"/>
+   <appContext helpID="performing_cyber_recovery_export_hyperv"
+               path="saas/performing_cyber_recovery_export_hyperv.html"/>
    <appContext helpID="performing_cyber_recovery_export_azure"
                path="saas/performing_cyber_recovery_export_azure.html"/>
    <appContext helpID="performing_cyber_recovery_export_aws"
@@ -7744,10 +7857,12 @@
                path="saas/test_and_production_failover.html"/>
    <appContext helpID="oar_testing_failover" path="saas/oar_testing_failover.html"/>
    <appContext helpID="testing_failover" path="saas/testing_failover.html"/>
+   <appContext helpID="oar_performing_failover_operation"
+               path="saas/oar_performing_failover_operation.html"/>
    <appContext helpID="oar_performing_failover"
                path="saas/oar_performing_failover.html"/>
-   <appContext helpID="performing_failover_operation"
-               path="saas/performing_failover_operation.html"/>
+   <appContext helpID="oar_finalizing_failover"
+               path="saas/oar_finalizing_failover.html"/>
    <appContext helpID="failback_operations" path="saas/failback_operations.html"/>
    <appContext helpID="schedule_recoveries_rp" path="saas/schedule_recoveries_rp.html"/>
    <appContext helpID="scheduling_test_recovery"
@@ -7767,7 +7882,8 @@
    <appContext helpID="actions_available_recovery"
                path="saas/actions_available_recovery.html"/>
    <appContext helpID="oar_reports" path="saas/oar_reports.html"/>
-   <appContext helpID="oar_troubleshooting" path="saas/oar_troubleshooting.html"/>
+   <appContext helpID="oar_troubleshooting_failed_recoveries"
+               path="saas/oar_troubleshooting_failed_recoveries.html"/>
    <appContext helpID="reference_orchestrated_recovery"
                path="saas/reference_orchestrated_recovery.html"/>
    <appContext helpID="recovery_plan_page_actions"
@@ -7927,6 +8043,12 @@
                path="identity_resilience/ir_gpo_inventory_reference.html"/>
    <appContext helpID="ir_comparing_gpo_versions"
                path="identity_resilience/ir_comparing_gpo_versions.html"/>
+   <appContext helpID="ir_conditional_access_policies_inventory"
+               path="identity_resilience/ir_conditional_access_policies_inventory.html"/>
+   <appContext helpID="ir_viewing_conditional_access_policies"
+               path="identity_resilience/ir_viewing_conditional_access_policies.html"/>
+   <appContext helpID="ir_cap_inventory_reference"
+               path="identity_resilience/ir_cap_inventory_reference.html"/>
    <appContext helpID="ir_activity_auditor"
                path="identity_resilience/ir_activity_auditor.html"/>
    <appContext helpID="ir_activity_logs"
@@ -8032,6 +8154,8 @@
    <appContext helpID="ad_host_promotion_prereqs"
                path="adds/ad_host_promotion_prereqs.html"/>
    <appContext helpID="adfr_bmr_prereq" path="adds/adfr_bmr_prereq.html"/>
+   <appContext helpID="promoting_ad_hosts_post_forest_recovery"
+               path="adds/promoting_ad_hosts_post_forest_recovery.html"/>
    <appContext helpID="tracking_ad_forest_recovery"
                path="adds/tracking_ad_forest_recovery.html"/>
    <appContext helpID="ad_forest_recovery_advanced_settings_options_"
@@ -8110,7 +8234,6 @@
                path="adds/ad_retrying_forest_health_checks.html"/>
    <appContext helpID="ad_acknowledging_forest_health_checks"
                path="adds/ad_acknowledging_forest_health_checks.html"/>
-   <appContext helpID="ad_qauth" path="adds/ad_qauth.html"/>
    <appContext helpID="ms_entra_id" path="saas/ms_entra_id.html"/>
    <appContext helpID="ms_entra_id_plan" path="saas/ms_entra_id_plan.html"/>
    <appContext helpID="ms_entra_id_known_limits_rsc"
@@ -8124,7 +8247,14 @@
    <appContext helpID="ms_entra_id_known_limits_identity"
                path="saas/ms_entra_id_known_limits_identity.html"/>
    <appContext helpID="ms_entra_id_rev_intune_protection_limits"
-               path="saas/ms_entra_id_rev_intune_protection_limits.html"/>
+               path="saas/ms_entra_id_intune_prot_limits.html"/>
+   <appContext helpID="ms_entra_id_byok" path="saas/ms_entra_id_byok.html"/>
+   <appContext helpID="ms_entra_id_byok_requirements"
+               path="saas/ms_entra_id_byok_requirements.html"/>
+   <appContext helpID="ms_entra_id_byok_validation_errors"
+               path="saas/ms_entra_id_byok_validation_errors.html"/>
+   <appContext helpID="ms_entra_id_byok_limits"
+               path="saas/ms_entra_id_byok_limits.html"/>
    <appContext helpID="ms_entra_id_configure" path="saas/ms_entra_id_configure.html"/>
    <appContext helpID="ms_entra_id_dir_auth_options"
                path="saas/ms_entra_id_dir_auth_options.html"/>
@@ -8295,6 +8425,8 @@
                path="okta/multivalued_data_recovery_rules.html"/>
    <appContext helpID="okta_auth_config_rec_req"
                path="okta/okta_authentication_settings_recovery.html"/>
+   <appContext helpID="okta_threatinsight_recovery"
+               path="okta/okta_threatinsight_recovery.html"/>
    <appContext helpID="auth_server_recovery_considerations"
                path="okta/auth_server_recovery_considerations.html"/>
    <appContext helpID="okta_hooks_recovery_considerations"
@@ -8482,6 +8614,12 @@
                path="agent_cloud/key_concepts_agent_operations.html"/>
    <appContext helpID="common_agent_operations_terms"
                path="agent_cloud/common_agent_operations_terms.html"/>
+   <appContext helpID="preview_features_overview"
+               path="agent_cloud/preview_features_overview.html"/>
+   <appContext helpID="preview_features_enabling"
+               path="agent_cloud/opting_in_preview_features.html"/>
+   <appContext helpID="disabling_preview_features"
+               path="agent_cloud/opting_out_preview_features.html"/>
    <appContext helpID="get_started_agent_cloud"
                path="agent_cloud/get_started_agent_cloud.html"/>
    <appContext helpID="high_level_implementation_workflow"
@@ -8624,6 +8762,18 @@
                path="agent_cloud/custom_agents_existing_model_gateways.html"/>
    <appContext helpID="deploying_litellm_model_gateway_agent_cloud"
                path="agent_cloud/deploying_litellm_model_gateway_agent_cloud.html"/>
+   <appContext helpID="browser_extension_agent_cloud"
+               path="agent_cloud/browser_extension_agent_cloud.html"/>
+   <appContext helpID="managing_browser_ai_agents"
+               path="agent_cloud/setting_agent_approval_status.html"/>
+   <appContext helpID="chrome_extension_agent_cloud"
+               path="agent_cloud/chrome_extension_agent_cloud.html"/>
+   <appContext helpID="browser_extension_requirements_agent_cloud"
+               path="agent_cloud/browser_extension_requirements_agent_cloud.html"/>
+   <appContext helpID="connecting_chrome_extension_agent_cloud"
+               path="agent_cloud/connecting_chrome_extension_agent_cloud.html"/>
+   <appContext helpID="testing_browser_ai_agents_own_browser"
+               path="agent_cloud/testing_browser_ai_agents_own_browser.html"/>
    <appContext helpID="opentelemetry_agent_cloud"
                path="agent_cloud/opentelemetry_agent_cloud_all.html"/>
    <appContext helpID="opentelemetry_requirements_agent_cloud"
@@ -8682,6 +8832,10 @@
                path="agent_cloud/ai_inventory_agent_cloud_all.html"/>
    <appContext helpID="viewing_ai_agent_inventory"
                path="agent_cloud/ai_inventory_agent_cloud_all.html#viewing_ai_agent_inventory"/>
+   <appContext helpID="viewing_browser_app_activity"
+               path="agent_cloud/ai_inventory_agent_cloud_all.html#viewing_browser_ai_agent_activity"/>
+   <appContext helpID="removing_agent_approval_status"
+               path="agent_cloud/ai_inventory_agent_cloud_all.html#removing_agent_approval_status"/>
    <appContext helpID="viewing_tool_details"
                path="agent_cloud/ai_inventory_agent_cloud_all.html#viewing_tool_details"/>
    <appContext helpID="creating_tool_exception"
@@ -8721,6 +8875,8 @@
                path="agent_cloud/tool_blocking_support.html"/>
    <appContext helpID="agent_cloud_system_policies"
                path="agent_cloud/agent_cloud_system_policies.html"/>
+   <appContext helpID="blocking_unauthorized_browser_apps"
+               path="agent_cloud/blocking_browser_ai_agents.html"/>
    <appContext helpID="policy_packs_agent_cloud"
                path="agent_cloud/policy_packs_agent_cloud_all.html"/>
    <appContext helpID="available_policy_packs"
@@ -8939,8 +9095,7 @@
    <appContext helpID="database_log_backup_events"
                path="saas/common/database_log_backup_events.html"/>
    <appContext helpID="searching_an_event" path="saas/common/searching_an_event.html"/>
-   <appContext helpID="canceling_a_m365_restore_job"
-               path="saas/canceling_a_m365_restore_job.html"/>
+   <appContext helpID="canceling_running_job" path="saas/canceling_running_job.html"/>
    <appContext helpID="file_preparation_center"
                path="saas/file_preparation_center.html"/>
    <appContext helpID="file_preparation_center_details"
@@ -9114,16 +9269,30 @@
    <appContext helpID="rubrik_custom_webhook_template"
                path="saas/common/rubrik_custom_webhook_template.html"/>
    <appContext helpID="webhook_payload" path="saas/common/webhook_payload.html"/>
-   <appContext helpID="webhook_payload_threat_monitoring"
-               path="saas/common/webhook_payload_threat_monitoring.html"/>
-   <appContext helpID="webhook_payload_threat_hunt"
-               path="saas/common/webhook_payload_threat_hunt.html"/>
-   <appContext helpID="webhook_payload_threat_hunt_match"
-               path="saas/common/webhook_payload_threat_hunt_match.html"/>
-   <appContext helpID="webhook_payload_threat_hunt_success"
-               path="saas/common/webhook_payload_threat_hunt_success.html"/>
-   <appContext helpID="webhook_payload_threat_hunt_lifecycle"
-               path="saas/common/webhook_payload_threat_hunt_lifecycle.html"/>
+   <appContext helpID="webhook_payload_tm" path="saas/common/webhook_payload_tm.html"/>
+   <appContext helpID="webhook_payload_tm_match"
+               path="saas/common/webhook_payload_tm_match.html"/>
+   <appContext helpID="webhook_payload_tm_summary"
+               path="saas/common/webhook_payload_tm_summary.html"/>
+   <appContext helpID="webhook_payload_ti_events"
+               path="saas/common/webhook_payload_ti_events.html"/>
+   <appContext helpID="webhook_payload_ti_download"
+               path="saas/common/webhook_payload_ti_download.html"/>
+   <appContext helpID="webhook_payload_ti_bundle"
+               path="saas/common/webhook_payload_ti_bundle.html"/>
+   <appContext helpID="webhook_payload_ti_sync"
+               path="saas/common/webhook_payload_ti_sync.html"/>
+   <appContext helpID="webhook_payload_ti_catalog"
+               path="saas/common/webhook_payload_ti_catalog.html"/>
+   <appContext helpID="webhook_payload_th" path="saas/common/webhook_payload_th.html"/>
+   <appContext helpID="webhook_payload_th_match"
+               path="saas/common/webhook_payload_th_match.html"/>
+   <appContext helpID="webhook_payload_th_workload"
+               path="saas/common/webhook_payload_th_workload.html"/>
+   <appContext helpID="webhook_payload_th_success"
+               path="saas/common/webhook_payload_th_success.html"/>
+   <appContext helpID="webhook_payload_th_lifecycle"
+               path="saas/common/webhook_payload_th_lifecycle.html"/>
    <appContext helpID="webhook_payload_identity_activity"
                path="saas/common/webhook_payload_identity_activity.html"/>
    <appContext helpID="configuring_servicenow_create_incident"

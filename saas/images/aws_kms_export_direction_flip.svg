@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="488"
+     viewBox="0 0 840 488"
+     font-family="Segoe UI, Calibri, Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="840" height="488" fill="#F4F7FA" rx="12"/>
+  <rect width="840" height="488" fill="none" stroke="#09A8B8" stroke-width="5" rx="12"/>
+
+  <!-- Title bar -->
+  <rect x="0" y="0" width="840" height="72" fill="#0A2347" rx="12"/>
+  <rect x="0" y="60" width="840" height="12" fill="#0A2347"/>
+  <rect x="0" y="69" width="840" height="3" fill="#09A8B8"/>
+  <text x="420" y="36" font-size="17" font-weight="bold" fill="#FFFFFF"
+        text-anchor="middle" letter-spacing="0.3">Export KMS Source: The Account Has Changed</text>
+  <text x="420" y="56" font-size="11" fill="#8AACCC" text-anchor="middle">The source account for KMS purposes is where the snapshot you are exporting currently lives, not the original EC2 account</text>
+
+  <!-- PHASE 1: Replication (background/context) -->
+  <rect x="24" y="88" width="792" height="34" fill="#0C3460" rx="6"/>
+  <text x="420" y="110" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Phase 1: Replication, configured at SLA assignment time (background context)</text>
+
+  <!-- A1-R1 source box -->
+  <rect x="44" y="134" width="220" height="70" fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1.5" rx="6"/>
+  <rect x="44" y="134" width="220" height="26" fill="#4A6A8A" rx="6"/>
+  <rect x="44" y="148" width="220" height="12" fill="#4A6A8A"/>
+  <text x="154" y="149" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">A1-R1 (Original EC2)</text>
+  <text x="154" y="172" font-size="9" fill="#4A6A8A" text-anchor="middle">Primary snapshot</text>
+  <text x="154" y="186" font-size="8" fill="#4A6A8A" text-anchor="middle">KMS key: original workload key</text>
+
+  <!-- Replication arrow (dashed, lighter — background context) -->
+  <line x1="264" y1="169" x2="380" y2="169" stroke="#B0C8E0" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <polygon points="376,163 384,169 376,175" fill="#B0C8E0"/>
+  <text x="322" y="155" font-size="8" fill="#4A6A8A" text-anchor="middle">Replicated (SLA policy)</text>
+  <text x="322" y="183" font-size="8" fill="#4A6A8A" text-anchor="middle">Encrypted with Gateway key</text>
+
+  <!-- A2-R2 replicated snapshot box (background context) -->
+  <rect x="384" y="134" width="220" height="70" fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1.5" rx="6"/>
+  <rect x="384" y="134" width="220" height="26" fill="#4A6A8A" rx="6"/>
+  <rect x="384" y="148" width="220" height="12" fill="#4A6A8A"/>
+  <text x="494" y="149" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">A2-R2 (Replication target)</text>
+  <text x="494" y="172" font-size="9" fill="#4A6A8A" text-anchor="middle">Replicated snapshot</text>
+  <text x="494" y="186" font-size="8" fill="#4A6A8A" text-anchor="middle">KMS key: Gateway key from A1-R2</text>
+
+  <!-- Phase transition line -->
+  <rect x="24" y="222" width="792" height="4" fill="#09A8B8" rx="2"/>
+
+  <!-- PHASE 2: Export (the active operation) -->
+  <rect x="24" y="234" width="792" height="34" fill="#0A4030" rx="6"/>
+  <text x="420" y="256" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Phase 2: Export, initiated on demand (the active operation)</text>
+
+  <!-- A2-R2 as EXPORT SOURCE (highlighted) -->
+  <rect x="194" y="280" width="240" height="92" fill="#FFFFFF" stroke="#09A8B8" stroke-width="3" rx="6"/>
+  <rect x="194" y="280" width="240" height="28" fill="#0A4030" rx="6"/>
+  <rect x="194" y="296" width="240" height="12" fill="#0A4030"/>
+  <text x="314" y="298" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">A2-R2 — EXPORT SOURCE</text>
+  <!--
+    Inner callout: fill="#DCFFF5" is a standard 6-char light mint — renders correctly
+    in all SVG 1.1 engines. Previous fill="#21DDAA30" was 8-char CSS Level 4 alpha
+    format, unsupported in Java/Oxygen SVG renderer (rendered as black).
+  -->
+  <rect x="204" y="316" width="220" height="22" fill="#DCFFF5" stroke="#21DDAA" stroke-width="1.5" rx="3"/>
+  <text x="314" y="331" font-size="9" font-weight="bold" fill="#075F68" text-anchor="middle">This is the KMS source, not A1-R1</text>
+  <text x="314" y="352" font-size="9" fill="#4A6A8A" text-anchor="middle">Snapshot lives here now</text>
+  <text x="314" y="364" font-size="8" fill="#4A6A8A" text-anchor="middle">KMS key: Gateway key from replication</text>
+
+  <!--
+    Export arrow and labels.
+    Line ends at x=536 (arrowhead base). Tip at x=548 (destination box left edge — no protrusion).
+    Labels consolidated to 2 lines placed above and below the arrow with clear spacing.
+  -->
+  <line x1="434" y1="326" x2="536" y2="326" stroke="#21DDAA" stroke-width="2"/>
+  <polygon points="536,320 536,332 548,326" fill="#21DDAA"/>
+  <text x="491" y="314" font-size="9" font-weight="bold" fill="#0A4030" text-anchor="middle">EXPORT</text>
+  <text x="491" y="342" font-size="8" fill="#4A6A8A" text-anchor="middle">Share key from A2</text>
+  <text x="491" y="354" font-size="8" fill="#4A6A8A" text-anchor="middle">with target account</text>
+
+  <!-- Export destination box -->
+  <rect x="548" y="294" width="220" height="64" fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1.5" rx="6"/>
+  <rect x="548" y="294" width="220" height="26" fill="#0A4030" rx="6"/>
+  <rect x="548" y="308" width="220" height="12" fill="#0A4030"/>
+  <text x="658" y="310" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Export Destination</text>
+  <text x="658" y="332" font-size="9" fill="#4A6A8A" text-anchor="middle">A2-R2, A2-R1, A3-R2, or A3-R1</text>
+  <text x="658" y="346" font-size="8" fill="#4A6A8A" text-anchor="middle">See Scenarios A and B for details</text>
+
+  <!--
+    YOUR ACTION callout — redesigned from "Key insight" to action-oriented.
+    Two sections: conceptual framing (dark header) + specific action (body).
+    Height increased to 68 for clear text spacing.
+  -->
+  <rect x="24" y="388" width="792" height="68" fill="#FFFFFF" stroke="#09A8B8" stroke-width="1.5" rx="6"/>
+  <rect x="24" y="388" width="792" height="26" fill="#0C3460" rx="6"/>
+  <rect x="24" y="402" width="792" height="12" fill="#0C3460"/>
+  <text x="420" y="406" font-size="10" font-weight="bold" fill="#FFFFFF" text-anchor="middle">YOUR ACTION: Before initiating an export, complete these two steps</text>
+  <text x="420" y="426" font-size="9" fill="#1A2A3A" text-anchor="middle">1. Identify which account holds the snapshot you are exporting from. After replication, that account is A2, not A1.</text>
+  <text x="420" y="442" font-size="9" fill="#1A2A3A" text-anchor="middle">2. Share or configure the KMS key from that source account with the export destination account before initiating the export.</text>
+
+  <!-- Footer — high-contrast text -->
+  <rect x="0" y="466" width="840" height="22" fill="#0A2347" rx="0"/>
+  <rect x="0" y="476" width="840" height="12" fill="#0A2347" rx="12"/>
+  <text x="420" y="481" font-size="10" fill="#C8DCF0" text-anchor="middle">Use the pre-export KMS checklist to verify key sharing before initiating an export</text>
+</svg>

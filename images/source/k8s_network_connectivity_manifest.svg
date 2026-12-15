@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- k8s_network_connectivity_manifest.svg - Manifest-based onboarding (1000x885)
+     Left column (x 20-270): RSC, CDM/CCES, Legend. Routing gap: x 270-410.
+     Kubernetes cluster: x 410-980. Every external connection is a straight
+     horizontal line; each target box sits at the left edge of its container.
+     Same grid as the kubeconfig diagram so the two can be compared side by side.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="885"
+     viewBox="0 0 1000 885"
+     font-family="Segoe UI, Calibri, Arial, sans-serif">
+
+  <defs>
+    <marker id="ctrl_r" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0,9 3.5,0 7" fill="#273637"/>
+    </marker>
+    <marker id="ctrl_l" markerWidth="9" markerHeight="7" refX="1" refY="3.5" orient="auto">
+      <polygon points="9 0,0 3.5,9 7" fill="#273637"/>
+    </marker>
+    <marker id="data_r" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0,9 3.5,0 7" fill="#6B7280"/>
+    </marker>
+    <marker id="data_l" markerWidth="9" markerHeight="7" refX="1" refY="3.5" orient="auto">
+      <polygon points="9 0,0 3.5,9 7" fill="#6B7280"/>
+    </marker>
+    <marker id="img_r" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0,9 3.5,0 7" fill="#9CA3AF"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="885" fill="#FFFFFF"/>
+
+  <!-- Title bar -->
+  <rect x="0" y="0" width="1000" height="52" fill="#0C2448"/>
+  <text x="500" y="22" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Kubernetes protection &#x2014; network connectivity</text>
+  <text x="500" y="42" font-size="12" fill="#B0C4DE" text-anchor="middle">Manifest-based onboarding</text>
+
+  <!-- ═════════════ LEFT COLUMN ═════════════ -->
+
+  <!-- RSC -->
+  <rect x="20" y="185" width="250" height="125" rx="6" fill="#FFFFFF" stroke="#E6EAE9" stroke-width="1.5"/>
+  <rect x="20" y="185" width="250" height="34" rx="6" fill="#0C2448"/>
+  <rect x="20" y="211" width="250" height="8" fill="#0C2448"/>
+  <text x="145" y="207" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">RSC</text>
+  <text x="145" y="245" font-size="12.5" font-weight="600" fill="#273637" text-anchor="middle">Rubrik Security Cloud</text>
+  <text x="145" y="265" font-size="11.5" fill="#6C7576" text-anchor="middle">SaaS control plane</text>
+  <text x="145" y="283" font-size="11.5" fill="#6C7576" text-anchor="middle">Orchestrates K8s protection</text>
+
+  <!-- RSC <-> CDM control plane -->
+  <line x1="145" y1="310" x2="145" y2="350" stroke="#273637" stroke-width="1.8"
+        marker-start="url(#ctrl_l)" marker-end="url(#ctrl_r)"/>
+  <text x="158" y="334" font-size="10" fill="#6C7576">Control plane</text>
+
+  <!-- CDM / CCES -->
+  <rect x="20" y="350" width="250" height="280" rx="6" fill="#FFFFFF" stroke="#E6EAE9" stroke-width="1.5"/>
+  <rect x="20" y="350" width="250" height="34" rx="6" fill="#0C2448"/>
+  <rect x="20" y="376" width="250" height="8" fill="#0C2448"/>
+  <text x="145" y="372" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">CDM / CCES cluster</text>
+  <text x="145" y="430" font-size="12.5" font-weight="600" fill="#273637" text-anchor="middle">Stores backup data</text>
+  <text x="145" y="447" font-size="11.5" fill="#6C7576" text-anchor="middle">Immutable backup storage</text>
+  <text x="145" y="500" font-size="12.5" font-weight="600" fill="#273637" text-anchor="middle">Exposes NFS shares</text>
+  <text x="145" y="517" font-size="11.5" fill="#6C7576" text-anchor="middle">for Live Mount</text>
+  <text x="145" y="570" font-size="12.5" font-weight="600" fill="#273637" text-anchor="middle">Reaches the K8s API</text>
+  <text x="145" y="587" font-size="11.5" fill="#6C7576" text-anchor="middle">through the kupr server proxy</text>
+
+  <!-- Legend -->
+  <rect x="20" y="655" width="250" height="170" rx="6" fill="#FFFFFF" stroke="#E6EAE9" stroke-width="1.5"/>
+  <text x="145" y="677" font-size="12" font-weight="600" fill="#273637" text-anchor="middle">Legend</text>
+  <line x1="40" y1="700" x2="80" y2="700" stroke="#273637" stroke-width="1.8" marker-end="url(#ctrl_r)"/>
+  <text x="92" y="704" font-size="11" fill="#6C7576">Control path</text>
+  <line x1="40" y1="725" x2="80" y2="725" stroke="#6B7280" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#data_r)"/>
+  <text x="92" y="729" font-size="11" fill="#6C7576">Data path</text>
+  <line x1="40" y1="750" x2="80" y2="750" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="2,4" marker-end="url(#img_r)"/>
+  <text x="92" y="754" font-size="11" fill="#6C7576">Container image pull</text>
+  <line x1="40" y1="775" x2="80" y2="775" stroke="#273637" stroke-width="1.8" marker-start="url(#ctrl_l)" marker-end="url(#ctrl_r)"/>
+  <text x="92" y="779" font-size="11" fill="#6C7576">Bidirectional</text>
+  <rect x="52" y="794" width="16" height="12" rx="2" fill="#E8F4FD" stroke="#1DA1DC" stroke-width="1.5"/>
+  <text x="92" y="804" font-size="11" fill="#6C7576">Manifest-only component</text>
+
+  <!-- ═════════════ DOCKERHUB (top right) ═════════════ -->
+  <rect x="780" y="70" width="180" height="80" rx="6" fill="#FFFFFF" stroke="#E6EAE9" stroke-width="1.5"/>
+  <rect x="780" y="70" width="180" height="30" rx="6" fill="#0C2448"/>
+  <rect x="780" y="92" width="180" height="8" fill="#0C2448"/>
+  <text x="870" y="90" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">DockerHub or private registry</text>
+  <text x="870" y="119" font-size="11" fill="#6C7576" text-anchor="middle">rba &#xB7; controller &#xB7; kupr-proxy</text>
+  <text x="870" y="136" font-size="11" fill="#6C7576" text-anchor="middle">container images</text>
+
+  <!-- Image pull: registry -> cluster -->
+  <line x1="920" y1="150" x2="920" y2="185" stroke="#9CA3AF" stroke-width="1.5"
+        stroke-dasharray="2,4" marker-end="url(#img_r)"/>
+
+  <!-- ═════════════ KUBERNETES CLUSTER ═════════════ -->
+  <rect x="410" y="185" width="570" height="680" rx="8" fill="#EEF2F7" stroke="#C8D3DC" stroke-width="1.5"/>
+  <rect x="410" y="185" width="570" height="40" rx="8" fill="#1B2A4A"/>
+  <rect x="410" y="217" width="570" height="8" fill="#1B2A4A"/>
+  <text x="695" y="211" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Kubernetes cluster</text>
+
+  <!-- rubrik-kupr namespace -->
+  <rect x="430" y="240" width="530" height="430" rx="6" fill="#FFFFFF" stroke="#E6EAE9" stroke-width="1"/>
+  <rect x="430" y="240" width="4" height="430" rx="2" fill="#1DA1DC"/>
+  <text x="450" y="259" font-size="11.5" font-weight="600" fill="#1DA1DC">rubrik-kupr namespace</text>
+  <text x="450" y="274" font-size="10.5" fill="#9CA3AF">Rubrik components, deployed by applying the generated manifest</text>
+
+  <!-- API Handler (manifest only): tall so it can reach both RSC and CDM with straight lines -->
+  <rect x="450" y="285" width="160" height="125" rx="4" fill="#E8F4FD" stroke="#1DA1DC" stroke-width="1.5"/>
+  <text x="530" y="335" font-size="11.5" font-weight="600" fill="#0C2448" text-anchor="middle">API handler</text>
+  <text x="530" y="352" font-size="10.5" fill="#6C7576" text-anchor="middle">Calls the RSC and</text>
+  <text x="530" y="366" font-size="10.5" fill="#6C7576" text-anchor="middle">CDM APIs</text>
+
+  <!-- Rubrik controller -->
+  <rect x="450" y="430" width="160" height="50" rx="4" fill="#EEF2F7" stroke="#C8D3DC" stroke-width="1"/>
+  <text x="530" y="451" font-size="11.5" font-weight="600" fill="#273637" text-anchor="middle">Rubrik controller</text>
+  <text x="530" y="468" font-size="10.5" fill="#6C7576" text-anchor="middle">Watches K8s objects</text>
+
+  <!-- NodePort / LoadBalancer -->
+  <rect x="450" y="510" width="160" height="60" rx="4" fill="#EEF2F7" stroke="#C8D3DC" stroke-width="1"/>
+  <text x="530" y="531" font-size="11.5" font-weight="600" fill="#273637" text-anchor="middle">NodePort /</text>
+  <text x="530" y="546" font-size="11.5" font-weight="600" fill="#273637" text-anchor="middle">LoadBalancer</text>
+  <text x="530" y="561" font-size="10.5" fill="#6C7576" text-anchor="middle">Data gateway service</text>
+
+  <!-- Kupr server proxy (manifest only) -->
+  <rect x="660" y="510" width="160" height="60" rx="4" fill="#E8F4FD" stroke="#1DA1DC" stroke-width="1.5"/>
+  <text x="740" y="532" font-size="11.5" font-weight="600" fill="#0C2448" text-anchor="middle">Kupr server proxy</text>
+  <text x="740" y="548" font-size="10.5" fill="#6C7576" text-anchor="middle">Relays CDM requests</text>
+  <text x="740" y="562" font-size="10.5" fill="#6C7576" text-anchor="middle">to the K8s API server</text>
+
+  <!-- Rubrik Backup Agent -->
+  <rect x="450" y="605" width="160" height="50" rx="4" fill="#EEF2F7" stroke="#C8D3DC" stroke-width="1"/>
+  <text x="530" y="626" font-size="11.5" font-weight="600" fill="#273637" text-anchor="middle">Rubrik Backup Agent</text>
+  <text x="530" y="642" font-size="10.5" fill="#6C7576" text-anchor="middle">Reads and moves PVC data</text>
+
+  <!-- Kubernetes API server -->
+  <rect x="430" y="690" width="530" height="50" rx="6" fill="#FFFFFF" stroke="#E6EAE9" stroke-width="1"/>
+  <rect x="430" y="690" width="4" height="50" rx="2" fill="#1DA1DC"/>
+  <text x="450" y="711" font-size="13" font-weight="600" fill="#273637">Kubernetes API server</text>
+  <text x="450" y="728" font-size="11.5" fill="#6C7576">Exposes cluster state and objects</text>
+
+  <!-- Application namespace -->
+  <rect x="430" y="760" width="530" height="85" rx="6" fill="#FFFFFF" stroke="#E6EAE9" stroke-width="1"/>
+  <rect x="430" y="760" width="4" height="85" rx="2" fill="#6B7280"/>
+  <text x="450" y="779" font-size="11.5" font-weight="600" fill="#6B7280">Application namespace</text>
+  <text x="450" y="794" font-size="10.5" fill="#9CA3AF">Customer workloads and storage</text>
+  <rect x="455" y="805" width="80" height="32" rx="4" fill="#EEF2F7" stroke="#C8D3DC" stroke-width="1"/>
+  <text x="495" y="826" font-size="12" font-weight="600" fill="#273637" text-anchor="middle">Pod</text>
+  <rect x="555" y="805" width="80" height="32" rx="4" fill="#EEF2F7" stroke="#C8D3DC" stroke-width="1"/>
+  <text x="595" y="826" font-size="12" font-weight="600" fill="#273637" text-anchor="middle">RS</text>
+  <rect x="655" y="805" width="80" height="32" rx="4" fill="#EEF2F7" stroke="#C8D3DC" stroke-width="1"/>
+  <text x="695" y="826" font-size="12" font-weight="600" fill="#273637" text-anchor="middle">PVC</text>
+  <rect x="760" y="808" width="80" height="26" fill="#EEF2F7"/>
+  <line x1="760" y1="808" x2="760" y2="834" stroke="#C8D3DC" stroke-width="1"/>
+  <line x1="840" y1="808" x2="840" y2="834" stroke="#C8D3DC" stroke-width="1"/>
+  <ellipse cx="800" cy="834" rx="40" ry="7" fill="#EEF2F7" stroke="#C8D3DC" stroke-width="1"/>
+  <ellipse cx="800" cy="808" rx="40" ry="7" fill="#EEF2F7" stroke="#C8D3DC" stroke-width="1"/>
+  <text x="800" y="829" font-size="12" font-weight="600" fill="#273637" text-anchor="middle">PV</text>
+
+  <!-- ═════════════ INTERNAL CONNECTIONS ═════════════ -->
+
+  <!-- Controller <-> API server: routed right, then down the empty right side -->
+  <polyline points="610,455 880,455 880,690" fill="none" stroke="#273637" stroke-width="1.5"
+            marker-start="url(#ctrl_l)" marker-end="url(#ctrl_r)"/>
+
+  <!-- NodePort/LB <-> Kupr server proxy -->
+  <line x1="610" y1="540" x2="660" y2="540" stroke="#273637" stroke-width="1.5"
+        marker-start="url(#ctrl_l)" marker-end="url(#ctrl_r)"/>
+
+  <!-- Kupr server proxy <-> API server -->
+  <line x1="740" y1="570" x2="740" y2="690" stroke="#273637" stroke-width="1.5"
+        marker-start="url(#ctrl_l)" marker-end="url(#ctrl_r)"/>
+
+  <!-- NodePort/LB <-> Backup Agent: control and data -->
+  <line x1="510" y1="570" x2="510" y2="605" stroke="#273637" stroke-width="1.5"
+        marker-start="url(#ctrl_l)" marker-end="url(#ctrl_r)"/>
+  <line x1="550" y1="570" x2="550" y2="605" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="4,3"
+        marker-start="url(#data_l)" marker-end="url(#data_r)"/>
+
+  <!-- ═════════════ EXTERNAL CONNECTIONS (straight, no crossings) ═════════════ -->
+
+  <!-- API Handler -> RSC -->
+  <line x1="450" y1="300" x2="270" y2="300" stroke="#273637" stroke-width="1.8" marker-end="url(#ctrl_r)"/>
+  <text x="340" y="293" font-size="10" fill="#6C7576" text-anchor="middle">RSC GQL API</text>
+
+  <!-- API Handler -> CDM -->
+  <line x1="450" y1="395" x2="270" y2="395" stroke="#273637" stroke-width="1.8" marker-end="url(#ctrl_r)"/>
+  <text x="340" y="388" font-size="10" fill="#6C7576" text-anchor="middle">CDM API</text>
+
+  <!-- Controller -> CDM -->
+  <line x1="450" y1="455" x2="270" y2="455" stroke="#273637" stroke-width="1.8" marker-end="url(#ctrl_r)"/>
+  <text x="340" y="448" font-size="10" fill="#6C7576" text-anchor="middle">CDM REST API</text>
+
+  <!-- CDM -> NodePort/LB: K8s API requests, relayed by the kupr server proxy -->
+  <line x1="270" y1="525" x2="450" y2="525" stroke="#273637" stroke-width="1.8" marker-end="url(#ctrl_r)"/>
+  <text x="340" y="518" font-size="10" fill="#6C7576" text-anchor="middle">K8s API (proxied)</text>
+
+  <!-- CDM <-> NodePort/LB: PVC data -->
+  <line x1="270" y1="555" x2="450" y2="555" stroke="#6B7280" stroke-width="1.8" stroke-dasharray="5,3"
+        marker-start="url(#data_l)" marker-end="url(#data_r)"/>
+  <text x="340" y="571" font-size="10" fill="#6C7576" text-anchor="middle">PVC data via Thrift</text>
+  <text x="340" y="587" font-size="10" fill="#6C7576" text-anchor="middle">LB: 9000&#x2013;9100</text>
+  <text x="340" y="600" font-size="10" fill="#6C7576" text-anchor="middle">NodePort: 30000&#x2013;32767</text>
+
+</svg>

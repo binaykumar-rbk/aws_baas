@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="400"
+     viewBox="0 0 840 400"
+     font-family="Segoe UI, Calibri, Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="840" height="400" fill="#F4F7FA" rx="12"/>
+  <rect width="840" height="400" fill="none" stroke="#09A8B8" stroke-width="5" rx="12"/>
+
+  <!-- Title bar -->
+  <rect x="0" y="0" width="840" height="72" fill="#0A2347" rx="12"/>
+  <rect x="0" y="60" width="840" height="12" fill="#0A2347"/>
+  <rect x="0" y="69" width="840" height="3" fill="#09A8B8"/>
+  <text x="420" y="36" font-size="16" font-weight="bold" fill="#FFFFFF"
+        text-anchor="middle" letter-spacing="0.3">Scenario 2: Different Account, Same Region (A1-R1 &#x2192; A2-R1)</text>
+  <text x="420" y="56" font-size="11" fill="#8AACCC" text-anchor="middle">Required action depends on the encryption type of the source snapshot</text>
+
+  <!-- Source snapshot box -->
+  <rect x="294" y="88" width="252" height="54" fill="#FFFFFF" stroke="#09A8B8" stroke-width="2" rx="6"/>
+  <rect x="294" y="88" width="252" height="26" fill="#0B3A72" rx="6"/>
+  <rect x="294" y="102" width="252" height="12" fill="#0B3A72"/>
+  <text x="420" y="104" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Source Snapshot in A1-R1</text>
+  <text x="420" y="129" font-size="9" fill="#4A6A8A" text-anchor="middle">What encryption type does it use?</text>
+
+  <!--
+    L-shaped arrows from source box (bottom y=142) to three path boxes (top y=196).
+    Horizontal bar at y=168. Arrowhead bases at y=188, tips at y=196.
+    Start points spread across source box bottom to avoid overlap.
+    Left:   (355,142)→down→(355,168)→left→(155,168)→down→(155,188)  ▼ tip (155,196)
+    Center: (420,142)→straight down→(420,188)                        ▼ tip (420,196)
+    Right:  (485,142)→down→(485,168)→right→(685,168)→down→(685,188) ▼ tip (685,196)
+    Labels removed — box titles are sufficient.
+  -->
+
+  <!-- Left L-shaped arrow -->
+  <polyline points="355,142 355,168 155,168 155,188"
+            fill="none" stroke="#09A8B8" stroke-width="2"/>
+  <polygon points="147,188 163,188 155,196" fill="#09A8B8"/>
+
+  <!-- Center straight arrow -->
+  <line x1="420" y1="142" x2="420" y2="188" stroke="#09A8B8" stroke-width="2"/>
+  <polygon points="412,188 428,188 420,196" fill="#09A8B8"/>
+
+  <!-- Right L-shaped arrow -->
+  <polyline points="485,142 485,168 685,168 685,188"
+            fill="none" stroke="#09A8B8" stroke-width="2"/>
+  <polygon points="677,188 693,188 685,196" fill="#09A8B8"/>
+
+  <!-- Path 1: Unencrypted -->
+  <rect x="24" y="196" width="262" height="80" fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1" rx="6"/>
+  <rect x="24" y="196" width="262" height="26" fill="#075F68" rx="6"/>
+  <rect x="24" y="210" width="262" height="12" fill="#075F68"/>
+  <text x="155" y="212" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Unencrypted</text>
+  <text x="155" y="236" font-size="9" font-weight="bold" fill="#075F68" text-anchor="middle">No action required</text>
+  <text x="155" y="252" font-size="9" fill="#4A6A8A" text-anchor="middle">RSC shares the snapshot</text>
+  <text x="155" y="266" font-size="9" fill="#4A6A8A" text-anchor="middle">directly to Account A2</text>
+
+  <!-- Path 2: CMK -->
+  <rect x="314" y="196" width="212" height="80" fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1" rx="6"/>
+  <rect x="314" y="196" width="212" height="26" fill="#0B3A72" rx="6"/>
+  <rect x="314" y="210" width="212" height="12" fill="#0B3A72"/>
+  <text x="420" y="212" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Customer-Managed Key</text>
+  <text x="420" y="234" font-size="9" fill="#1A2A3A" text-anchor="middle">Share CMK key policy</text>
+  <text x="420" y="248" font-size="9" fill="#4A6A8A" text-anchor="middle">from Account A1 with A2</text>
+  <text x="420" y="262" font-size="9" fill="#4A6A8A" text-anchor="middle">RSC then shares the snapshot</text>
+
+  <!-- Path 3: PMK -->
+  <rect x="554" y="196" width="262" height="80" fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1" rx="6"/>
+  <rect x="554" y="196" width="262" height="26" fill="#0C3460" rx="6"/>
+  <rect x="554" y="210" width="262" height="12" fill="#0C3460"/>
+  <text x="685" y="212" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">PMK (AWS managed key)</text>
+  <text x="685" y="234" font-size="9" fill="#1A2A3A" text-anchor="middle">Create Gateway key (rk_cnp_encryption_key)</text>
+  <text x="685" y="248" font-size="9" fill="#4A6A8A" text-anchor="middle">in A1-R1 and share it with A2</text>
+  <text x="685" y="262" font-size="9" fill="#4A6A8A" text-anchor="middle">RSC copies + re-encrypts, then shares</text>
+
+  <!--
+    Straight arrows from path boxes (bottom y=276) to result boxes (top y=306).
+    Arrowhead bases at y=298, tips at y=306 — entirely above result box tops on light background.
+  -->
+  <line x1="155" y1="276" x2="155" y2="298" stroke="#09A8B8" stroke-width="2"/>
+  <polygon points="147,298 163,298 155,306" fill="#09A8B8"/>
+  <line x1="420" y1="276" x2="420" y2="298" stroke="#09A8B8" stroke-width="2"/>
+  <polygon points="412,298 428,298 420,306" fill="#09A8B8"/>
+  <line x1="685" y1="276" x2="685" y2="298" stroke="#09A8B8" stroke-width="2"/>
+  <polygon points="677,298 693,298 685,306" fill="#09A8B8"/>
+
+  <!-- Result boxes -->
+  <rect x="24" y="306" width="262" height="30" fill="#E3F4F5" stroke="#09A8B8" stroke-width="1" rx="4"/>
+  <text x="155" y="325" font-size="9" font-weight="bold" fill="#075F68" text-anchor="middle">Snapshot available in A2-R1</text>
+  <rect x="314" y="306" width="212" height="30" fill="#EEF4FA" stroke="#B0C8E0" stroke-width="1" rx="4"/>
+  <text x="420" y="325" font-size="9" font-weight="bold" fill="#0B3A72" text-anchor="middle">Snapshot available in A2-R1</text>
+  <rect x="554" y="306" width="262" height="30" fill="#EEF4FA" stroke="#B0C8E0" stroke-width="1" rx="4"/>
+  <text x="685" y="325" font-size="9" font-weight="bold" fill="#0C3460" text-anchor="middle">Snapshot available in A2-R1</text>
+
+  <!-- Footer — high-contrast text -->
+  <rect x="0" y="378" width="840" height="22" fill="#0A2347" rx="0"/>
+  <rect x="0" y="388" width="840" height="12" fill="#0A2347" rx="12"/>
+  <text x="420" y="393" font-size="10" fill="#C8DCF0" text-anchor="middle">For key sharing steps, see Sharing KMS keys for cross-account operations</text>
+</svg>

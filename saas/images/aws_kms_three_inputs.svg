@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="280"
+     viewBox="0 0 840 280"
+     font-family="Segoe UI, Calibri, Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="840" height="280" fill="#F4F7FA" rx="12"/>
+  <rect width="840" height="280" fill="none" stroke="#09A8B8" stroke-width="5" rx="12"/>
+
+  <!-- Title bar -->
+  <rect x="0" y="0" width="840" height="60" fill="#0A2347" rx="12"/>
+  <rect x="0" y="48" width="840" height="12" fill="#0A2347"/>
+  <rect x="0" y="57" width="840" height="3" fill="#09A8B8"/>
+  <text x="420" y="33" font-size="16" font-weight="bold" fill="#FFFFFF"
+        text-anchor="middle" letter-spacing="0.3">Determining Your KMS Requirements</text>
+  <text x="420" y="50" font-size="10" fill="#8AACCC" text-anchor="middle">Three inputs &#x2014; all available at SLA Domain assignment time</text>
+
+  <!-- Input box 1: Source location -->
+  <rect x="24" y="78" width="210" height="70" fill="#FFFFFF" stroke="#09A8B8" stroke-width="1.5" rx="6"/>
+  <rect x="24" y="78" width="210" height="28" fill="#075F68" rx="6"/>
+  <rect x="24" y="94" width="210" height="12" fill="#075F68"/>
+  <text x="129" y="95" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Source Location</text>
+  <text x="129" y="118" font-size="9" fill="#1A2A3A" text-anchor="middle">AWS account and region</text>
+  <text x="129" y="132" font-size="9" fill="#4A6A8A" text-anchor="middle">where the snapshot currently lives</text>
+
+  <!-- Input box 2: Encryption type -->
+  <rect x="314" y="78" width="210" height="70" fill="#FFFFFF" stroke="#09A8B8" stroke-width="1.5" rx="6"/>
+  <rect x="314" y="78" width="210" height="28" fill="#075F68" rx="6"/>
+  <rect x="314" y="94" width="210" height="12" fill="#075F68"/>
+  <text x="419" y="95" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Snapshot Encryption</text>
+  <text x="419" y="118" font-size="9" fill="#1A2A3A" text-anchor="middle">Unencrypted / CMK / PMK</text>
+  <text x="419" y="132" font-size="9" fill="#4A6A8A" text-anchor="middle">inspect in AWS console &#x2192; Snapshots</text>
+
+  <!-- Input box 3: Target location -->
+  <rect x="604" y="78" width="210" height="70" fill="#FFFFFF" stroke="#09A8B8" stroke-width="1.5" rx="6"/>
+  <rect x="604" y="78" width="210" height="28" fill="#075F68" rx="6"/>
+  <rect x="604" y="94" width="210" height="12" fill="#075F68"/>
+  <text x="709" y="95" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Target Location</text>
+  <text x="709" y="118" font-size="9" fill="#1A2A3A" text-anchor="middle">AWS account and region</text>
+  <text x="709" y="132" font-size="9" fill="#4A6A8A" text-anchor="middle">replication, Exocompute, or export</text>
+
+  <!--
+    L-shaped arrows — lines end at y=172 (arrowhead base).
+    Arrowheads: base at y=172, tip at y=184 (output box top).
+    Entire arrowhead sits on the light (#F4F7FA) background — clearly visible.
+    Width 16px (±8 from centre) for legibility.
+
+    Left:   129,148 → down → 129,165 → right → 355,165 → down → 355,172  ▼ tip (355,184)
+    Center: 419,148 → straight down → 419,172  ▼ tip (419,184)
+    Right:  709,148 → down → 709,165 → left → 483,165 → down → 483,172  ▼ tip (483,184)
+  -->
+
+  <!-- Left L-shaped arrow -->
+  <polyline points="129,148 129,165 355,165 355,172"
+            fill="none" stroke="#09A8B8" stroke-width="2"/>
+  <polygon points="347,172 363,172 355,184" fill="#09A8B8"/>
+
+  <!-- Center straight arrow -->
+  <line x1="419" y1="148" x2="419" y2="172" stroke="#09A8B8" stroke-width="2"/>
+  <polygon points="411,172 427,172 419,184" fill="#09A8B8"/>
+
+  <!-- Right L-shaped arrow -->
+  <polyline points="709,148 709,165 483,165 483,172"
+            fill="none" stroke="#09A8B8" stroke-width="2"/>
+  <polygon points="475,172 491,172 483,184" fill="#09A8B8"/>
+
+  <!-- Output box — top at y=184, arrowhead tips land exactly here -->
+  <rect x="300" y="184" width="238" height="56" fill="#FFFFFF" stroke="#09A8B8" stroke-width="2" rx="6"/>
+  <rect x="300" y="184" width="238" height="26" fill="#0C3460" rx="6"/>
+  <rect x="300" y="198" width="238" height="12" fill="#0C3460"/>
+  <text x="419" y="201" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Required KMS Action</text>
+  <text x="419" y="222" font-size="9" fill="#1A2A3A" text-anchor="middle">Use the routing table below</text>
+  <text x="419" y="234" font-size="9" fill="#4A6A8A" text-anchor="middle">to find guidance for your operation</text>
+
+  <!-- Footer -->
+  <rect x="0" y="258" width="840" height="22" fill="#0A2347" rx="0"/>
+  <rect x="0" y="268" width="840" height="12" fill="#0A2347" rx="12"/>
+  <text x="420" y="273" font-size="10" fill="#C8DCF0" text-anchor="middle">All three inputs are available at SLA Domain assignment time &#x2014; no separate discovery step required</text>
+</svg>

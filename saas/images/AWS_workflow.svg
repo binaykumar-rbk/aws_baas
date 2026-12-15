@@ -24,15 +24,15 @@
           stroke="#B0C8E0" stroke-width="2" stroke-dasharray="6,4"/>
 
     <!-- ============================================================ -->
-    <!-- Phase 1: Plan your AWS protection (y=88, height=78) -->
+    <!-- Phase 1: Choose a deployment model and plan your AWS protection (y=88, height=78) -->
     <!-- ============================================================ -->
     <rect x="88" y="88" width="728" height="78" rx="8"
           fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1"/>
     <rect x="88" y="88" width="728" height="36" fill="#075F68" rx="8"/>
     <rect x="88" y="112" width="728" height="12" fill="#075F68"/>
     <text x="452" y="112" font-size="13" font-weight="bold" fill="#FFFFFF"
-          text-anchor="middle">Plan your AWS protection</text>
-    <text x="452" y="146" font-size="10" fill="#4A6A8A" text-anchor="middle">Choose a deployment model, understand cloud discovery, and confirm licenses and user access.</text>
+          text-anchor="middle">Choose a deployment model and plan your AWS protection</text>
+    <text x="452" y="146" font-size="10" fill="#4A6A8A" text-anchor="middle">Choose the deployment model for each account, then understand cloud discovery and confirm licenses and user access.</text>
     <circle cx="60" cy="106" r="22" fill="#F4F7FA" stroke="#09A8B8" stroke-width="2.5"/>
     <text x="60" y="112" font-size="16" font-weight="bold" fill="#09A8B8"
           text-anchor="middle">1</text>

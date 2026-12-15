@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360"
+     viewBox="0 0 960 360"
+     font-family="Segoe UI, Calibri, Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="960" height="360" fill="#F4F7FA" rx="12"/>
+  <rect width="960" height="360" fill="none" stroke="#09A8B8" stroke-width="5" rx="12"/>
+
+  <!-- Title bar -->
+  <rect x="0" y="0" width="960" height="72" fill="#0A2347" rx="12"/>
+  <rect x="0" y="60" width="960" height="12" fill="#0A2347"/>
+  <rect x="0" y="69" width="960" height="3" fill="#09A8B8"/>
+  <text x="480" y="36" font-size="16" font-weight="bold" fill="#FFFFFF"
+        text-anchor="middle" letter-spacing="0.3">Scenario 3: Different Account, Different Region (A1-R1 &#x2192; A2-R2)</text>
+  <text x="480" y="56" font-size="11" fill="#8AACCC" text-anchor="middle">AWS cannot change account and region in a single copy &#x2014; RSC uses an intermediate snapshot in A1-R2</text>
+
+  <!--
+    Box headers extended to 40px to include a role-indicator subtitle.
+    Subtitle fill="#C8DCF0" is clearly readable on all dark header backgrounds.
+    Arrows at y=142 — just below headers, in the white body area of all three boxes.
+    Arrow labels placed ABOVE arrows (y=132) — no overlap with line.
+  -->
+
+  <!-- Step 1: Source A1-R1 (y=96, height=92) — no customer action -->
+  <rect x="24" y="96" width="228" height="92" fill="#FFFFFF" stroke="#09A8B8" stroke-width="2" rx="6"/>
+  <rect x="24" y="96" width="228" height="40" fill="#0C3460" rx="6"/>
+  <rect x="24" y="124" width="228" height="12" fill="#0C3460"/>
+  <text x="138" y="113" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">A1-R1 (Source)</text>
+  <text x="138" y="129" font-size="9" fill="#C8DCF0" text-anchor="middle" font-style="italic">No action needed — your starting point</text>
+  <text x="138" y="155" font-size="9" fill="#1A2A3A" text-anchor="middle">Original snapshot</text>
+  <text x="138" y="169" font-size="9" fill="#4A6A8A" text-anchor="middle">Any encryption type</text>
+  <text x="138" y="183" font-size="9" fill="#4A6A8A" text-anchor="middle">(unencrypted / CMK / PMK)</text>
+  <text x="138" y="202" font-size="9" font-weight="bold" fill="#0C3460" text-anchor="middle">Step 1</text>
+
+  <!--
+    Arrow 1: COPY + re-encrypt (right-pointing, no protrusion into Step 2)
+    Line ends at x=344 (arrowhead base). Tip at x=356 (Step 2 left edge).
+    Label above arrow at y=132.
+  -->
+  <line x1="252" y1="142" x2="344" y2="142" stroke="#09A8B8" stroke-width="2"/>
+  <polygon points="344,136 344,148 356,142" fill="#09A8B8"/>
+  <text x="304" y="132" font-size="9" font-weight="bold" fill="#1A2A3A" text-anchor="middle">COPY + re-encrypt</text>
+
+  <!-- Step 2: Intermediate A1-R2 (y=88, height=136) — RSC creates, customer must configure beforehand -->
+  <rect x="356" y="88" width="248" height="136" fill="#FFFFFF" stroke="#09A8B8" stroke-width="2" rx="6"/>
+  <rect x="356" y="88" width="248" height="40" fill="#075F68" rx="6"/>
+  <rect x="356" y="116" width="248" height="12" fill="#075F68"/>
+  <text x="480" y="105" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">A1-R2 (Intermediate)</text>
+  <text x="480" y="121" font-size="9" fill="#C8DCF0" text-anchor="middle" font-style="italic">RSC creates this automatically</text>
+  <text x="480" y="149" font-size="9" fill="#1A2A3A" text-anchor="middle">New snapshot &#x2014; temporary</text>
+  <text x="480" y="163" font-size="9" fill="#4A6A8A" text-anchor="middle">Encrypted with Gateway key</text>
+  <text x="480" y="177" font-size="9" fill="#4A6A8A" text-anchor="middle">rk_cnp_encryption_key</text>
+  <!-- YOUR ACTION callout — standard 6-char hex, renders correctly in all SVG 1.1 engines -->
+  <rect x="372" y="185" width="216" height="32" fill="#FFF3CD" stroke="#FFB721" stroke-width="1.5" rx="3"/>
+  <text x="480" y="198" font-size="8" font-weight="bold" fill="#6B4200" text-anchor="middle">YOUR ACTION REQUIRED:</text>
+  <text x="480" y="211" font-size="8" fill="#6B4200" text-anchor="middle">Create Gateway key in A1-R2 and share with A2</text>
+  <text x="480" y="236" font-size="9" font-weight="bold" fill="#075F68" text-anchor="middle">Step 2</text>
+
+  <!--
+    Arrow 2: SHARE (right-pointing, no protrusion into Step 3)
+    Line ends at x=688 (arrowhead base). Tip at x=700 (Step 3 left edge).
+    Label above arrow at y=132.
+  -->
+  <line x1="604" y1="142" x2="688" y2="142" stroke="#09A8B8" stroke-width="2"/>
+  <polygon points="688,136 688,148 700,142" fill="#09A8B8"/>
+  <text x="652" y="132" font-size="9" font-weight="bold" fill="#1A2A3A" text-anchor="middle">SHARE</text>
+
+  <!-- Step 3: Target A2-R2 (y=96, height=92) — RSC completes automatically -->
+  <rect x="700" y="96" width="228" height="92" fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1.5" rx="6"/>
+  <rect x="700" y="96" width="228" height="40" fill="#0B3A72" rx="6"/>
+  <rect x="700" y="124" width="228" height="12" fill="#0B3A72"/>
+  <text x="814" y="113" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">A2-R2 (Replication target)</text>
+  <text x="814" y="129" font-size="9" fill="#C8DCF0" text-anchor="middle" font-style="italic">RSC completes this automatically</text>
+  <text x="814" y="155" font-size="9" fill="#1A2A3A" text-anchor="middle">Replicated snapshot available</text>
+  <text x="814" y="169" font-size="9" fill="#4A6A8A" text-anchor="middle">Encrypted with Gateway key</text>
+  <text x="814" y="183" font-size="9" fill="#4A6A8A" text-anchor="middle">from A1-R2</text>
+  <text x="814" y="202" font-size="9" font-weight="bold" fill="#0B3A72" text-anchor="middle">Step 3</text>
+
+  <!-- What you must do before this scenario runs -->
+  <rect x="24" y="246" width="912" height="84" fill="#FFFFFF" stroke="#FFB721" stroke-width="1.5" rx="6"/>
+  <rect x="24" y="246" width="912" height="24" fill="#FFF8E8" rx="6"/>
+  <rect x="24" y="258" width="912" height="12" fill="#FFF8E8"/>
+  <text x="480" y="262" font-size="10" font-weight="bold" fill="#8A6010" text-anchor="middle">&#x26A0;  What you must do before this scenario runs &#x2014; applies to ALL three encryption types</text>
+  <text x="480" y="280" font-size="9" fill="#1A2A3A" text-anchor="middle">Create a customer-managed KMS key in Account A1, Region R2 (A1-R2)</text>
+  <text x="480" y="294" font-size="9" fill="#4A6A8A" text-anchor="middle">Assign the alias rk_cnp_encryption_key</text>
+  <text x="480" y="308" font-size="9" fill="#4A6A8A" text-anchor="middle">Update the key policy to grant Account A2 access</text>
+  <text x="480" y="322" font-size="9" fill="#4A6A8A" text-anchor="middle">Optionally register in RSC via Manage Gateway KMS Keys</text>
+
+  <!-- Footer — high-contrast text -->
+  <rect x="0" y="338" width="960" height="22" fill="#0A2347" rx="0"/>
+  <rect x="0" y="348" width="960" height="12" fill="#0A2347" rx="12"/>
+  <text x="480" y="353" font-size="10" fill="#C8DCF0" text-anchor="middle">Alternatively, configure a centralized Gateway key in RSC to avoid creating the alias in every account and region</text>
+</svg>

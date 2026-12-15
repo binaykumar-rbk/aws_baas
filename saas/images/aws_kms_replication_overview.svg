@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="390"
+     viewBox="0 0 840 390"
+     font-family="Segoe UI, Calibri, Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="840" height="390" fill="#F4F7FA" rx="12"/>
+  <rect width="840" height="390" fill="none" stroke="#09A8B8" stroke-width="5" rx="12"/>
+
+  <!-- Title bar -->
+  <rect x="0" y="0" width="840" height="72" fill="#0A2347" rx="12"/>
+  <rect x="0" y="60" width="840" height="12" fill="#0A2347"/>
+  <rect x="0" y="69" width="840" height="3" fill="#09A8B8"/>
+  <text x="420" y="38" font-size="18" font-weight="bold" fill="#FFFFFF"
+        text-anchor="middle" letter-spacing="0.3">Replication KMS Scenarios</text>
+  <text x="420" y="58" font-size="11" fill="#8AACCC" text-anchor="middle">Source is always A1-R1 (EC2 instance account and region)</text>
+
+  <!-- Source hub box -->
+  <rect x="294" y="92" width="252" height="66" fill="#FFFFFF" stroke="#09A8B8" stroke-width="2" rx="6"/>
+  <rect x="294" y="92" width="252" height="28" fill="#0C3460" rx="6"/>
+  <rect x="294" y="108" width="252" height="12" fill="#0C3460"/>
+  <text x="420" y="109" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">A1-R1 (Source)</text>
+  <text x="420" y="130" font-size="10" fill="#1A2A3A" text-anchor="middle">EC2 instance and primary snapshot</text>
+  <text x="420" y="146" font-size="9" fill="#4A6A8A" text-anchor="middle">Starting point for all three replication scenarios</text>
+
+  <!--
+    L-shaped arrows — same approach as aws_kms_three_inputs.svg.
+    Horizontal bar at y=192. Arrowhead bases at y=214, tips at y=222 (scenario box tops).
+    Arrowheads sit entirely on the light background — clearly visible.
+  -->
+  <!-- Left L-shaped arrow -->
+  <polyline points="355,158 355,192 155,192 155,214"
+            fill="none" stroke="#09A8B8" stroke-width="2"/>
+  <polygon points="147,214 163,214 155,222" fill="#09A8B8"/>
+
+  <!-- Center straight arrow -->
+  <line x1="420" y1="158" x2="420" y2="214" stroke="#09A8B8" stroke-width="2"/>
+  <polygon points="412,214 428,214 420,222" fill="#09A8B8"/>
+
+  <!-- Right L-shaped arrow -->
+  <polyline points="485,158 485,192 685,192 685,214"
+            fill="none" stroke="#09A8B8" stroke-width="2"/>
+  <polygon points="677,214 693,214 685,222" fill="#09A8B8"/>
+
+  <!--
+    Scenario boxes — header height extended to 40px so subtitle text
+    sits inside the dark background and is clearly legible.
+    Card: y=222, height=130 (y=222 to y=352).
+    Header: y=222, height=40 (y=222 to y=262). Square-off: y=250, height=12.
+    Title at y=240 (inside header). Subtitle at y=256 (inside header — 6px above header bottom).
+    Content starts at y=262. Footer text at y=322 and y=338.
+  -->
+
+  <!-- Scenario 1 -->
+  <rect x="24" y="222" width="262" height="140" fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1" rx="6"/>
+  <rect x="24" y="222" width="262" height="40" fill="#075F68" rx="6"/>
+  <rect x="24" y="250" width="262" height="12" fill="#075F68"/>
+  <text x="155" y="241" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Scenario 1</text>
+  <text x="155" y="256" font-size="9" fill="#C8DCF0" text-anchor="middle">Same account, different region</text>
+  <text x="155" y="278" font-size="10" font-weight="bold" fill="#1A2A3A" text-anchor="middle">A1-R1 &#x2192; A1-R2</text>
+  <rect x="44" y="286" width="222" height="22" fill="#E3F4F5" stroke="#09A8B8" stroke-width="1" rx="3"/>
+  <text x="155" y="301" font-size="9" font-weight="bold" fill="#075F68" text-anchor="middle">No KMS action required</text>
+  <text x="155" y="320" font-size="9" fill="#4A6A8A" text-anchor="middle">Account unchanged &#x2014; same account</text>
+  <text x="155" y="336" font-size="9" fill="#4A6A8A" text-anchor="middle">can access own keys across regions</text>
+
+  <!-- Scenario 2 -->
+  <rect x="314" y="222" width="212" height="140" fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1" rx="6"/>
+  <rect x="314" y="222" width="212" height="40" fill="#0B3A72" rx="6"/>
+  <rect x="314" y="250" width="212" height="12" fill="#0B3A72"/>
+  <text x="420" y="241" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Scenario 2</text>
+  <text x="420" y="256" font-size="9" fill="#C8DCF0" text-anchor="middle">Different account, same region</text>
+  <text x="420" y="278" font-size="10" font-weight="bold" fill="#1A2A3A" text-anchor="middle">A1-R1 &#x2192; A2-R1</text>
+  <rect x="330" y="286" width="180" height="22" fill="#EEF4FA" stroke="#B0C8E0" stroke-width="1" rx="3"/>
+  <text x="420" y="301" font-size="9" font-weight="bold" fill="#0B3A72" text-anchor="middle">Key action depends on encryption</text>
+  <text x="420" y="320" font-size="9" fill="#4A6A8A" text-anchor="middle">Unencrypted: no action</text>
+  <text x="420" y="334" font-size="9" fill="#4A6A8A" text-anchor="middle">CMK: share key with A2</text>
+  <text x="420" y="348" font-size="9" fill="#4A6A8A" text-anchor="middle">PMK: create Gateway key + share</text>
+
+  <!-- Scenario 3 -->
+  <rect x="554" y="222" width="262" height="140" fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1" rx="6"/>
+  <rect x="554" y="222" width="262" height="40" fill="#0C3460" rx="6"/>
+  <rect x="554" y="250" width="262" height="12" fill="#0C3460"/>
+  <text x="685" y="241" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Scenario 3</text>
+  <text x="685" y="256" font-size="9" fill="#C8DCF0" text-anchor="middle">Different account, different region</text>
+  <text x="685" y="278" font-size="10" font-weight="bold" fill="#1A2A3A" text-anchor="middle">A1-R1 &#x2192; A2-R2</text>
+  <rect x="570" y="286" width="230" height="22" fill="#EEF4FA" stroke="#B0C8E0" stroke-width="1" rx="3"/>
+  <text x="685" y="301" font-size="9" font-weight="bold" fill="#0C3460" text-anchor="middle">Gateway key always required</text>
+  <text x="685" y="320" font-size="9" fill="#4A6A8A" text-anchor="middle">Create Gateway key in A1-R2</text>
+  <text x="685" y="336" font-size="9" fill="#4A6A8A" text-anchor="middle">and share it with A2 (all encryption types)</text>
+
+  <!-- Footer -->
+  <rect x="0" y="368" width="840" height="22" fill="#0A2347" rx="0"/>
+  <rect x="0" y="378" width="840" height="12" fill="#0A2347" rx="12"/>
+  <text x="420" y="383" font-size="10" fill="#C8DCF0" text-anchor="middle">See the scenario sections below for step-by-step details on each topology</text>
+</svg>

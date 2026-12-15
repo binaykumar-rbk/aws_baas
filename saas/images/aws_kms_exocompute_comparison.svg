@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="380"
+     viewBox="0 0 840 380"
+     font-family="Segoe UI, Calibri, Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="840" height="380" fill="#F4F7FA" rx="12"/>
+  <rect width="840" height="380" fill="none" stroke="#09A8B8" stroke-width="5" rx="12"/>
+
+  <!-- Title bar -->
+  <rect x="0" y="0" width="840" height="72" fill="#0A2347" rx="12"/>
+  <rect x="0" y="60" width="840" height="12" fill="#0A2347"/>
+  <rect x="0" y="69" width="840" height="3" fill="#09A8B8"/>
+  <text x="420" y="38" font-size="18" font-weight="bold" fill="#FFFFFF"
+        text-anchor="middle" letter-spacing="0.3">KMS Requirements: Local vs Centralized Exocompute</text>
+  <text x="420" y="58" font-size="11" fill="#8AACCC" text-anchor="middle">The Exocompute configuration determines whether KMS key sharing is needed for archiving and indexing</text>
+
+  <!-- LEFT PANEL — LOCAL EXOCOMPUTE -->
+  <rect x="24" y="88" width="380" height="258" fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1" rx="8"/>
+  <rect x="24" y="88" width="380" height="46" fill="#075F68" rx="8"/>
+  <rect x="24" y="122" width="380" height="12" fill="#075F68"/>
+  <text x="214" y="110" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Local Exocompute</text>
+  <text x="214" y="126" font-size="10" fill="#8AACCC" text-anchor="middle">Same account and region as the EC2 workload</text>
+
+  <!-- Single account boundary -->
+  <rect x="44" y="148" width="340" height="148" fill="#EEF4FA" stroke="#09A8B8" stroke-width="1.5" rx="6" stroke-dasharray="6,3"/>
+  <text x="214" y="165" font-size="9" fill="#075F68" text-anchor="middle" font-weight="bold">Account A1, Region R1</text>
+
+  <!-- EC2 box -->
+  <rect x="60" y="172" width="130" height="42" fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1" rx="4"/>
+  <text x="125" y="188" font-size="9" font-weight="bold" fill="#1A2A3A" text-anchor="middle">EC2 Instance</text>
+  <text x="125" y="202" font-size="8" fill="#4A6A8A" text-anchor="middle">Snapshot taken here</text>
+
+  <!-- Arrow inside boundary (same account, no cross-account) -->
+  <line x1="190" y1="193" x2="214" y2="193" stroke="#B0C8E0" stroke-width="1.5"/>
+  <polygon points="210,187 218,193 210,199" fill="#09A8B8"/>
+
+  <!-- Exocompute box inside (same account) -->
+  <rect x="222" y="172" width="142" height="42" fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1" rx="4"/>
+  <text x="293" y="188" font-size="9" font-weight="bold" fill="#1A2A3A" text-anchor="middle">Exocompute</text>
+  <text x="293" y="202" font-size="8" fill="#4A6A8A" text-anchor="middle">Processes snapshot</text>
+
+  <!-- No boundary annotation -->
+  <rect x="60" y="224" width="304" height="26" fill="#E3F4F5" stroke="#09A8B8" stroke-width="1" rx="3"/>
+  <text x="214" y="241" font-size="9" font-weight="bold" fill="#075F68" text-anchor="middle">No account boundary crossed</text>
+
+  <!-- Result: No KMS action -->
+  <rect x="44" y="308" width="340" height="30" fill="#E3F4F5" stroke="#09A8B8" stroke-width="1.5" rx="4"/>
+  <text x="214" y="327" font-size="10" font-weight="bold" fill="#075F68" text-anchor="middle">No KMS action required (any encryption)</text>
+
+  <!-- CENTER DIVIDER -->
+  <line x1="420" y1="100" x2="420" y2="345" stroke="#C8D8E8" stroke-width="1" stroke-dasharray="4,3"/>
+
+  <!-- RIGHT PANEL — CENTRAL EXOCOMPUTE -->
+  <rect x="436" y="88" width="380" height="258" fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1" rx="8"/>
+  <rect x="436" y="88" width="380" height="46" fill="#0C3460" rx="8"/>
+  <rect x="436" y="122" width="380" height="12" fill="#0C3460"/>
+  <text x="626" y="110" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Centralized Exocompute</text>
+  <text x="626" y="126" font-size="10" fill="#8AACCC" text-anchor="middle">Exocompute in a dedicated host account</text>
+
+  <!-- Application account A1 box -->
+  <rect x="452" y="148" width="152" height="110" fill="#EEF4FA" stroke="#09A8B8" stroke-width="1.5" rx="6" stroke-dasharray="6,3"/>
+  <text x="528" y="163" font-size="8" fill="#0C3460" text-anchor="middle" font-weight="bold">Account A1, R1</text>
+  <rect x="462" y="170" width="132" height="36" fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1" rx="4"/>
+  <text x="528" y="184" font-size="8" font-weight="bold" fill="#1A2A3A" text-anchor="middle">EC2 Instance</text>
+  <text x="528" y="196" font-size="8" fill="#4A6A8A" text-anchor="middle">Snapshot taken here</text>
+  <!-- KMS key tag inside A1 — 8px padding each side -->
+  <rect x="462" y="214" width="132" height="26" fill="#FFF3CD" stroke="#FFB721" stroke-width="1" rx="3"/>
+  <text x="528" y="231" font-size="8" font-weight="bold" fill="#6B4200" text-anchor="middle">KMS key must be shared</text>
+
+  <!--
+    Cross-account arrow: line ends at x=636 (arrowhead base).
+    Tip at x=644 (exactly A2 box left edge — no protrusion).
+    Single label "SHARE" above the arrow; "cross-account" removed to avoid overlap with A2 box.
+  -->
+  <line x1="604" y1="204" x2="636" y2="204" stroke="#09A8B8" stroke-width="2"/>
+  <polygon points="636,198 636,210 644,204" fill="#09A8B8"/>
+  <text x="624" y="194" font-size="9" font-weight="bold" fill="#1A2A3A" text-anchor="middle">SHARE</text>
+
+  <!-- Exocompute host account A2 box -->
+  <rect x="644" y="148" width="152" height="110" fill="#EEF4FA" stroke="#C8D8E8" stroke-width="1.5" rx="6" stroke-dasharray="6,3"/>
+  <text x="720" y="163" font-size="8" fill="#0C3460" text-anchor="middle" font-weight="bold">Account A2, R1</text>
+  <rect x="654" y="170" width="132" height="36" fill="#FFFFFF" stroke="#C8D8E8" stroke-width="1" rx="4"/>
+  <text x="720" y="184" font-size="8" font-weight="bold" fill="#1A2A3A" text-anchor="middle">Exocompute Host</text>
+  <text x="720" y="196" font-size="8" fill="#4A6A8A" text-anchor="middle">Processes snapshot</text>
+  <!-- Needs access tag — 8px padding each side -->
+  <rect x="654" y="214" width="132" height="26" fill="#FFF3CD" stroke="#FFB721" stroke-width="1" rx="3"/>
+  <text x="720" y="231" font-size="8" font-weight="bold" fill="#6B4200" text-anchor="middle">Needs access to key</text>
+
+  <!--
+    YOUR ACTION callout — yellow treatment, matching other action items in this guide.
+    14px padding on all sides. No em dash.
+  -->
+  <rect x="452" y="276" width="344" height="70" fill="#FFF3CD" stroke="#FFB721" stroke-width="1.5" rx="4"/>
+  <text x="624" y="293" font-size="9" font-weight="bold" fill="#6B4200" text-anchor="middle">YOUR ACTION: Share or configure the KMS key before mapping this account</text>
+  <text x="624" y="309" font-size="8" fill="#6B4200" text-anchor="middle">Unencrypted: no action required</text>
+  <text x="624" y="323" font-size="8" fill="#6B4200" text-anchor="middle">CMK: share CMK with A2</text>
+  <text x="624" y="337" font-size="8" fill="#6B4200" text-anchor="middle">PMK: create Gateway key and share with A2</text>
+
+  <!-- Footer — high-contrast text -->
+  <rect x="0" y="358" width="840" height="22" fill="#0A2347" rx="0"/>
+  <rect x="0" y="368" width="840" height="12" fill="#0A2347" rx="12"/>
+  <text x="420" y="373" font-size="10" fill="#C8DCF0" text-anchor="middle">Centralized Exocompute host accounts are always in the same region as the application account</text>
+</svg>
